@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.22.0 — 20 December 2026
+
+PDF Editor Lite 1.1.0: unsaved work is kept on your device and offered back
+
 ## v1.21.1 — 20 December 2026
 
 NetSpeed 1.1.1 for Android: clearer steps for switching on battery use by app. Newer phones grey that switch out until it has been tapped once, and the page and the app now say so.

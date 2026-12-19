@@ -1,5 +1,5 @@
 {
-  "version": "1.21.1",
-  "released": "2026-12-19T18:59:31Z",
-  "note": "NetSpeed 1.1.1 for Android: clearer steps for switching on battery use by app. Newer phones grey that switch out until it has been tapped once, and the page and the app now say so."
+  "version": "1.22.0",
+  "released": "2026-12-19T19:32:06Z",
+  "note": "PDF Editor Lite 1.1.0: unsaved work is kept on your device and offered back"
 }
