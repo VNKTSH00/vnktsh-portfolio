@@ -19,6 +19,11 @@ Practically, that means:
   (`--paper`), linen bands (`--linen`), terracotta and amber accents, a fine
   paper grain (`--grain`) over flat colour, and Fraunces (a soft serif) for
   display type instead of a tech-y geometric sans.
+- **After dark it's the same table by moonlight.** The Moonlight switch in the
+  menu bar swaps every token for its night-time counterpart (paper → night sky,
+  terracotta → moon blue, amber → the pale gold of a low moon) and hangs a moon
+  behind each page's opening. It follows the visitor's device until they pick,
+  then remembers their choice. The Breeze switch sits beside it.
 - **The price is stated, not buried.** Every app card carries a `.price-line`
   ("Free · No ads · Nothing collected"), and the home page has `.receipt` — a
   bill where every line reads `0.00`, stamped *Paid in full*.
@@ -46,6 +51,13 @@ Re-theming is a token edit: every colour, font, radius and shadow lives in
 `:root` at the top of `css/style.css`, and the palette there is contrast-checked
 (body text and links clear 4.5:1 against `--paper`; the display gradient clears
 3:1 on the large headings that use it). If you change a token, keep that true.
+
+There are two sets of tokens: daylight in `:root`, and moonlight in the
+`:root[data-theme="moon"]` block right below it. Change a colour in one, check
+it in the other. For a see-through tint, write `rgb(var(--amber-rgb) / 0.2)`
+rather than a literal `rgba()`, or it won't change with the theme. A new page
+needs `js/theme.js` in its `<head>`, ahead of the stylesheet, and the `.nav-tools` buttons in
+its header; `apps/_template` has both.
 
 ## Versions — snapshotting and rolling back
 
@@ -92,7 +104,8 @@ vnktsh-portfolio/
 ├── contact.html       Contact form + socials
 ├── 404.html            Not-found page
 ├── css/style.css        All styling (edit colors in :root at the top)
-├── js/main.js             Mobile nav, scroll reveal, contact form handling
+├── js/main.js             Mobile nav, menu bar switches, scroll reveal, contact form
+├── js/theme.js            Picks sunlight or moonlight before the first paint
 ├── assets/favicon.svg       Site icon
 └── apps/                     One folder per app, its own detail page(s)
     ├── _template/               Copy this to scaffold a new app page

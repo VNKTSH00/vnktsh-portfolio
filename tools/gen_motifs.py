@@ -9,6 +9,7 @@ cleanly, weigh a few KB, and are coloured from the site's own palette.
 import math, re
 
 INK = "%232a1f16"   # --ink, pre-encoded
+MOON = "%23d5e0e9"  # --ink inverted, for the moonlight theme
 TERRA = "%23a0472a" # --terracotta-deep, pre-encoded
 
 
@@ -214,7 +215,14 @@ out = {"kolam": kolam(), "frond": frond(), "vines": vines(),
 lines = []
 for name, svg in out.items():
     u = uri(svg)
-    lines.append("  --motif-%s: url(\"%s\");" % (name, u))
+    if name == "vines":
+        # The vines are a page background, so CSS can't invert them for the
+        # moonlight theme like it does the others: they get a second copy.
+        lines.append("  --motif-vines-sun: url(\"%s\");" % u)
+        lines.append("  --motif-vines-moon: url(\"%s\");" % u.replace(INK, MOON))
+        lines.append("  --motif-vines: var(--motif-vines-sun);")
+    else:
+        lines.append("  --motif-%s: url(\"%s\");" % (name, u))
     print("%-9s raw %5d bytes -> uri %5d bytes" % (name, len(svg), len(u)))
 
 open("motifs.css", "w").write("\n".join(lines) + "\n")

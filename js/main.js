@@ -143,23 +143,25 @@ document.addEventListener('DOMContentLoaded', () => {
      page can ever land on a leaf. If anything here fails, the page simply
      keeps its still leaves.
 
-     Sunlight — a soft pool of afternoon light that follows the mouse
-     across the table. Desktop only, inert to the pointer, and moved with
+     Sunlight — a soft pool of afternoon light (moonlight, in the dark
+     theme) that follows the mouse across the table. Desktop only, inert to the pointer, and moved with
      a transform alone so it never costs a repaint.
 
      Both, plus the page crossfade, sit behind the "Breeze" switch in the
-     footer, so any visitor can turn the motion off (remembered in their
-     browser). */
-  setUpBreezeSwitch();
+     menu bar, so any visitor can turn the motion off. Next to it is the
+     Moonlight switch, the dark theme. Both are remembered in their browser. */
+  setUpMenuSwitches();
 });
 
 /* The visitor's choice, kept in their own browser: 'off', or unset for on. */
 const BREEZE_KEY = 'vnktsh-breeze';
+const THEME_KEY = 'vnktsh-theme'; // 'sun' or 'moon', or unset to follow the device
+let breezeChoice = null; // only used when the browser won't store it
 const breezeOn = () => {
   try {
-    return localStorage.getItem(BREEZE_KEY) !== 'off';
+    return (breezeChoice || localStorage.getItem(BREEZE_KEY)) !== 'off';
   } catch (err) {
-    return true;
+    return breezeChoice !== 'off';
   }
 };
 
@@ -171,7 +173,12 @@ const skipCrossfade = (e) => {
 window.addEventListener('pageswap', skipCrossfade);
 window.addEventListener('pagereveal', skipCrossfade);
 
-function setUpBreezeSwitch() {
+function setUpMenuSwitches() {
+  const root = document.documentElement;
+  const breezeBtn = document.querySelector('.breeze-toggle');
+  const themeBtn = document.querySelector('.theme-toggle');
+
+  // --- Breeze
   let stops = [];
   const start = () => {
     if (stops.length || !breezeOn()) return;
@@ -190,40 +197,76 @@ function setUpBreezeSwitch() {
     });
     stops = [];
   };
-  start();
-
-  // Reduced motion already turns it all off, so the switch isn't shown then.
-  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const spot = document.querySelector('.site-footer .footer-inner');
-  if (still || !spot) return;
-
-  const btn = document.createElement('button');
-  btn.type = 'button';
-  btn.className = 'breeze-toggle';
-  btn.title = 'Moving leaves, sunlight and page fades';
-  const render = () => {
+  const syncBreeze = () => {
     const on = breezeOn();
-    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    btn.innerHTML =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" ' +
-      'stroke-linecap="round" aria-hidden="true"><path d="M5 19 C 5 10 10 5 19 5 C 19 14 14 19 5 19 Z"/>' +
-      '<path d="M5 19 L 14 10"/></svg>' +
-      `<span>Breeze: ${on ? 'on' : 'off'}</span>`;
+    breezeBtn?.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (on) start();
+    else stop();
   };
-  btn.addEventListener('click', () => {
+  breezeBtn?.addEventListener('click', () => {
     const on = !breezeOn();
     try {
       if (on) localStorage.removeItem(BREEZE_KEY);
       else localStorage.setItem(BREEZE_KEY, 'off');
     } catch (err) {
-      /* Private browsing: it works for this page, just isn't remembered. */
+      breezeChoice = on ? 'on' : 'off'; // not remembered, but works on this page
     }
-    render();
-    if (on) start();
-    else stop();
+    syncBreeze();
   });
-  render();
-  spot.appendChild(btn);
+  syncBreeze();
+
+  // --- Moonlight. The first paint was already settled by the script in <head>.
+  const darkDevice = window.matchMedia('(prefers-color-scheme: dark)');
+  const savedTheme = () => {
+    try {
+      const t = localStorage.getItem(THEME_KEY);
+      return t === 'sun' || t === 'moon' ? t : null;
+    } catch (err) {
+      return null;
+    }
+  };
+  const showTheme = () =>
+    themeBtn?.setAttribute('aria-pressed', root.dataset.theme === 'moon' ? 'true' : 'false');
+  const setTheme = (theme) => {
+    if (root.dataset.theme === theme) return;
+    root.dataset.theme = theme;
+    const bar = document.querySelector('meta[name="theme-color"]');
+    if (bar) bar.content = getComputedStyle(root).getPropertyValue('--paper').trim();
+    showTheme();
+    // The leaves are drawn in the theme's ink, so they have to be redrawn.
+    stop();
+    start();
+  };
+  themeBtn?.addEventListener('click', () => {
+    const theme = root.dataset.theme === 'moon' ? 'sun' : 'moon';
+    try {
+      localStorage.setItem(THEME_KEY, theme);
+    } catch (err) { /* Private browsing: just isn't remembered. */ }
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Dusk, not a light switch - unless motion is off.
+    if (document.startViewTransition && breezeOn() && !still) {
+      // A second click mid-fade cancels the first fade; that's fine.
+      document.startViewTransition(() => setTheme(theme)).ready.catch(() => {});
+    } else {
+      setTheme(theme);
+    }
+  });
+  showTheme();
+
+  // Follow the device until the visitor picks a side.
+  darkDevice.addEventListener('change', (e) => {
+    if (!savedTheme()) setTheme(e.matches ? 'moon' : 'sun');
+  });
+  // Catch up with a choice made in another tab, or on a page since left.
+  const catchUp = () => {
+    const theme = savedTheme();
+    if (theme) setTheme(theme);
+    syncBreeze();
+  };
+  window.addEventListener('storage', catchUp);
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) catchUp();
+  });
 }
 
 function setUpSunlight() {
