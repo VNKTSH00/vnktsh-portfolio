@@ -1,5 +1,5 @@
 {
-  "version": "1.16.0",
-  "released": "2026-12-19T11:34:59Z",
-  "note": "Marginalia: a new app page with Android, macOS and Windows downloads and a web version at apps/marginalia/app/, plus a privacy policy, six screenshots and a card on the Apps page. Beam's icon tiles are now line icons instead of emoji."
+  "version": "1.16.1",
+  "released": "2026-12-19T14:35:12Z",
+  "note": "Nav: removed the Contact link, since Say hello goes to the same page."
 }
