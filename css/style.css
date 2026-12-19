@@ -586,19 +586,28 @@ strong { color: var(--ink); font-weight: 600; }
 
 /* The Apps page grid grows with the menu: one or two apps sit as a
    centred pair, a third turns it into three columns, and anything past
-   that wraps onto the next row. */
-.app-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.app-grid:not(:has(> :nth-child(3))) {
-  grid-template-columns: repeat(2, minmax(0, 460px));
+   that wraps onto the next row. It's flex rather than grid so a row that
+   isn't full sits centred instead of leaving a hole on the right.
+   --cols is how many fit across; 28px is the .grid gap. */
+.app-grid {
+  --cols: 3;
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
 }
+.app-grid > * {
+  flex: 0 0 calc((100% - (var(--cols) - 1) * 28px) / var(--cols));
+  min-width: 0;
+}
+.app-grid:not(:has(> :nth-child(3))) { --cols: 2; }
+.app-grid:not(:has(> :nth-child(3))) > * { max-width: 460px; }
 @media (max-width: 900px) {
-  .app-grid,
-  .app-grid:not(:has(> :nth-child(3))) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .app-grid { --cols: 2; }
 }
 @media (max-width: 680px) {
   .app-grid,
-  .app-grid:not(:has(> :nth-child(3))) { grid-template-columns: minmax(0, 460px); justify-content: center; }
+  .app-grid:not(:has(> :nth-child(3))) { --cols: 1; }
+  .app-grid > * { max-width: 460px; }
 }
 
 .card {
