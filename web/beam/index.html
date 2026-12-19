@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How Beam Works — Files Straight Between Browsers</title>
+  <meta name="description" content="How Beam sends files of any size between two nearby devices with nothing installed: a tiny matchmaker, WebRTC, safety symbols, flow control and saving straight to disk." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/web/beam/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://vnktsh.com/web/beam/" />
+  <meta property="og:title" content="How Beam Works — Files Straight Between Browsers" />
+  <meta property="og:description" content="The recipe behind Beam: two browsers, one code, and files that never touch a server." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vnktsh.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Web", "item": "https://vnktsh.com/web.html" },
+      { "@type": "ListItem", "position": 3, "name": "How Beam works", "item": "https://vnktsh.com/web/beam/" }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="../../css/style.css?v=26" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../apps.html">Apps</a></li>
+        <li><a href="../../web.html" class="active">Web</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+        <li><a href="../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../../web.html" class="back-link">← Back to the menu</a>
+        <span class="eyebrow"><span class="dot"></span> Recipe · Beam</span>
+        <h1>Beam, <span class="gradient-text">browser to browser</span></h1>
+        <p>
+          Two people, two devices, one Wi-Fi network, and a file of any size that needs to get
+          from one to the other. No app to install, no account, no upload. This is how
+          <a href="../../apps/beam/index.html" style="color:var(--link);font-weight:600;">Beam</a>
+          does it, step by step.
+        </p>
+        <!-- Keep these figures true: they come from the constants in apps/beam/beam.js
+             and beam-signal/src/worker.js. -->
+        <div class="recipe-meta">
+          <div>Serves<b>Two devices at a time</b></div>
+          <div>Install<b>Nothing</b></div>
+          <div>File size limit<b>None set</b></div>
+          <div>Code lasts<b>10 minutes</b></div>
+          <div>First served<b>19 Dec 2026</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INGREDIENTS ================= -->
+    <section class="section reveal" id="ingredients">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ingredients</h2>
+          <p>Everything is built into the browser already. Beam only wires it together.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>In the browser</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What both devices run.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>WebRTC</strong> <span>— the browser's own peer-to-peer connection</span></div></li>
+              <li><div><strong>Web Crypto</strong> <span>— works out the safety symbols</span></div></li>
+              <li><div><strong>File System Access &amp; OPFS</strong> <span>— write big files to disk as they arrive</span></div></li>
+              <li><div><strong>A QR encoder</strong> <span>— written from scratch, no library</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>The matchmaker</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">The one small server.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Cloudflare Worker</strong> <span>— answers at a WebSocket address</span></div></li>
+              <li><div><strong>Durable Object</strong> <span>— one tiny room per code</span></div></li>
+              <li><div><strong>Cloudflare STUN</strong> <span>— tells each device its own address</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Left out on purpose</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What Beam doesn't use.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Accounts</strong> <span>— the code does the job a login would</span></div></li>
+              <li><div><strong>A relay server</strong> <span>— so files have no server to pass through</span></div></li>
+              <li><div><strong>Libraries &amp; trackers</strong> <span>— every script is served from vnktsh.com</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= METHOD =================
+         In the order a transfer actually happens. "My call" lines are
+         Venkatesh's own requirements for Beam — check with him before
+         rewording them. -->
+    <section class="section section-alt reveal has-frond" id="method">
+      <div class="container">
+        <svg class="ornament" viewBox="0 0 150 30" aria-hidden="true">
+          <line x1="2" y1="16" x2="52" y2="16" />
+          <line x1="98" y1="16" x2="148" y2="16" />
+          <path class="steam-rise" d="M67 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M75 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M83 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+        </svg>
+        <div class="section-head">
+          <h2>Method</h2>
+          <p>What happens, in order, from the moment someone taps Host to the moment the file is saved.</p>
+        </div>
+        <ol class="method">
+          <li id="why-matchmaker">
+            <h3>Accept that two browsers can't find each other alone</h3>
+            <p>
+              Even on the same Wi-Fi, a web page can't scan the network or listen for
+              connections. Before two browsers can talk directly, each has to hand the other a
+              short description of itself: which encryption keys it will use and which addresses
+              it might be reached at. Something has to carry those few kilobytes across. That's
+              the matchmaker, and it's the only reason Beam needs the internet at all.
+            </p>
+            <p class="my-call"><b>My call</b>Just a web page. Nobody installs anything to use it.</p>
+          </li>
+          <li id="code">
+            <h3>Open a room with a 6-digit code</h3>
+            <p>
+              Tapping <em>Host</em> opens a WebSocket to the matchmaker, which picks a random
+              6-digit code from the server's secure random generator and opens a room for it.
+              The code also appears as a QR code that opens the join link directly. The room
+              takes exactly one guest. A second device trying the same code is told the room is
+              full, and the room closes after 10 minutes either way.
+            </p>
+            <p>
+              The matchmaker only accepts connections from vnktsh.com, only passes along
+              connection messages, caps each message at 32 KB and each connection at 200 messages,
+              and never stores anything once the room closes.
+            </p>
+            <p class="my-call"><b>My call</b>One device hosts, the other joins.</p>
+          </li>
+          <li id="path">
+            <h3>Find a direct path</h3>
+            <p>
+              Once both devices are in the room, the host's browser writes an <em>offer</em> and
+              the guest's browser replies with an <em>answer</em>. The matchmaker passes both along.
+              Each side then lists the addresses it could be reached at. On the same Wi-Fi the
+              useful one is the local address, which modern browsers hide behind a random
+              <code>.local</code> name so a web page can't learn your device's real network
+              address. A public STUN server adds the address the wider internet sees, for networks
+              where that helps.
+            </p>
+            <p>
+              The browsers try the addresses in pairs until one connects. The moment the direct
+              connection opens, Beam closes its link to the matchmaker. If no path is found within
+              25 seconds, Beam says so plainly. It never falls back to a relay, because a relay
+              would mean your files passing through someone else's server.
+            </p>
+          </li>
+          <li id="symbols">
+            <h3>Prove nobody is in the middle</h3>
+            <p>
+              Every WebRTC connection is encrypted with DTLS, and each side's key has a
+              fingerprint. Those fingerprints travel through the matchmaker, so in principle a
+              dishonest matchmaker could swap in its own keys and sit in the middle. To catch that,
+              both devices take the two fingerprints, sort them, and run them through SHA-256.
+              The first 24 bits pick four symbols from a list of 64.
+            </p>
+            <p>
+              If both screens show the same four symbols, both devices are holding the same two
+              keys, so nobody is in between. Someone in the middle would get matching symbols only
+              about 1 time in 16.7 million. Nobody can accept a file until they've confirmed the
+              symbols match on their own screen.
+            </p>
+          </li>
+          <li id="offer">
+            <h3>Ask before sending</h3>
+            <p>
+              Choosing files sends a short list first: names, sizes and types, up to 500 files at
+              a time. Nothing else moves until the other person taps Accept. Names are cleaned on
+              arrival, so a file can't use slashes or hidden characters to disguise where it lands,
+              and the receiver checks there's space for it before saying yes.
+            </p>
+          </li>
+          <li id="chunks">
+            <h3>Send it a slice at a time</h3>
+            <p>
+              A file is never loaded whole. Beam reads it in slices of 16 to 64 KB (whatever the
+              connection allows) and sends them in order over one reliable channel. Control
+              messages ride on the same channel as short text messages, so the two can't get out
+              of step.
+            </p>
+            <p>
+              The hard part is not sending too fast. Pushing slices faster than the network can
+              carry them would fill the phone's memory. So the sender pauses when 4 MB is
+              waiting in the browser's outgoing buffer and starts again when it drains to 1 MB.
+              Separately, the receiver reports back after every 1 MB it has safely written, and
+              the sender never gets more than 16 MB ahead of those reports. A slow disk on the
+              receiving end slows the sender down rather than piling data up in memory.
+            </p>
+            <p class="my-call"><b>My call</b>Any file size, with a progress meter that shows how it's going.</p>
+          </li>
+          <li id="progress">
+            <h3>Show how it's going</h3>
+            <p>
+              Both screens show a progress bar, the speed and an estimate of the time left, worked
+              out from what the receiver has actually written, not what the sender has pushed out.
+              Either side can cancel a file at any point, and the other side is told at once.
+              Files can go both ways at the same time.
+            </p>
+          </li>
+          <li id="saving">
+            <h3>Write it straight to disk</h3>
+            <p>
+              Where the browser allows it (Chrome and Edge on a computer), the receiver picks a
+              file or folder first, and every slice is written there as it arrives. Then the file
+              size is limited only by the disk. Files already in the folder are never overwritten;
+              a copy gets a number instead.
+            </p>
+            <p>
+              Other browsers, including phones, write into the browser's own private storage
+              (OPFS) from a background worker, then offer a Save button and, where supported,
+              Share. Each open tab keeps its own folder there, and anything left behind by a
+              closed tab is cleared the next time Beam opens. If neither is available, Beam
+              falls back to memory, which suits smaller files.
+            </p>
+          </li>
+          <li id="finish">
+            <h3>Leave nothing behind</h3>
+            <p>
+              When either person leaves, the other is told, and the connection closes. Files
+              received but not yet saved stay listed until the page is closed. While a transfer
+              runs, Beam asks the screen to stay awake, and the browser warns before the page is
+              closed mid-transfer.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= LIMITS ================= -->
+    <section class="section reveal" id="limits">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it can't do</h2>
+          <p>A web page has limits an installed app doesn't. These are Beam's, plainly.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Networks</h3>
+            <ul class="check-list">
+              <li>Both devices need the internet for the few seconds it takes to pair</li>
+              <li>Guest, office, school and hotel Wi-Fi often keep devices apart. Beam then says it can't reach the other device, and a phone hotspot usually works instead</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Devices</h3>
+            <ul class="check-list">
+              <li>Both screens must stay on. If a phone locks, the transfer stops and has to start again</li>
+              <li>There's no resume, so an interrupted file starts from the beginning</li>
+              <li>On phones, big files need room in the browser's storage until you save them</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTED =================
+         Real checks from the build (beam-signal/test/run.sh). Update the
+         numbers if the test suite changes. -->
+    <section class="section section-alt reveal" id="tested">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it was tasted</h2>
+          <p>Before release, using only tools that come with a Mac.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>65 helper checks</h3>
+            <p>Formatting, code parsing, file-name cleaning, the safety-symbol maths and the checks on incoming file lists.</p>
+          </div>
+          <div class="card">
+            <h3>QR codes read back</h3>
+            <p>Generated QR codes were turned into images and read by Apple's own QR reader, which had to get back the exact join link.</p>
+          </div>
+          <div class="card">
+            <h3>69 end-to-end checks</h3>
+            <p>Two copies of the real page talking through the real matchmaker code on a simulated network: a 20 MB multi-file transfer checked byte by byte, cancels, declines, both ways at once, and a tampered connection that must show different symbols.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SENT BACK =================
+         Real bugs caught while building Beam, all fixed before release. -->
+    <section class="section reveal has-utensils" id="sent-back">
+      <div class="container">
+        <div class="section-head">
+          <h2>Sent back to the kitchen</h2>
+          <p>Real bugs caught while building Beam, each fixed before it reached anyone.</p>
+        </div>
+        <div class="ticket-rail">
+          <ol class="ticket-track" tabindex="0" aria-label="Bugs that were sent back">
+            <li class="ticket">
+              <div class="ticket-head"><span>Safety</span><span>19 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>An Accept button that worked before the symbols were confirmed.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">Accept stays locked until you confirm the symbols on your own screen.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Storage</span><span>19 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>Opening Beam in a second tab cleared files the first tab was still receiving.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">Each tab gets its own folder, and only folders of closed tabs are cleared.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Errors</span><span>19 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>A blocked connection to the matchmaker left the page stuck on "Connecting…" forever.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">It now fails straight away with a message that says what went wrong.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Errors</span><span>19 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>Opening the page over plain http showed a misleading "symbols don't match" error.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">Beam checks for a secure page first and explains that instead.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Mobile</span><span>19 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>On a phone, the code box pushed the Join button off the screen.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">The layout now shrinks to fit, so the button always shows.</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </div>
+        <p class="ticket-hint">Scroll the rail for more.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>That's the whole recipe.</h2>
+          <p>
+            Try it with someone nearby, or tell me how you'd have cooked it differently.
+          </p>
+          <div class="hero-actions">
+            <a href="../../apps/beam/index.html" class="btn btn-primary">Open Beam</a>
+            <a href="../../contact.html" class="btn btn-ghost">Tell me what you thought</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+        <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+        <ul class="footer-links">
+          <li><a href="../../apps.html">Apps</a></li>
+          <li><a href="../../web.html">Web</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../js/main.js?v=6"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

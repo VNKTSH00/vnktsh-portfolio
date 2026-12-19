@@ -1,5 +1,5 @@
 {
-  "version": "1.14.0",
-  "released": "2026-12-19T08:13:45Z",
-  "note": "Beam: send files of any size between two nearby devices, browser to browser, nothing to install. New page apps/beam/, card on the Apps page, sitemap entry."
+  "version": "1.15.0",
+  "released": "2026-12-19T08:38:51Z",
+  "note": "How Beam works: a full write-up at web/beam/ (matchmaker, direct path, safety symbols, flow control, saving, limits, testing), linked from Beam and the Web menu. Apps page shows cards in three columns."
 }
