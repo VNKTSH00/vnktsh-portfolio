@@ -1,5 +1,5 @@
 {
-  "version": "1.17.0",
-  "released": "2026-12-19T16:00:22Z",
-  "note": "NetSpeed: a new app page with Android and macOS downloads, a privacy policy, its own logo and a card on the Apps page. Live internet speed in the status bar or menu bar."
+  "version": "1.17.1",
+  "released": "2026-12-19T16:46:02Z",
+  "note": "Apps page: a row that isn't full now sits centred, so a fourth or fifth app no longer leaves a gap on the right. style.css ?v=28."
 }

@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.17.1 — 19 December 2026
+
+Apps page: a row that isn't full now sits centred, so a fourth or fifth app no longer leaves a gap on the right. style.css ?v=28.
+
 ## v1.17.0 — 19 December 2026
 
 NetSpeed: a new app page with Android and macOS downloads, a privacy policy, its own logo and a card on the Apps page. Live internet speed in the status bar or menu bar.
