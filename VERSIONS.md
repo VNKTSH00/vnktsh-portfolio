@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.19.0 — 19 December 2026
+
+Home page: Marginalia, NetSpeed and Beam take the table, with a button to every app; MoneyBook stays on the Apps page. The browser's blue flash on tap is gone; a press dims the button instead. style.css ?v=30.
+
 ## v1.18.0 — 19 December 2026
 
 Moonlight: a dark theme for the whole site, with a switch in the menu bar. It follows the visitor's device until they choose. The Breeze switch moved from the footer to sit beside it. style.css ?v=29, main.js ?v=7, new theme.js.

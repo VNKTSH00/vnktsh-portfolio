@@ -1,5 +1,5 @@
 {
-  "version": "1.18.0",
-  "released": "2026-12-19T17:50:24Z",
-  "note": "Moonlight: a dark theme for the whole site, with a switch in the menu bar. It follows the visitor's device until they choose. The Breeze switch moved from the footer to sit beside it. style.css ?v=29, main.js ?v=7, new theme.js."
+  "version": "1.19.0",
+  "released": "2026-12-19T18:00:08Z",
+  "note": "Home page: Marginalia, NetSpeed and Beam take the table, with a button to every app; MoneyBook stays on the Apps page. The browser's blue flash on tap is gone; a press dims the button instead. style.css ?v=30."
 }
