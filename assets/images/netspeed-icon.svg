@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- NetSpeed: a speed gauge with the needle well into the warm part of the
+       dial, and the download / upload arrows the app shows underneath. -->
+  <defs>
+    <linearGradient id="dial" x1="230" y1="0" x2="794" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e0a33b"/>
+      <stop offset="1" stop-color="#c2603a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="#fbf6ec"/>
+  <rect x="14" y="14" width="996" height="996" rx="218" fill="none" stroke="#f3e9d8" stroke-width="28"/>
+  <!-- dial track, then the filled part up to the needle -->
+  <path d="M230.1 662.6 A300 300 0 1 1 793.9 662.6" fill="none" stroke="#eadcc4" stroke-width="84" stroke-linecap="round"/>
+  <path d="M230.1 662.6 A300 300 0 0 1 662 300.2" fill="none" stroke="url(#dial)" stroke-width="84" stroke-linecap="round"/>
+  <!-- needle and hub -->
+  <path d="M491.2 548 L627 360.8 L532.8 572 Z" fill="#2a1f16" stroke="#2a1f16" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="512" cy="560" r="48" fill="#2a1f16"/>
+  <circle cx="512" cy="560" r="17" fill="#fbf6ec"/>
+  <!-- download and upload -->
+  <path d="M432 724 V850 M386 806 L432 852 L478 806" fill="none" stroke="#c2603a" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M592 852 V726 M546 770 L592 724 L638 770" fill="none" stroke="#6e8055" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

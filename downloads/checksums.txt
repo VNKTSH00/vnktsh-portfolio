@@ -49,3 +49,26 @@ future version really came from here.
   SHA-1    02:54:88:09:2f:06:a2:e9:23:ce:07:7d:0e:a8:a5:4e:ae:41:fd:0b
 
   Check yours with:  apksigner verify --print-certs Marginalia-1.0.0.apk
+
+
+NetSpeed 1.0.0 — file fingerprints
+==================================
+
+  macOS / Linux:  shasum -a 256 NetSpeed-1.0.0.apk
+  Windows:        certutil -hashfile NetSpeed-1.0.0.apk SHA256
+
+SHA-256
+-------
+b7183ba44c474ae93444e7f07d443d97cb7f10a067aa49cee22c26763ba3e916  NetSpeed-1.0.0.apk
+552008df4398dd853a5a8a3b738ebb546d9aa6a378e367292893f20dc30e8a5c  NetSpeed-1.0.0.dmg
+
+Android signing certificate
+---------------------------
+Every NetSpeed APK is signed with this key, its own (not MoneyBook's or
+Marginalia's). Android refuses an update signed by anyone else, so this
+fingerprint is how you know a future version really came from here.
+
+  SHA-256  ef:e1:99:a7:dd:7f:84:2a:fb:42:bb:de:12:ec:92:18:0b:36:de:0e:ab:64:94:35:ff:a6:65:65:2d:fe:ae:bc
+  SHA-1    39:b1:4a:8d:36:f9:ee:67:0d:95:02:2f:dd:ec:15:c0:60:22:36:1f
+
+  Check yours with:  apksigner verify --print-certs NetSpeed-1.0.0.apk

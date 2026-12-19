@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetSpeed — Free Live Network Speed in Your Status Bar, for Android and Mac</title>
+  <meta name="description" content="NetSpeed puts your live download and upload speed in the Android status bar or the Mac menu bar, the way many older phones did. Free, tiny, no ads, nothing collected." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/apps/netspeed/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vnktsh.com/apps/netspeed/" />
+  <meta property="og:title" content="NetSpeed — your live internet speed, right in the status bar" />
+  <meta property="og:description" content="Live download and upload speed in the Android status bar or the Mac menu bar, like many older phones had. Free, no ads, nothing collected." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": "https://vnktsh.com/apps/netspeed/#app",
+    "name": "NetSpeed",
+    "url": "https://vnktsh.com/apps/netspeed/",
+    "description": "Shows your live download and upload speed in the Android status bar or the macOS menu bar, read from the device's own traffic counters. Pauses with the screen off. No ads, no account, nothing collected.",
+    "applicationCategory": "UtilitiesApplication",
+    "applicationSubCategory": "Network monitor",
+    "operatingSystem": "Android 8.0+, macOS 13+",
+    "softwareVersion": "1.0.0",
+    "image": "https://vnktsh.com/assets/images/netspeed-icon.png",
+    "screenshot": [
+      "https://vnktsh.com/assets/images/netspeed/status-bar.png",
+      "https://vnktsh.com/assets/images/netspeed/app.png"
+    ],
+    "downloadUrl": [
+      "https://vnktsh.com/downloads/NetSpeed-1.0.0.apk",
+      "https://vnktsh.com/downloads/NetSpeed-1.0.0.dmg"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "isAccessibleForFree": true,
+    "author": {
+      "@id": "https://vnktsh.com/#person"
+    },
+    "publisher": {
+      "@id": "https://vnktsh.com/#person"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vnktsh.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Apps", "item": "https://vnktsh.com/apps.html" },
+      { "@type": "ListItem", "position": 3, "name": "NetSpeed", "item": "https://vnktsh.com/apps/netspeed/" }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="../../css/style.css?v=27" />
+  <style>
+    /* The Mac menu bar, drawn (not a screenshot): what NetSpeed's text looks
+       like sitting beside the clock. */
+    .menubar-demo {
+      display: flex; justify-content: flex-end; align-items: center; gap: 18px;
+      max-width: 560px; margin: 0 auto 28px; padding: 7px 16px;
+      border-radius: 10px; background: #2a1f16; color: #fff8ec;
+      font: 500 13px/1.2 -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+      font-variant-numeric: tabular-nums; box-shadow: 0 10px 30px rgba(42, 31, 22, .18);
+    }
+    .menubar-demo .ns { padding: 2px 8px; border-radius: 5px; background: rgba(255, 248, 236, .14); }
+    .menubar-demo .dim { opacity: .7; }
+    .strip-label { margin: 0 0 8px; text-align: center; font-size: .85rem; font-weight: 600; }
+    /* Both shots fit side by side here, so the arrows have nothing to do. */
+    @media (min-width: 720px) { #gallery .gallery-controls { display: none; } }
+    #gallery .gallery-track { justify-content: safe center; }
+    .statusbar-shot {
+      display: block; width: 156px; height: auto; margin: 0 auto 32px;
+      border-radius: 10px; box-shadow: 0 10px 30px rgba(42, 31, 22, .12);
+    }
+    .ns-hero-icon { width: 112px; height: 112px; margin: 0 auto 18px; display: block; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../apps.html" class="active">Apps</a></li>
+        <li><a href="../../web.html">Web</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../../apps.html" class="back-link">← Back to Apps</a>
+        <img class="ns-hero-icon" src="../../assets/images/netspeed-icon.svg" width="112" height="112" alt="NetSpeed icon: a speed dial with download and upload arrows" />
+        <span class="eyebrow"><span class="dot"></span> Free · Ready to install · v1.0.0</span>
+        <h1>Your internet speed, <span class="gradient-text">right where you can see it.</span></h1>
+        <p>
+          Many older phones showed a little "1.2 MB/s" beside the clock. Plenty of newer ones
+          don't. NetSpeed puts it back: your live download and upload speed in the Android status bar,
+          or in the Mac menu bar.
+        </p>
+        <p style="max-width:580px;margin:0 auto 28px;">
+          It's a tiny download (under 300 KB), it never uses data itself, and it costs nothing — no ads,
+          nothing collected. <a href="../../about.html" style="color:var(--link);font-weight:600;">Here's why it's free</a>.
+        </p>
+        <div class="hero-actions">
+          <a href="#android" class="btn btn-plat plat-android">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+              <path d="M12 3v11" />
+              <path d="M8 10l4 4 4-4" />
+            </svg>
+            Download for Android
+          </a>
+          <a href="#macos" class="btn btn-plat plat-macos">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+              <path d="M12 3v11" />
+              <path d="M8 10l4 4 4-4" />
+            </svg>
+            Download for macOS
+          </a>
+        </div>
+        <div class="status-banner">
+          <div class="icon-tile tile-amber">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 8h.01" />
+              <path d="M11 12h1v4h1" />
+            </svg>
+          </div>
+          <p>
+            <strong>Early access.</strong> NetSpeed isn't in any app store, so it installs
+            straight from this page. No iPhone version: <a href="#iphone">here's why</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE IDEA ================= -->
+    <section class="section reveal" id="idea">
+      <div class="container">
+        <div class="section-head">
+          <h2>Is it the Wi-Fi, or is it me?</h2>
+          <p>
+            A video stalls, a download crawls. One glance at the corner of the screen tells you
+            whether anything is actually arriving.
+          </p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="icon-tile tile-terracotta">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <path d="M10.5 18.5h3" />
+              </svg>
+            </div>
+            <h3>On Android: in the status bar</h3>
+            <p>The speed sits up top beside your other icons, updated every second: download and upload added together. Pull down for download and upload separately and how much you've used.</p>
+            <ul class="check-list">
+              <li>Wi-Fi and mobile data together</li>
+              <li>Pauses while the screen is off</li>
+              <li>Comes back by itself after a restart</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="4" width="19" height="12" rx="2" />
+                <path d="M2 20h20" />
+              </svg>
+            </div>
+            <h3>On a Mac: in the menu bar</h3>
+            <p>Down and up speeds next to the clock, on one line or stacked in two. Click it for what you've used since it started.</p>
+            <ul class="check-list">
+              <li>Bytes (MB/s) or bits (Mb/s), your pick</li>
+              <li>Wi-Fi, Ethernet and USB adapters</li>
+              <li>Opens at login if you want it to</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="section section-alt reveal" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Have a look</h2>
+          <p>On a Mac it's text in the menu bar. On Android it's the number in the status bar, and a small app to switch it on.</p>
+        </div>
+
+        <p class="strip-label">On a Mac</p>
+        <div class="menubar-demo" role="img" aria-label="Drawing of a Mac menu bar: NetSpeed showing down 12 MB/s and up 84 KB/s, next to the Wi-Fi icon and the clock.">
+          <span class="ns">↓ 12 MB/s&nbsp;&nbsp;↑ 84 KB/s</span>
+          <span class="dim">Wi-Fi</span>
+          <span>Fri 9:41</span>
+        </div>
+
+        <p class="strip-label">On Android</p>
+        <img class="statusbar-shot" src="../../assets/images/netspeed/status-bar.png" width="156" height="78" loading="lazy" alt="Close-up of an Android status bar: the clock, then NetSpeed reading 16 MB/s." />
+
+        <div class="gallery" data-gallery>
+          <ol class="gallery-track" tabindex="0" aria-label="NetSpeed screenshots">
+            <li class="gallery-slide">
+              <figure>
+                <div class="shot"><img src="../../assets/images/netspeed/app.png" width="600" height="1333" loading="lazy" alt="The NetSpeed app: its dial logo, live download and upload speeds on a card, and a Remove from status bar button." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">01</span><strong>The app</strong>One screen: the live speed, and the button that switches it on or off.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide">
+              <figure>
+                <div class="shot"><img src="../../assets/images/netspeed/shade.png" width="600" height="1333" loading="lazy" alt="Android notification shade: NetSpeed showing download and upload speeds, data used since it started, and a Stop button." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">02</span><strong>Pull down</strong>Download and upload separately, what you've used, and a Stop button.</figcaption>
+              </figure>
+            </li>
+          </ol>
+
+          <div class="gallery-controls" hidden>
+            <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screenshot">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+            </button>
+            <span class="gallery-count" aria-live="polite"><span data-current>1</span> / 2</span>
+            <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screenshot">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DOWNLOAD ================= -->
+    <section class="section reveal" id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>Take a copy</h2>
+          <p>
+            Free on both. Pick yours — the steps below are what you'll actually see,
+            warnings and all.
+          </p>
+        </div>
+
+        <div class="grid grid-2">
+
+          <!-- ---------- Android ---------- -->
+          <div class="dl-card plat-android" id="android">
+            <div class="icon-tile tile-sage">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <path d="M10.5 18.5h3" />
+              </svg>
+            </div>
+            <h3>Android</h3>
+            <p class="dl-meta">Version 1.0.0 · 33 KB · Android 8.0 or newer</p>
+
+            <a href="../../downloads/NetSpeed-1.0.0.apk" class="btn btn-plat btn-block" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+                <path d="M12 3v11" />
+                <path d="M8 10l4 4 4-4" />
+              </svg>
+              Download now
+            </a>
+
+            <p class="dl-meta" style="margin:16px 0 0;"><strong>Check your settings first.</strong>
+              Some phones, including many from Xiaomi, OnePlus and Oppo, already have a network
+              speed switch in their status bar settings. If yours does, you don't need this.</p>
+
+            <ol class="dl-steps">
+              <li>Tap <strong>Download now</strong>, then open the file when it finishes.</li>
+              <li>Android will ask whether to <strong>allow installs from your browser</strong>. That
+                prompt appears for every app that didn't come from the Play Store — say yes once.</li>
+              <li>Play Protect may warn that the developer isn't recognised. That's about the app
+                being new to Google, not about anything found in it. Choose
+                <strong>More details → Install anyway</strong>.</li>
+              <li>Open NetSpeed, tap <strong>Show in status bar</strong> and allow notifications —
+                Android only lets an app draw in the status bar through a notification.</li>
+            </ol>
+
+            <div class="dl-foot">
+              <p class="dl-meta" style="margin:0;">SHA-256 — check your download matches:</p>
+              <p class="hash">b7183ba44c474ae93444e7f07d443d97cb7f10a067aa49cee22c26763ba3e916</p>
+            </div>
+          </div>
+
+          <!-- ---------- macOS ---------- -->
+          <div class="dl-card plat-macos" id="macos">
+            <div class="icon-tile tile-ink">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="4" width="19" height="12" rx="2" />
+                <path d="M2 20h20" />
+              </svg>
+            </div>
+            <h3>macOS</h3>
+            <p class="dl-meta">Version 1.0.0 · 258 KB · macOS 13 or newer · Apple silicon &amp; Intel</p>
+
+            <a href="../../downloads/NetSpeed-1.0.0.dmg" class="btn btn-plat btn-block" download>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
+                <path d="M12 3v11" />
+                <path d="M8 10l4 4 4-4" />
+              </svg>
+              Download now
+            </a>
+
+            <ol class="dl-steps">
+              <li>Open the downloaded <strong>.dmg</strong> and drag <strong>NetSpeed</strong> into
+                your Applications folder.</li>
+              <li>The first launch will say the app <strong>can't be opened because Apple cannot
+                check it</strong>. Apple's check costs $99 a year to run, and this app is free —
+                so it isn't signed up for it.</li>
+              <li>To open it anyway: go to <strong>System Settings → Privacy &amp; Security</strong>,
+                scroll to the message about NetSpeed, and click <strong>Open Anyway</strong>.</li>
+              <li>The speed appears in the menu bar — there's no window or Dock icon. Click it and
+                choose <strong>Open at login</strong> to keep it there.</li>
+            </ol>
+
+            <div class="dl-foot">
+              <p class="dl-meta" style="margin:0;">SHA-256 — check your download matches:</p>
+              <p class="hash">552008df4398dd853a5a8a3b738ebb546d9aa6a378e367292893f20dc30e8a5c</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="status-banner" id="iphone" style="max-width:760px;">
+          <div class="icon-tile tile-terracotta">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="2" width="12" height="20" rx="2.5" />
+              <path d="M10.5 18.5h3" />
+            </svg>
+          </div>
+          <p>
+            <strong>iPhone, iPad and Windows?</strong> On iPhone and iPad it can't be done: iOS
+            keeps the status bar to itself, and no app can put anything there. Windows isn't
+            built yet — <a href="../../contact.html">tell me</a> if you'd use it.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HONEST LIMITS ================= -->
+    <section class="section section-alt reveal" id="limits">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it shows, and what it doesn't</h2>
+          <p>Worth knowing before you install it, so the number never misleads you.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon-tile tile-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 20h18" />
+                <path d="M7 20v-7" />
+                <path d="M12 20V6" />
+                <path d="M17 20v-4" />
+              </svg>
+            </div>
+            <h3>Use, not capacity</h3>
+            <p>It shows what's moving right now. Sitting idle on fast Wi-Fi, it reads 0. To find out how fast your connection <em>could</em> go, you still need a speed test.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-sage">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <h3>Everything at once</h3>
+            <p>It counts all traffic on the device, including background updates and backups, not just the app in front of you. A surprise number usually means something is syncing.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-terracotta">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
+                <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
+              </svg>
+            </div>
+            <h3>One notification stays</h3>
+            <p>On Android the speed lives in a notification, because that's the only way an app can reach the status bar. Some phones may close it to save battery; the app has a shortcut to the setting that stops that.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY IT'S SAFE ================= -->
+    <section class="section reveal" id="safety">
+      <div class="container">
+        <div class="section-head">
+          <h2>Light, private, and checkable</h2>
+          <p>
+            "Unknown developer" warnings are about paperwork, not about the app. These things
+            are checkable by you, without taking my word for any of it.
+          </p>
+        </div>
+        <div class="grid grid-3">
+
+          <div class="card">
+            <div class="icon-tile tile-sage">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3a9 9 0 1 0 9 9" />
+                <path d="M4 4l16 16" />
+                <path d="M15 4h6v6" />
+              </svg>
+            </div>
+            <h3>It sends nothing</h3>
+            <p>
+              It reads the counters your device already keeps of how many bytes came and went,
+              and subtracts. The Android app doesn't even request internet access, and Android
+              enforces that. The Mac app makes no connections of its own.
+            </p>
+            <ul class="check-list">
+              <li>No account, no server, no analytics</li>
+              <li>Never uses any of your data</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="icon-tile tile-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7Z" />
+              </svg>
+            </div>
+            <h3>Easy on the battery</h3>
+            <p>
+              Once a second it reads two numbers and does a subtraction. On Android it skips the
+              update when the number hasn't changed and stops entirely while the screen is off.
+              On the Mac it was tested on, it used about a quarter of a second of processor time a minute.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-tile tile-terracotta">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3Z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>You can verify the file</h3>
+            <p>
+              Each download's SHA-256 fingerprint is above, and the Android build is signed with
+              a release key only I hold, so a copy picked up elsewhere can never replace the one
+              you installed from here.
+            </p>
+            <ul class="check-list">
+              <li><a href="../../downloads/checksums.txt">See all fingerprints →</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="status-banner" style="max-width:760px;">
+          <div class="icon-tile tile-ink">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9Z" />
+              <path d="M12 8v5" />
+              <path d="M12 16h.01" />
+            </svg>
+          </div>
+          <p>
+            Only ever install NetSpeed from <strong>vnktsh.com</strong>. Questions about any of
+            this? <a href="../../contact.html">Ask me directly</a> — or read the
+            <a href="privacy/index.html">privacy policy</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why I built this</h2>
+        </div>
+        <div class="prose">
+          <p class="lede">
+            A small number by the clock answers "is anything happening?" without opening a
+            single app. Many phones had it. I wanted it back.
+          </p>
+          <p>
+            It's still the quickest way to tell whether a stall is the network or the app. So
+            here it is again, for Android and the Mac. Now it's yours too.
+          </p>
+        </div>
+        <div class="cta-band">
+          <h2>It's yours. Tell me how it goes.</h2>
+          <p>
+            There's nothing to buy — the only thing I'd like back is your reaction. Tell me
+            how it looks on your phone, what's missing, or what broke.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">Get NetSpeed</a>
+            <a href="../../contact.html" class="btn btn-ghost">Tell me what you thought</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+      <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+      <ul class="footer-links">
+        <li><a href="../../apps.html">Apps</a></li>
+        <li><a href="../../web.html">Web</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+        <li><a href="privacy/index.html">Privacy Policy</a></li>
+      </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../js/main.js?v=6"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -138,6 +138,13 @@ Content-Security-Policy `<meta>` that keeps the app from contacting any
 other host — GitHub Pages can't send that as a header, so it has to be in
 the page.
 
+## NetSpeed (apps/netspeed/)
+
+Live network speed in the Android status bar and the Mac menu bar. Same shape
+as MoneyBook: a features page, a privacy policy, and the `.apk` and `.dmg` in
+`downloads/`, built from the `../netspeed` project (see its README). No iPhone
+version is possible, and there's no Windows one yet.
+
 ## Adding a new app
 
 Every app gets two things:

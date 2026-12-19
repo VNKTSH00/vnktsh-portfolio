@@ -1,5 +1,5 @@
 {
-  "version": "1.16.2",
-  "released": "2026-12-19T15:58:39Z",
-  "note": "Beam: when an Android phone can't connect, a calm message shows where to switch on Nearby devices, instead of a warning; the device that made the code now explains a failed attempt too. beam.js and beam.css ?v=3."
+  "version": "1.17.0",
+  "released": "2026-12-19T16:00:22Z",
+  "note": "NetSpeed: a new app page with Android and macOS downloads, a privacy policy, its own logo and a card on the Apps page. Live internet speed in the status bar or menu bar."
 }
