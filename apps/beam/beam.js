@@ -29,6 +29,7 @@ const SIGNAL_URL = (document.querySelector('meta[name="beam-signal"]')?.content 
 // can't resolve each other's local (mDNS) names. It carries no file data.
 const ICE_SERVERS = [{ urls: 'stun:stun.cloudflare.com:3478' }];
 const CONNECT_TIMEOUT_MS = 25000;
+const GAVE_UP_MS = 10000;         // a guest leaving after this long gave up, rather than changed their mind
 const WINDOW = 16 * 1024 * 1024;      // bytes sent but not yet written by the receiver
 const HIGH_WATER = 4 * 1024 * 1024;   // pause sending when the channel buffer is this full
 const LOW_WATER = 1024 * 1024;
@@ -38,6 +39,7 @@ const TAB = Array.from(crypto.getRandomValues(new Uint8Array(6)), (b) => b.toStr
 const OPFS_DIR = [OPFS_ROOT, TAB]; // this tab's own folder, so two Beam tabs never clear each other's files
 const SPACE_MARGIN = 64 * 1024 * 1024;
 const ME = deviceLabel(navigator.userAgent, navigator.maxTouchPoints);
+const BROWSER = ME.split(' · ')[1].replace(/^browser$/, 'your browser');
 
 const $ = (id) => document.getElementById(id);
 const VIEWS = ['setup', 'start', 'hosting', 'connecting', 'verify', 'connected', 'error'];
@@ -64,7 +66,9 @@ const ERRORS = {
   expired: ['The code expired',
     'Codes last 10 minutes. Make a new one when both devices are ready.'],
   noroute: ['The two devices couldn’t reach each other',
-    'Make sure both are on the same Wi-Fi. Guest, office, school and hotel networks often stop devices from seeing each other. A phone’s hotspot usually works, and so does switching off a VPN.'],
+    'Make sure both are on the same Wi-Fi and any VPN is off. If the other one is an Android phone, open its Settings → Apps → its browser (such as Chrome) → Permissions → Nearby devices, and choose Allow. Guest, office, school and hotel Wi-Fi often keeps devices apart too.'],
+  'noroute-android': ['One setting to check on this device',
+    `Newer Android versions ask before an app can reach other devices on your Wi-Fi. Open Settings → Apps → ${BROWSER} → Permissions → Nearby devices, choose Allow, then start again. Beam only uses it to reach the device you pair with. Already allowed? Make sure both are on the same Wi-Fi and any VPN is off.`],
   server: ['Couldn’t reach Beam',
     'Both devices need internet for a moment to find each other. Check the connection and try again.'],
   mismatch: ['Disconnected to be safe',
@@ -85,6 +89,8 @@ function showError(key, detail = '') {
   const [title, text] = ERRORS[key] || ERRORS.server;
   $('error-title').textContent = title;
   $('error-text').textContent = text;
+  $('error-icon-setting').hidden = key !== 'noroute-android';
+  $('error-icon').hidden = key === 'noroute-android';
   $('error-detail').textContent = detail;
   $('error-detail').hidden = !detail;
   show('error');
@@ -163,6 +169,10 @@ function endSession(notifyPeer, flush = notifyPeer) {
 }
 
 function fail(key, flush = false) {
+  // Android 17 and later keep an app off the local network until it has the
+  // Nearby devices permission, and fail silently. A page can't read that
+  // permission, so on Android the error leads with where to find it.
+  if (key === 'noroute' && ME.startsWith('Android')) key = 'noroute-android';
   const detail = S && DIAG_ERRORS.has(key) ? diagText(S) : '';
   endSession(false, flush);
   showError(key, detail);
@@ -173,7 +183,7 @@ function fail(key, flush = false) {
 // how far it got: which step, which kinds of address each side offered, and
 // where the connection check stopped. Addresses themselves are never shown.
 
-const DIAG_ERRORS = new Set(['noroute', 'lost', 'server']);
+const DIAG_ERRORS = new Set(['noroute', 'noroute-android', 'lost', 'server']);
 
 function candKind(c) {
   const str = typeof c === 'string' ? c : (c && c.candidate) || '';
@@ -261,6 +271,9 @@ function onSignal(msg) {
       break;
     case 'peer-left':
       if (!S.connected && S.role === 'host') {
+        // Gone after a long fruitless check means their side gave up first,
+        // so explain it here too instead of quietly waiting again.
+        if (S.pc && performance.now() - S.peerStarted > GAVE_UP_MS) { fail('noroute'); break; }
         // They left (or reloaded) before we connected: wait for them again.
         resetPeer();
         show('hosting');
@@ -316,6 +329,7 @@ async function startPeer(isOfferer) {
   const s = S;
   const pc = new RTCPeerConnection({ iceServers: ICE_SERVERS });
   s.pc = pc;
+  s.peerStarted = performance.now();
   pc.onicecandidate = (e) => {
     if (!e.candidate || S !== s) return;
     const k = candKind(e.candidate.candidate);

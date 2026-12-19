@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.16.2 — 19 December 2026
+
+Beam: when an Android phone can't connect, a calm message shows where to switch on Nearby devices, instead of a warning; the device that made the code now explains a failed attempt too. beam.js and beam.css ?v=3.
+
 ## v1.16.1 — 19 December 2026
 
 Nav: removed the Contact link, since Say hello goes to the same page.

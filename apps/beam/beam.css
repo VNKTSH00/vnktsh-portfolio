@@ -30,6 +30,7 @@
 
 .beam-center { text-align: center; max-width: 520px; margin: 0 auto; }
 .beam-center .icon-tile { margin: 0 auto 10px; }
+.beam-center .icon-tile[hidden] { display: none; }
 .beam-center .hero-actions { margin: 22px 0 14px; justify-content: center; }
 
 .beam-step {
