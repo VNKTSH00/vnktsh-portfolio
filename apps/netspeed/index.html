@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NetSpeed — Free Live Network Speed in Your Status Bar, for Android and Mac</title>
-  <meta name="description" content="NetSpeed puts your live download and upload speed in the Android status bar or the Mac menu bar, the way many older phones did. Free, tiny, no ads, nothing collected." />
+  <meta name="description" content="NetSpeed puts your live internet speed in the Android status bar, a home screen widget or the Mac menu bar, and shows battery use on Android. Free, tiny, nothing collected." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/netspeed/" />
 
@@ -27,18 +27,19 @@
     "@id": "https://vnktsh.com/apps/netspeed/#app",
     "name": "NetSpeed",
     "url": "https://vnktsh.com/apps/netspeed/",
-    "description": "Shows your live download and upload speed in the Android status bar or the macOS menu bar, read from the device's own traffic counters. Pauses with the screen off. No ads, no account, nothing collected.",
+    "description": "Shows your live download and upload speed in the Android status bar or the macOS menu bar, read from the device's own traffic counters. On Android, also a 2x2 home screen widget and an estimate of battery use while each app is open. Pauses with the screen off. No ads, no account, nothing collected.",
     "applicationCategory": "UtilitiesApplication",
     "applicationSubCategory": "Network monitor",
     "operatingSystem": "Android 8.0+, macOS 13+",
-    "softwareVersion": "1.0.0",
+    "softwareVersion": "1.1.0",
     "image": "https://vnktsh.com/assets/images/netspeed-icon.png",
     "screenshot": [
       "https://vnktsh.com/assets/images/netspeed/status-bar.png",
-      "https://vnktsh.com/assets/images/netspeed/app.png"
+      "https://vnktsh.com/assets/images/netspeed/app.webp",
+      "https://vnktsh.com/assets/images/netspeed/widget.webp"
     ],
     "downloadUrl": [
-      "https://vnktsh.com/downloads/NetSpeed-1.0.0.apk",
+      "https://vnktsh.com/downloads/NetSpeed-1.1.0.apk",
       "https://vnktsh.com/downloads/NetSpeed-1.0.0.dmg"
     ],
     "offers": {
@@ -87,8 +88,20 @@
     .menubar-demo .ns { padding: 2px 8px; border-radius: 5px; background: rgba(255, 248, 236, .14); }
     .menubar-demo .dim { opacity: .7; }
     .strip-label { margin: 0 0 8px; text-align: center; font-size: .85rem; font-weight: 600; }
-    /* Both shots fit side by side here, so the arrows have nothing to do. */
-    @media (min-width: 720px) { #gallery .gallery-controls { display: none; } }
+    /* All four shots fit side by side here, so the arrows have nothing to do. */
+    @media (min-width: 1100px) {
+      #gallery .gallery-track { grid-auto-columns: calc((100% - 84px) / 4); }
+      #gallery .gallery-controls { display: none; }
+    }
+    .cost-table { width: 100%; max-width: 640px; margin: 0 auto; border-collapse: collapse; background: var(--card); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow-sm); }
+    .cost-table th, .cost-table td { padding: 14px 20px; text-align: left; border-bottom: 1px solid var(--card-border); }
+    .cost-table tbody tr:last-child > * { border-bottom: none; }
+    .cost-table thead th { font-size: .85rem; color: var(--ink-soft); }
+    .cost-table tbody th { font-weight: 600; color: var(--ink); }
+    .cost-table td { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .cost-table thead th:last-child { text-align: right; }
+    @media (max-width: 480px) { .cost-table th, .cost-table td { padding: 12px 14px; } }
+    .cost-note { max-width: 640px; margin: 16px auto 36px; font-size: .9rem; color: var(--ink-soft); }
     #gallery .gallery-track { justify-content: safe center; }
     .statusbar-shot {
       display: block; width: 156px; height: auto; margin: 0 auto 32px;
@@ -133,12 +146,13 @@
       <div class="container">
         <a href="../../apps.html" class="back-link">← Back to Apps</a>
         <img class="ns-hero-icon" src="../../assets/images/netspeed-icon.svg" width="112" height="112" alt="NetSpeed icon: a speed dial with download and upload arrows" />
-        <span class="eyebrow"><span class="dot"></span> Free · Ready to install · v1.0.0</span>
+        <span class="eyebrow"><span class="dot"></span> Free · Ready to install · Android v1.1.0</span>
         <h1>Your internet speed, <span class="gradient-text">right where you can see it.</span></h1>
         <p>
           Many older phones showed a little "1.2 MB/s" beside the clock. Plenty of newer ones
           don't. NetSpeed puts it back: your live download and upload speed in the Android status bar,
-          or in the Mac menu bar.
+          or in the Mac menu bar. New on Android: a home screen widget, and how much battery
+          goes while you use each app.
         </p>
         <p style="max-width:580px;margin:0 auto 28px;">
           It's a tiny download (under 300 KB), it never uses data itself, and it costs nothing — no ads,
@@ -199,6 +213,8 @@
             <h3>On Android: in the status bar</h3>
             <p>The speed sits up top beside your other icons, updated every second: download and upload added together. Pull down for download and upload separately and how much you've used.</p>
             <ul class="check-list">
+              <li>A 2×2 home screen widget</li>
+              <li>Battery use while each app is open</li>
               <li>Wi-Fi and mobile data together</li>
               <li>Pauses while the screen is off</li>
               <li>Comes back by itself after a restart</li>
@@ -228,7 +244,7 @@
       <div class="container">
         <div class="section-head">
           <h2>Have a look</h2>
-          <p>On a Mac it's text in the menu bar. On Android it's the number in the status bar, and a small app to switch it on.</p>
+          <p>On a Mac it's text in the menu bar. On Android it's the number in the status bar, a widget, and a small app to switch it on. The Android pictures come from a simulated phone, so treat the battery figures as examples.</p>
         </div>
 
         <p class="strip-label">On a Mac</p>
@@ -245,14 +261,26 @@
           <ol class="gallery-track" tabindex="0" aria-label="NetSpeed screenshots">
             <li class="gallery-slide">
               <figure>
-                <div class="shot"><img src="../../assets/images/netspeed/app.png" width="600" height="1333" loading="lazy" alt="The NetSpeed app: its dial logo, live download and upload speeds on a card, and a Remove from status bar button." style="object-position:top;" /></div>
-                <figcaption><span class="shot-num">01</span><strong>The app</strong>One screen: the live speed, and the button that switches it on or off.</figcaption>
+                <div class="shot"><img src="../../assets/images/netspeed/app.webp" width="600" height="1333" loading="lazy" alt="The NetSpeed app: its dial logo, live download and upload speeds on a card, and a Switch off button." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">01</span><strong>The app</strong>The live speed, and the button that switches it on or off.</figcaption>
               </figure>
             </li>
             <li class="gallery-slide">
               <figure>
-                <div class="shot"><img src="../../assets/images/netspeed/shade.png" width="600" height="1333" loading="lazy" alt="Android notification shade: NetSpeed showing download and upload speeds, data used since it started, and a Stop button." style="object-position:top;" /></div>
-                <figcaption><span class="shot-num">02</span><strong>Pull down</strong>Download and upload separately, what you've used, and a Stop button.</figcaption>
+                <div class="shot"><img src="../../assets/images/netspeed/widget.webp" width="600" height="1333" loading="lazy" alt="An Android home screen with the NetSpeed widget showing download speed, upload speed and battery use per hour." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">02</span><strong>The widget</strong>Two squares by two on your home screen, refreshed every two seconds.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide">
+              <figure>
+                <div class="shot"><img src="../../assets/images/netspeed/shade.webp" width="600" height="1333" loading="lazy" alt="Android notification shade: NetSpeed showing download and upload speeds, battery use for the app that is open, data used since it started, and a Stop button." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">03</span><strong>Pull down</strong>Download and upload separately, battery use for the app you have open, and data used.</figcaption>
+              </figure>
+            </li>
+            <li class="gallery-slide">
+              <figure>
+                <div class="shot"><img src="../../assets/images/netspeed/battery.webp" width="600" height="1333" loading="lazy" alt="The battery part of the NetSpeed app: what the phone is drawing now, battery use per app, and a check of what NetSpeed itself costs." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">04</span><strong>Battery</strong>What went while each app was open, and what NetSpeed costs you.</figcaption>
               </figure>
             </li>
           </ol>
@@ -261,7 +289,7 @@
             <button type="button" class="gallery-btn" data-dir="-1" aria-label="Previous screenshot">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
             </button>
-            <span class="gallery-count" aria-live="polite"><span data-current>1</span> / 2</span>
+            <span class="gallery-count" aria-live="polite"><span data-current>1</span> / 4</span>
             <button type="button" class="gallery-btn" data-dir="1" aria-label="Next screenshot">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
             </button>
@@ -292,9 +320,9 @@
               </svg>
             </div>
             <h3>Android</h3>
-            <p class="dl-meta">Version 1.0.0 · 33 KB · Android 8.0 or newer</p>
+            <p class="dl-meta">Version 1.1.0 · 52 KB · Android 8.0 or newer</p>
 
-            <a href="../../downloads/NetSpeed-1.0.0.apk" class="btn btn-plat btn-block" download>
+            <a href="../../downloads/NetSpeed-1.1.0.apk" class="btn btn-plat btn-block" download>
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
                 <path d="M12 3v11" />
@@ -305,7 +333,9 @@
 
             <p class="dl-meta" style="margin:16px 0 0;"><strong>Check your settings first.</strong>
               Some phones, including many from Xiaomi, OnePlus and Oppo, already have a network
-              speed switch in their status bar settings. If yours does, you don't need this.</p>
+              speed switch in their status bar settings. If yours does, you may not need this.</p>
+            <p class="dl-meta" style="margin:12px 0 0;"><strong>It uses some battery</strong> while
+              the screen is on. <a href="#battery" style="color:var(--link);font-weight:600;">Here's how much, next to a video</a>.</p>
 
             <ol class="dl-steps">
               <li>Tap <strong>Download now</strong>, then open the file when it finishes.</li>
@@ -316,11 +346,17 @@
                 <strong>More details → Install anyway</strong>.</li>
               <li>Open NetSpeed, tap <strong>Show in status bar</strong> and allow notifications —
                 Android only lets an app draw in the status bar through a notification.</li>
+              <li><strong>For the widget:</strong> tap <strong>Add the 2×2 home screen widget</strong> in the app.</li>
+              <li><strong>To see battery use by app (optional):</strong> tap <strong>Open Usage access</strong>
+                and switch NetSpeed on. If Android calls it a restricted setting, go back, tap
+                <strong>Open App info</strong>, then <strong>⋮ → Allow restricted settings</strong>, and try
+                again. Newer phones ask this of any app that didn't come from a store.</li>
+              <li><strong>Already have 1.0.0?</strong> Install this over it. Your settings stay.</li>
             </ol>
 
             <div class="dl-foot">
               <p class="dl-meta" style="margin:0;">SHA-256 — check your download matches:</p>
-              <p class="hash">b7183ba44c474ae93444e7f07d443d97cb7f10a067aa49cee22c26763ba3e916</p>
+              <p class="hash">9ff23a6a753ef3d73ed31a24592fedf700f8c47e10b9b7d6f3c501bd136b96cf</p>
             </div>
           </div>
 
@@ -387,7 +423,7 @@
           <h2>What it shows, and what it doesn't</h2>
           <p>Worth knowing before you install it, so the number never misleads you.</p>
         </div>
-        <div class="grid grid-3">
+        <div class="grid grid-2">
           <div class="card">
             <div class="icon-tile tile-amber">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
@@ -413,6 +449,17 @@
           <div class="card">
             <div class="icon-tile tile-terracotta">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="7" width="16" height="10" rx="2" />
+                <path d="M21.5 10.5v3" />
+                <path d="M6 10.5v3" />
+              </svg>
+            </div>
+            <h3>Battery use is the whole phone's</h3>
+            <p>Android doesn't tell ordinary apps what each app used. NetSpeed adds up what left the battery while an app was open, so the screen, signal and background work are in there too. It can't measure while you charge, and some phones report it poorly or not at all.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-ink">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" />
                 <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" />
               </svg>
@@ -424,8 +471,75 @@
       </div>
     </section>
 
+    <!-- ================= WHAT IT COSTS ================= -->
+    <section class="section reveal" id="battery">
+      <div class="container">
+        <div class="section-head">
+          <h2>What checking your speed costs</h2>
+          <p>
+            NetSpeed uses battery too. While the screen is on it reads the speed every second and
+            redraws the number. Here's how that compares with something you'd be doing at the same time.
+          </p>
+        </div>
+        <table class="cost-table" aria-label="Processor time used in one minute">
+          <thead>
+            <tr><th scope="col">In one minute</th><th scope="col">Processor time</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Playing a video in Chrome</th><td>about 106 seconds</td></tr>
+            <tr><th scope="row">NetSpeed, updating every second</th><td>2 to 4 seconds</td></tr>
+          </tbody>
+        </table>
+        <p class="cost-note">
+          Measured on Android's phone simulator, not a real phone, so take it as a rough guide. A minute can
+          hold more than 60 seconds of work because phones have several processor cores. Real phones hand video
+          to a dedicated chip, so on yours the video would look lighter and the gap would be smaller. It also
+          leaves out the screen and the signal, which NetSpeed doesn't add to. Nearly all of NetSpeed's share is
+          Android redrawing the number in the status bar.
+        </p>
+
+        <div class="grid grid-2">
+          <div class="card">
+            <div class="icon-tile tile-sage">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="7" width="16" height="10" rx="2" />
+                <path d="M21.5 10.5v3" />
+                <path d="M6.5 12.2l2.4 2.3 5-5" />
+              </svg>
+            </div>
+            <h3>See it on your own phone</h3>
+            <p>
+              The Android app has a 4-minute battery check. Start it, then put on a video. NetSpeed switches
+              itself off and on, watches how fast the battery drains each way, and tells you its share.
+            </p>
+            <ul class="check-list">
+              <li>Keep the phone unplugged and the screen on</li>
+              <li>If its share is too small to pick out, it says so and gives an upper limit</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v9" />
+                <path d="M7.1 6.6a7 7 0 1 0 9.8 0" />
+              </svg>
+            </div>
+            <h3>Keep it low</h3>
+            <p>
+              It only costs you while the screen is on, and least when nothing is moving. If you just want a
+              quick look, switch it on, check, and tap <strong>Stop</strong> in the notification.
+            </p>
+            <ul class="check-list">
+              <li>Nothing runs while the screen is off</li>
+              <li>You can switch battery use off and keep the speed</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= WHY IT'S SAFE ================= -->
-    <section class="section reveal" id="safety">
+    <section class="section section-alt reveal" id="safety">
       <div class="container">
         <div class="section-head">
           <h2>Light, private, and checkable</h2>
@@ -462,11 +576,12 @@
                 <path d="M13 2 4 14h7l-1 8 9-12h-7Z" />
               </svg>
             </div>
-            <h3>Easy on the battery</h3>
+            <h3>It rests when you do</h3>
             <p>
-              Once a second it reads two numbers and does a subtraction. On Android it skips the
-              update when the number hasn't changed and stops entirely while the screen is off.
-              On the Mac it was tested on, it used about a quarter of a second of processor time a minute.
+              On Android it stops entirely while the screen is off, and skips the redraw when
+              nothing has changed. On the Mac it was tested on, it used about a quarter of a second
+              of processor time a minute, under half a percent of one core.
+              <a href="#battery" style="color:var(--link);font-weight:600;">What it costs on a phone</a>.
             </p>
           </div>
 
@@ -508,7 +623,7 @@
     </section>
 
     <!-- ================= CTA ================= -->
-    <section class="section section-alt reveal">
+    <section class="section reveal">
       <div class="container">
         <div class="section-head">
           <h2>Why I built this</h2>

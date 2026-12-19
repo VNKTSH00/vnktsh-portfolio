@@ -51,15 +51,15 @@ future version really came from here.
   Check yours with:  apksigner verify --print-certs Marginalia-1.0.0.apk
 
 
-NetSpeed 1.0.0 — file fingerprints
-==================================
+NetSpeed — file fingerprints (Android 1.1.0, Mac 1.0.0)
+=======================================================
 
-  macOS / Linux:  shasum -a 256 NetSpeed-1.0.0.apk
-  Windows:        certutil -hashfile NetSpeed-1.0.0.apk SHA256
+  macOS / Linux:  shasum -a 256 NetSpeed-1.1.0.apk
+  Windows:        certutil -hashfile NetSpeed-1.1.0.apk SHA256
 
 SHA-256
 -------
-b7183ba44c474ae93444e7f07d443d97cb7f10a067aa49cee22c26763ba3e916  NetSpeed-1.0.0.apk
+9ff23a6a753ef3d73ed31a24592fedf700f8c47e10b9b7d6f3c501bd136b96cf  NetSpeed-1.1.0.apk
 552008df4398dd853a5a8a3b738ebb546d9aa6a378e367292893f20dc30e8a5c  NetSpeed-1.0.0.dmg
 
 Android signing certificate
@@ -71,7 +71,7 @@ fingerprint is how you know a future version really came from here.
   SHA-256  ef:e1:99:a7:dd:7f:84:2a:fb:42:bb:de:12:ec:92:18:0b:36:de:0e:ab:64:94:35:ff:a6:65:65:2d:fe:ae:bc
   SHA-1    39:b1:4a:8d:36:f9:ee:67:0d:95:02:2f:dd:ec:15:c0:60:22:36:1f
 
-  Check yours with:  apksigner verify --print-certs NetSpeed-1.0.0.apk
+  Check yours with:  apksigner verify --print-certs NetSpeed-1.1.0.apk
 
 
 PDF Editor Lite 1.0.0 — file fingerprints

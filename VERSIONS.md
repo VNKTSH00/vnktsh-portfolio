@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.21.0 — 20 December 2026
+
+NetSpeed 1.1.0 for Android: a 2x2 home screen widget, battery use while each app is open, and a 4-minute check of what NetSpeed itself costs. The page compares its cost with playing a video.
+
 ## v1.20.0 — 20 December 2026
 
 PDF Editor Lite: arrange, add to and make PDFs. Features page, privacy policy, the browser version at apps/pdf-editor/app/, and downloads for Windows (beta), Mac and Android.
