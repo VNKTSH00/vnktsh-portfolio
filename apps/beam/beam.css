@@ -282,3 +282,6 @@
   .beam-spinner span { animation: none; opacity: 1; }
   .xfer-bar-fill { transition: none; }
 }
+
+/* Troubleshooting line on the error screen: small, selectable, wraps anywhere. */
+.beam-detail { max-width: 520px; margin: 4px auto 18px; font-size: 0.78rem; overflow-wrap: anywhere; user-select: text; }

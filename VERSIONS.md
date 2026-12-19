@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.15.2 — 19 December 2026
+
+Beam: when a connection fails, the error screen now shows a troubleshooting line (which step it reached, what kinds of address each device offered, where the connection check stopped). beam.js/css ?v=2.
+
 ## v1.15.1 — 19 December 2026
 
 Apps page grid grows with the menu: two apps sit as a centred pair, a third makes three columns, more wrap onto the next row.

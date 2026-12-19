@@ -1,5 +1,5 @@
 {
-  "version": "1.15.1",
-  "released": "2026-12-19T08:47:42Z",
-  "note": "Apps page grid grows with the menu: two apps sit as a centred pair, a third makes three columns, more wrap onto the next row."
+  "version": "1.15.2",
+  "released": "2026-12-19T09:58:03Z",
+  "note": "Beam: when a connection fails, the error screen now shows a troubleshooting line (which step it reached, what kinds of address each device offered, where the connection check stopped). beam.js/css ?v=2."
 }

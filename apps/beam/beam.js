@@ -81,10 +81,12 @@ const ERRORS = {
     'Beam needs WebRTC, which every current version of Chrome, Edge, Firefox and Safari has. Try updating, or open this page in one of those.'],
 };
 
-function showError(key) {
+function showError(key, detail = '') {
   const [title, text] = ERRORS[key] || ERRORS.server;
   $('error-title').textContent = title;
   $('error-text').textContent = text;
+  $('error-detail').textContent = detail;
+  $('error-detail').hidden = !detail;
   show('error');
   announce(title);
 }
@@ -98,6 +100,7 @@ function newSession(role) {
     pendingCandidates: [], sigChain: Promise.resolve(),
     timers: new Set(), verifiedLocal: false, verifiedRemote: false,
     peerName: 'the other device', chunk: 16384,
+    diag: { stage: 'starting', here: new Set(), there: new Set(), ice: 'new', started: Date.now() },
     sendQueue: [], sending: null, recv: null, waiters: [],
   };
 }
@@ -160,8 +163,36 @@ function endSession(notifyPeer, flush = notifyPeer) {
 }
 
 function fail(key, flush = false) {
+  const detail = S && DIAG_ERRORS.has(key) ? diagText(S) : '';
   endSession(false, flush);
-  showError(key);
+  showError(key, detail);
+}
+
+// ---------- troubleshooting details ----------
+// What the error screen prints under the message, so a failed attempt says
+// how far it got: which step, which kinds of address each side offered, and
+// where the connection check stopped. Addresses themselves are never shown.
+
+const DIAG_ERRORS = new Set(['noroute', 'lost', 'server']);
+
+function candKind(c) {
+  const str = typeof c === 'string' ? c : (c && c.candidate) || '';
+  const parts = str.split(' ');
+  const i = parts.indexOf('typ');
+  if (i < 0) return null;
+  const type = parts[i + 1];
+  const addr = parts[4] || '';
+  if (type === 'host') return addr.endsWith('.local') ? 'local' : (addr.includes(':') ? 'local-v6' : 'local-ip');
+  if (type === 'srflx') return addr.includes(':') ? 'public-v6' : 'public-v4';
+  return type; // prflx or relay
+}
+
+function diagText(s) {
+  const d = s.diag;
+  const list = (set) => (set.size ? [...set].sort().join(', ') : 'none');
+  const secs = Math.round((Date.now() - d.started) / 1000);
+  return `Details: ${s.role} · reached "${d.stage}" · check ${d.ice} after ${secs}s · `
+    + `this device offered ${list(d.here)} · the other offered ${list(d.there)} · ${ME}`;
 }
 
 // ---------- signalling ----------
@@ -214,13 +245,16 @@ function sendSignal(data) {
 function onSignal(msg) {
   switch (msg.t) {
     case 'room':
+      S.diag.stage = 'room made';
       if (S.role === 'host' && /^\d{6}$/.test(msg.code)) showHosting(msg.code, msg.expiresIn);
       break;
     case 'joined':
+      S.diag.stage = 'joined room';
       $('connecting-text').textContent = 'Found the room. Connecting…';
       startPeer(false);
       break;
     case 'peer-joined':
+      S.diag.stage = 'other device joined';
       $('connecting-text').textContent = 'Someone joined. Connecting…';
       show('connecting');
       startPeer(true);
@@ -282,7 +316,13 @@ async function startPeer(isOfferer) {
   const s = S;
   const pc = new RTCPeerConnection({ iceServers: ICE_SERVERS });
   s.pc = pc;
-  pc.onicecandidate = (e) => { if (e.candidate && S === s) sendSignal({ candidate: e.candidate.toJSON() }); };
+  pc.onicecandidate = (e) => {
+    if (!e.candidate || S !== s) return;
+    const k = candKind(e.candidate.candidate);
+    if (k) s.diag.here.add(k);
+    sendSignal({ candidate: e.candidate.toJSON() });
+  };
+  pc.oniceconnectionstatechange = () => { if (S === s) s.diag.ice = pc.iceConnectionState; };
   pc.onconnectionstatechange = () => onPcState(s, pc);
   s.connectTimer = later(() => { if (!s.connected) fail('noroute'); }, CONNECT_TIMEOUT_MS);
   if (isOfferer) {
@@ -290,6 +330,7 @@ async function startPeer(isOfferer) {
     try {
       await pc.setLocalDescription(await pc.createOffer());
       sendSignal({ description: { type: pc.localDescription.type, sdp: pc.localDescription.sdp } });
+      s.diag.stage = 'sent offer';
     } catch {
       if (S === s) fail('noroute');
     }
@@ -308,6 +349,7 @@ async function handleSignal(data) {
     // Host makes the offer, guest answers; anything else is out of turn.
     if (!((type === 'offer' && s.role === 'guest') || (type === 'answer' && s.role === 'host'))) return;
     await pc.setRemoteDescription({ type, sdp });
+    s.diag.stage = type === 'offer' ? 'got offer' : 'got answer';
     if (type === 'offer') {
       await pc.setLocalDescription(await pc.createAnswer());
       sendSignal({ description: { type: pc.localDescription.type, sdp: pc.localDescription.sdp } });
@@ -316,6 +358,8 @@ async function handleSignal(data) {
     s.pendingCandidates = [];
     for (const c of queued) await pc.addIceCandidate(c).catch(() => {});
   } else if (data.candidate) {
+    const k = candKind(data.candidate);
+    if (k) s.diag.there.add(k);
     if (pc.remoteDescription) await pc.addIceCandidate(data.candidate).catch(() => {});
     else s.pendingCandidates.push(data.candidate);
   }
