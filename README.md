@@ -157,7 +157,7 @@ Live network speed in the Android status bar and the Mac menu bar, plus a home
 screen widget and battery use on Android. Same shape as MoneyBook: a features
 page, a privacy policy, and the `.apk` and `.dmg` in `downloads/`, built from the
 `../netspeed` project (see its README). The two are numbered separately (Android
-1.1.0, Mac 1.0.0). No iPhone version is possible, and there's no Windows one yet.
+1.1.1, Mac 1.0.0). No iPhone version is possible, and there's no Windows one yet.
 
 The battery comparison on the page (`#battery`) was measured on an Android
 emulator and says so. Replace it with a real phone's figure when there is one:

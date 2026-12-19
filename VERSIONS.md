@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.21.1 — 20 December 2026
+
+NetSpeed 1.1.1 for Android: clearer steps for switching on battery use by app. Newer phones grey that switch out until it has been tapped once, and the page and the app now say so.
+
 ## v1.21.0 — 20 December 2026
 
 NetSpeed 1.1.0 for Android: a 2x2 home screen widget, battery use while each app is open, and a 4-minute check of what NetSpeed itself costs. The page compares its cost with playing a video.
