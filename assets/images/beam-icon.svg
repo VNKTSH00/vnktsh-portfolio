@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Beam: a phone sending to a laptop -->
+  <rect x="10" y="30" width="30" height="54" rx="6" stroke="#2a1f16" stroke-width="5"/>
+  <line x1="21" y1="75" x2="29" y2="75" stroke="#2a1f16" stroke-width="5"/>
+  <rect x="66" y="38" width="44" height="30" rx="4" stroke="#2a1f16" stroke-width="5"/>
+  <path d="M58 80h60" stroke="#2a1f16" stroke-width="5"/>
+  <path d="M44 56h16" stroke="#c2603a" stroke-width="6"/>
+  <path d="M52 47l9 9-9 9" stroke="#c2603a" stroke-width="6"/>
+</svg>

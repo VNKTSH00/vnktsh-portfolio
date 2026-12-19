@@ -97,9 +97,29 @@ vnktsh-portfolio/
 └── apps/                     One folder per app, its own detail page(s)
     ├── _template/               Copy this to scaffold a new app page
     │   └── index.html
-    └── money-book/              MoneyBook's detail page (what it does, features)
-        └── index.html
+    ├── money-book/              MoneyBook's detail page (what it does, features)
+    │   └── index.html
+    └── beam/                    Beam: browser-to-browser file sending (the app itself)
+        ├── index.html             page + the app's views
+        ├── beam.js                pairing, WebRTC, transfers, progress
+        ├── lib.js / qr.js         pure helpers / QR encoder (no third-party code)
+        ├── opfs-worker.js         writes incoming files to browser storage
+        └── beam.css
 ```
+
+## Beam (apps/beam/)
+
+Beam is the one page here that's an app rather than a description of one:
+two people open it on devices on the same Wi-Fi, one makes a code, the other
+joins, and files of any size go straight between the browsers over WebRTC.
+
+It needs one small server, a matchmaker that pairs the two browsers and then
+steps aside. That lives in its own project, `../beam-signal/` (a Cloudflare
+Worker), along with its deploy steps, security notes and tests. Until it's
+deployed and its address is set in the `beam-signal` meta tag in
+`apps/beam/index.html`, the page shows "Almost ready", so it's safe to ship
+before then. Not linked from `apps.html` or `sitemap.xml` yet: add the card
+and the URL once it's been tried on real phones.
 
 ## Adding a new app
 

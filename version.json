@@ -1,5 +1,5 @@
 {
-  "version": "1.13.1",
-  "released": "2026-10-10T06:59:04Z",
-  "note": "MoneyBook web-app links open in a new tab instead of replacing the site."
+  "version": "1.14.0",
+  "released": "2026-12-19T08:13:45Z",
+  "note": "Beam: send files of any size between two nearby devices, browser to browser, nothing to install. New page apps/beam/, card on the Apps page, sitemap entry."
 }

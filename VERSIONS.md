@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.14.0 — 19 December 2026
+
+Beam: send files of any size between two nearby devices, browser to browser, nothing to install. New page apps/beam/, card on the Apps page, sitemap entry.
+
 ## v1.13.1 — 10 October 2026
 
 MoneyBook web-app links open in a new tab instead of replacing the site.

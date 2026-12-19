@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Locks the page down: scripts only from this site, network only to the
+       Beam matchmaker. If the matchmaker moves to another domain, add it to
+       connect-src as well as to beam-signal below. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' wss://*.workers.dev wss://*.vnktsh.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <title>Beam — Send Files Between Nearby Devices, Free — Venkatesh</title>
+  <meta name="description" content="Beam sends files of any size straight from one device to another on the same Wi-Fi, in the browser. No app, no account, and the files never touch a server." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <!-- EDIT: the matchmaker's WebSocket address once beam-signal is deployed,
+       e.g. wss://beam-signal.YOUR-SUBDOMAIN.workers.dev/ws
+       Left empty, the page explains that Beam isn't switched on yet. -->
+  <meta name="beam-signal" content="wss://beam-signal.venkateshvishwa23.workers.dev/ws" />
+  <link rel="canonical" href="https://vnktsh.com/apps/beam/" />
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vnktsh.com/apps/beam/" />
+  <meta property="og:title" content="Beam — Send Files Between Nearby Devices" />
+  <meta property="og:description" content="Files of any size, straight from one device to another on the same Wi-Fi. No app, no account, never stored on a server." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Beam",
+    "url": "https://vnktsh.com/apps/beam/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any (runs in the browser)",
+    "description": "Send files of any size directly between two nearby devices over the same Wi-Fi, peer to peer, in the browser.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Venkatesh", "url": "https://vnktsh.com/" }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="../../css/style.css?v=26" />
+  <link rel="stylesheet" href="beam.css?v=1" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../apps.html" class="active">Apps</a></li>
+        <li><a href="../../web.html">Web</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+        <li><a href="../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero beam-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../../apps.html" class="back-link">← Back to Apps</a>
+        <span class="eyebrow"><span class="dot"></span> Free · No app · No account</span>
+        <h1>Pass a file <span class="gradient-text">across the table</span>.</h1>
+        <p>
+          Open this page on two devices on the same Wi-Fi. One makes a code, the
+          other joins, and files go straight from one to the other: any size,
+          nothing to install, and never through a server, not even mine.
+        </p>
+      </div>
+    </section>
+
+    <section class="section beam-section" aria-label="Beam">
+      <div class="container">
+        <div class="beam-app" id="beam-app">
+
+          <!-- Not deployed yet -->
+          <div class="beam-view" id="view-setup" hidden>
+            <div class="beam-center">
+              <span class="icon-tile tile-amber" aria-hidden="true">🍳</span>
+              <h2>Almost ready</h2>
+              <p>Beam is still being set up and can’t pair devices yet. Check back soon.</p>
+            </div>
+          </div>
+
+          <!-- Start: make a code, or join one -->
+          <div class="beam-view" id="view-start" hidden>
+            <div class="beam-choice">
+              <div class="beam-option">
+                <span class="beam-step">On one device</span>
+                <h2>Make a code</h2>
+                <p>You’ll get six digits and a QR code for the other device.</p>
+                <button type="button" class="btn btn-primary" id="btn-host">Make a code</button>
+              </div>
+              <div class="beam-or" aria-hidden="true"><span>or</span></div>
+              <form class="beam-option" id="join-form" novalidate>
+                <span class="beam-step">On the other</span>
+                <h2>Join with a code</h2>
+                <label class="beam-label" for="join-code">The code on the other screen</label>
+                <div class="beam-join-row">
+                  <input class="beam-code-input" id="join-code" type="text" inputmode="numeric"
+                         autocomplete="off" autocapitalize="off" spellcheck="false"
+                         maxlength="7" placeholder="482 913" aria-describedby="join-hint" />
+                  <button type="submit" class="btn btn-ghost">Join</button>
+                </div>
+                <p class="beam-hint" id="join-hint" aria-live="polite"></p>
+              </form>
+            </div>
+            <p class="beam-me">This device will show up as <strong id="me-name">this device</strong>. Once you’re connected, either side can send.</p>
+          </div>
+
+          <!-- Host: showing the code -->
+          <div class="beam-view" id="view-hosting" hidden>
+            <div class="beam-hosting">
+              <div class="beam-qr" id="room-qr" aria-hidden="false"></div>
+              <div class="beam-hosting-text">
+                <span class="beam-step">Your code</span>
+                <p class="beam-code" id="room-code" aria-live="polite">— — —</p>
+                <p>On the other device, scan the QR code with the camera, or open
+                  <strong>vnktsh.com/apps/beam</strong> and type the code.</p>
+                <p class="beam-link-row">
+                  <code id="room-link"></code>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-copy-link">Copy link</button>
+                  <button type="button" class="btn btn-sm btn-ghost" id="btn-share-link" hidden>Share…</button>
+                </p>
+                <p class="beam-status" id="host-status" aria-live="polite">Waiting for the other device…</p>
+                <p class="beam-hint">Code works for <span id="room-expiry">10:00</span>, for one device only.</p>
+                <button type="button" class="btn btn-sm btn-ghost" id="btn-cancel-host">Cancel</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Connecting -->
+          <div class="beam-view" id="view-connecting" hidden>
+            <div class="beam-center">
+              <div class="beam-spinner" aria-hidden="true"><span></span><span></span><span></span></div>
+              <p class="beam-status" id="connecting-text">Connecting…</p>
+              <button type="button" class="btn btn-sm btn-ghost" id="btn-cancel-connecting">Cancel</button>
+            </div>
+          </div>
+
+          <!-- Safety check -->
+          <div class="beam-view" id="view-verify" hidden>
+            <div class="beam-center">
+              <span class="beam-step">Connected to <span class="peer-name">the other device</span></span>
+              <h2>One quick check</h2>
+              <p>Make sure the other screen shows these same four, in the same order.</p>
+              <div class="beam-sas" id="sas" role="img"></div>
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary" id="btn-sas-match">They match</button>
+                <button type="button" class="btn btn-ghost" id="btn-sas-mismatch">They don’t</button>
+              </div>
+              <p class="beam-hint">Matching symbols prove you’re connected straight to each other, with nobody in between.</p>
+            </div>
+          </div>
+
+          <!-- Connected: send files -->
+          <div class="beam-view" id="view-connected" hidden>
+            <div class="beam-peer">
+              <span class="beam-peer-dot" aria-hidden="true"></span>
+              <div class="beam-peer-text">
+                <strong>Connected to <span class="peer-name">the other device</span></strong>
+                <span id="peer-route">Direct, peer to peer</span>
+                <span id="peer-verified"></span>
+              </div>
+              <button type="button" class="btn btn-sm btn-ghost" id="btn-disconnect">Disconnect</button>
+            </div>
+            <div class="beam-drop" id="drop-zone">
+              <p class="beam-drop-title">Drop files here, or</p>
+              <button type="button" class="btn btn-primary" id="btn-pick">Choose files</button>
+              <input type="file" id="file-input" multiple hidden />
+              <p class="beam-hint">Any size. They’ll be asked to accept before anything is sent.</p>
+            </div>
+            <p class="beam-keep-open" id="keep-open" hidden>
+              Keep this page open and the screen on until it finishes, on both devices.
+            </p>
+          </div>
+
+          <!-- Something went wrong -->
+          <div class="beam-view" id="view-error" hidden>
+            <div class="beam-center">
+              <span class="icon-tile tile-terracotta" aria-hidden="true">🫖</span>
+              <h2 id="error-title">Something went wrong</h2>
+              <p id="error-text"></p>
+              <button type="button" class="btn btn-primary" id="btn-restart">Start again</button>
+            </div>
+          </div>
+
+          <noscript>
+            <div class="beam-center"><p>Beam runs in your browser, so it needs JavaScript switched on.</p></div>
+          </noscript>
+        </div>
+
+        <!-- Transfers (stay listed after disconnecting, so received files can still be saved) -->
+        <div class="beam-xfers" id="xfers-wrap" hidden>
+          <h2 class="beam-xfers-title">Transfers</h2>
+          <p class="beam-hint">Received files are kept in this browser only until you save them or leave the page.</p>
+          <ul class="beam-xfer-list" id="xfers"></ul>
+        </div>
+
+        <p class="beam-sr" id="beam-live" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it works</h2>
+          <p>Three steps, and only the first one needs the internet.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <div class="icon-tile tile-terracotta">🔢</div>
+            <h3>Find each other</h3>
+            <p>The code lets the two browsers find each other. A tiny matchmaker
+              passes a few kilobytes of connection details between them, then hangs up.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-amber">🍋</div>
+            <h3>Check the symbols</h3>
+            <p>Both screens show four symbols worked out from each side’s
+              encryption keys. If they match, nobody is in between.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-sage">📦</div>
+            <h3>Straight across</h3>
+            <p>Files stream directly between the devices, a slice at a time, over
+              your own network. The other side accepts first, and both see progress, speed and time left.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SAFETY ================= -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Is it safe?</h2>
+          <p>What Beam does with your files, plainly.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Encrypted end to end</h3>
+            <ul class="check-list">
+              <li>Every byte travels over WebRTC’s mandatory encryption (DTLS), between your two devices only</li>
+              <li>The matchmaker never sees a file, a file name or a size. There is no relay server it could pass through</li>
+              <li>The four symbols catch anyone trying to sit in the middle, the matchmaker included</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Nothing kept, nothing forced</h3>
+            <ul class="check-list">
+              <li>No account and no sign-in, so there is nothing to leak</li>
+              <li>Codes are random, work for one device and expire after 10 minutes</li>
+              <li>Nothing arrives until you accept it. Files are never opened automatically, and names are cleaned so they can’t hide where they land</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GOOD TO KNOW ================= -->
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <h2>Good to know</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Network</h3>
+            <p>Both devices need internet for a moment to find each other. After
+              that it’s just your Wi-Fi. Guest, office, school and hotel Wi-Fi
+              often keeps devices apart; a phone’s hotspot usually works.</p>
+          </div>
+          <div class="card">
+            <h3>Big files</h3>
+            <p>Chrome and Edge on a computer save straight into a file or folder
+              you pick, so size is only limited by your disk. Phones and other
+              browsers keep it in browser storage, then you tap Save.</p>
+          </div>
+          <div class="card">
+            <h3>Stay on the page</h3>
+            <p>Keep both screens on until it’s done. Beam asks the device to stay
+              awake, but a phone that locks or switches apps may drop the
+              connection, and a dropped transfer starts again from the beginning.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Did it get there?</h2>
+          <p>There’s nothing to buy. The only thing I’d like back is how it went, good or bad.</p>
+          <a href="../../contact.html" class="btn btn-primary">Tell me what you thought</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+      <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+      <ul class="footer-links">
+        <li><a href="../../apps.html">Apps</a></li>
+        <li><a href="../../web.html">Web</a></li>
+        <li><a href="../../about.html">About</a></li>
+        <li><a href="../../contact.html">Contact</a></li>
+      </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../js/main.js?v=6"></script>
+  <script type="module" src="beam.js?v=1"></script>
+</body>
+</html>
