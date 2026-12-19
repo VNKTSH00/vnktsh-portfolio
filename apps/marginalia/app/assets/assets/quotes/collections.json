@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "stoicism",
+      "kind": "tradition",
+      "name": "Stoicism",
+      "blurb": "Endurance, reason, and what is within your control.",
+      "emoji": "🏛️"
+    },
+    {
+      "id": "existentialism",
+      "kind": "tradition",
+      "name": "Existentialism",
+      "blurb": "Freedom, dread, and the burden of choosing yourself.",
+      "emoji": "🌀"
+    },
+    {
+      "id": "absurdism",
+      "kind": "tradition",
+      "name": "Absurdism",
+      "blurb": "Living fully in a universe that owes you no answer.",
+      "emoji": "🎭"
+    },
+    {
+      "id": "taoism",
+      "kind": "tradition",
+      "name": "Taoism",
+      "blurb": "Yielding, emptiness, and the way that cannot be named.",
+      "emoji": "🌊"
+    },
+    {
+      "id": "zen",
+      "kind": "tradition",
+      "name": "Zen & Buddhism",
+      "blurb": "Attention, impermanence, and the end of grasping.",
+      "emoji": "🪷"
+    },
+    {
+      "id": "sufi",
+      "kind": "tradition",
+      "name": "Sufi & Mystic",
+      "blurb": "Longing, surrender, and the beloved within.",
+      "emoji": "🕯️"
+    },
+    {
+      "id": "ancient",
+      "kind": "tradition",
+      "name": "Greece & Rome",
+      "blurb": "The first questions, still unanswered.",
+      "emoji": "🏺"
+    },
+    {
+      "id": "enlightenment",
+      "kind": "tradition",
+      "name": "Enlightenment",
+      "blurb": "Reason against inherited authority.",
+      "emoji": "💡"
+    },
+    {
+      "id": "german_idealism",
+      "kind": "tradition",
+      "name": "German Philosophy",
+      "blurb": "Will, spirit, and the limits of knowing.",
+      "emoji": "🧠"
+    },
+    {
+      "id": "transcendental",
+      "kind": "tradition",
+      "name": "Transcendentalism",
+      "blurb": "Self-reliance, wildness, and the sufficiency of now.",
+      "emoji": "🌲"
+    },
+    {
+      "id": "confucian",
+      "kind": "tradition",
+      "name": "Confucian Thought",
+      "blurb": "Character, duty, and the long practice of becoming good.",
+      "emoji": "📜"
+    },
+    {
+      "id": "romantic_poetry",
+      "kind": "tradition",
+      "name": "Romantic Poetry",
+      "blurb": "Beauty, terror, and the sublime.",
+      "emoji": "🌹"
+    },
+    {
+      "id": "modern_poetry",
+      "kind": "tradition",
+      "name": "Modern Poetry",
+      "blurb": "Plain speech carrying difficult weight.",
+      "emoji": "✒️"
+    },
+    {
+      "id": "russian_novel",
+      "kind": "tradition",
+      "name": "Russian Novels",
+      "blurb": "Suffering examined at full length.",
+      "emoji": "❄️"
+    },
+    {
+      "id": "victorian_novel",
+      "kind": "tradition",
+      "name": "19th Century Novels",
+      "blurb": "Manners, money, and moral reckoning.",
+      "emoji": "🎩"
+    },
+    {
+      "id": "modernist",
+      "kind": "tradition",
+      "name": "Modernist Fiction",
+      "blurb": "Interior weather, rendered exactly.",
+      "emoji": "🧩"
+    },
+    {
+      "id": "mortality",
+      "kind": "mood",
+      "name": "Mortality",
+      "blurb": "That it ends, and what that asks of you.",
+      "emoji": "⏳"
+    },
+    {
+      "id": "love",
+      "kind": "mood",
+      "name": "Love",
+      "blurb": "Its arrival, its cost, its persistence.",
+      "emoji": "❤️"
+    },
+    {
+      "id": "solitude",
+      "kind": "mood",
+      "name": "Solitude",
+      "blurb": "Being alone without being lonely.",
+      "emoji": "🌙"
+    },
+    {
+      "id": "courage",
+      "kind": "mood",
+      "name": "Courage",
+      "blurb": "Acting before the fear has finished.",
+      "emoji": "🦁"
+    },
+    {
+      "id": "adversity",
+      "kind": "mood",
+      "name": "Adversity",
+      "blurb": "For the hard weeks.",
+      "emoji": "⛰️"
+    },
+    {
+      "id": "time",
+      "kind": "mood",
+      "name": "Time",
+      "blurb": "The one thing never returned to you.",
+      "emoji": "⏰"
+    },
+    {
+      "id": "doubt",
+      "kind": "mood",
+      "name": "Doubt",
+      "blurb": "Not knowing, held honestly.",
+      "emoji": "🌫️"
+    },
+    {
+      "id": "joy",
+      "kind": "mood",
+      "name": "Joy",
+      "blurb": "Delight taken seriously.",
+      "emoji": "☀️"
+    },
+    {
+      "id": "craft",
+      "kind": "mood",
+      "name": "Work & Craft",
+      "blurb": "The discipline of making things.",
+      "emoji": "🔨"
+    },
+    {
+      "id": "nature",
+      "kind": "mood",
+      "name": "Nature",
+      "blurb": "Weather, seasons, and scale.",
+      "emoji": "🍃"
+    },
+    {
+      "id": "friendship",
+      "kind": "mood",
+      "name": "Friendship",
+      "blurb": "The chosen bonds.",
+      "emoji": "🤝"
+    },
+    {
+      "id": "self_knowledge",
+      "kind": "mood",
+      "name": "Self-Knowledge",
+      "blurb": "The hardest subject.",
+      "emoji": "🪞"
+    },
+    {
+      "id": "freedom",
+      "kind": "mood",
+      "name": "Freedom",
+      "blurb": "What it costs to be unowned.",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "beauty",
+      "kind": "mood",
+      "name": "Beauty",
+      "blurb": "Why it stops you.",
+      "emoji": "✨"
+    },
+    {
+      "id": "medieval",
+      "kind": "tradition",
+      "name": "Medieval & Renaissance",
+      "blurb": "Faith, fortune and the examined court.",
+      "emoji": "⚔️"
+    },
+    {
+      "id": "aphorists",
+      "kind": "tradition",
+      "name": "Aphorists",
+      "blurb": "Whole arguments folded into one line.",
+      "emoji": "🗡️"
+    },
+    {
+      "id": "french_novel",
+      "kind": "tradition",
+      "name": "French Novels",
+      "blurb": "Society dissected without mercy.",
+      "emoji": "🥖"
+    },
+    {
+      "id": "american_lit",
+      "kind": "tradition",
+      "name": "American Literature",
+      "blurb": "The frontier, the city, and the self.",
+      "emoji": "🦅"
+    },
+    {
+      "id": "war_poetry",
+      "kind": "tradition",
+      "name": "War Poetry",
+      "blurb": "What the trenches did to the language.",
+      "emoji": "🥀"
+    },
+    {
+      "id": "psychology",
+      "kind": "tradition",
+      "name": "Depth Psychology",
+      "blurb": "The mind turned on itself.",
+      "emoji": "🌗"
+    },
+    {
+      "id": "adventure",
+      "kind": "tradition",
+      "name": "Adventure & Gothic",
+      "blurb": "Islands, monsters, and the dark.",
+      "emoji": "🗺️"
+    },
+    {
+      "id": "thirukkural",
+      "kind": "work",
+      "language": "ta",
+      "name": "திருக்குறள்",
+      "blurb": "வள்ளுவரின் 1330 குறள்கள் — ஆங்கில உரையுடன்.",
+      "emoji": "📜"
+    },
+    {
+      "id": "thirukkural_aram",
+      "kind": "work",
+      "language": "ta",
+      "name": "அறத்துப்பால்",
+      "blurb": "குறள் 1–380 · அறமும் இல்வாழ்க்கையும்.",
+      "emoji": "🪔"
+    },
+    {
+      "id": "thirukkural_porul",
+      "kind": "work",
+      "language": "ta",
+      "name": "பொருட்பால்",
+      "blurb": "குறள் 381–1080 · அரசு, அமைச்சு, வாழ்வியல்.",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "thirukkural_inbam",
+      "kind": "work",
+      "language": "ta",
+      "name": "காமத்துப்பால்",
+      "blurb": "குறள் 1081–1330 · காதலும் ஊடலும்.",
+      "emoji": "🌺"
+    },
+    {
+      "id": "thiruppugazh",
+      "kind": "work",
+      "language": "ta",
+      "name": "திருப்புகழ்",
+      "blurb": "அருணகிரிநாதரின் 1339 பாடல்கள் — 216 தலங்கள்.",
+      "emoji": "🦚"
+    },
+    {
+      "id": "thiruppugazh_arupadai",
+      "kind": "work",
+      "language": "ta",
+      "name": "ஆறுபடை வீடு",
+      "blurb": "முருகனின் ஆறு படைவீடுகளுக்குப் பாடப்பட்டவை.",
+      "emoji": "🏔️"
+    },
+    {
+      "id": "pattinathar",
+      "kind": "work",
+      "language": "ta",
+      "name": "பட்டினத்தார் பாடல்கள்",
+      "blurb": "துறவின் பாடல்கள் — பத்திரகிரியார் புலம்பலுடன்.",
+      "emoji": "🙏"
+    }
+  ]
+}

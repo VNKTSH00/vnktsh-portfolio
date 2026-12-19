@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.16.0 — 19 December 2026
+
+Marginalia: a new app page with Android, macOS and Windows downloads and a web version at apps/marginalia/app/, plus a privacy policy, six screenshots and a card on the Apps page. Beam's icon tiles are now line icons instead of emoji.
+
 ## v1.15.2 — 19 December 2026
 
 Beam: when a connection fails, the error screen now shows a troubleshooting line (which step it reached, what kinds of address each device offered, where the connection check stopped). beam.js/css ?v=2.

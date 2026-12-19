@@ -1,0 +1,1746 @@
+{
+  "version": 1,
+  "authors": [
+    {
+      "id": "marcus_aurelius",
+      "name": "Marcus Aurelius",
+      "era": "121–180",
+      "kind": "philosopher",
+      "traditions": [
+        "stoicism",
+        "ancient"
+      ]
+    },
+    {
+      "id": "seneca",
+      "name": "Seneca",
+      "era": "4 BC–65 AD",
+      "kind": "philosopher",
+      "traditions": [
+        "stoicism",
+        "ancient"
+      ]
+    },
+    {
+      "id": "epictetus",
+      "name": "Epictetus",
+      "era": "50–135",
+      "kind": "philosopher",
+      "traditions": [
+        "stoicism",
+        "ancient"
+      ]
+    },
+    {
+      "id": "musonius",
+      "name": "Musonius Rufus",
+      "era": "25–95",
+      "kind": "philosopher",
+      "traditions": [
+        "stoicism",
+        "ancient"
+      ]
+    },
+    {
+      "id": "heraclitus",
+      "name": "Heraclitus",
+      "era": "535–475 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "socrates",
+      "name": "Socrates",
+      "era": "470–399 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "plato",
+      "name": "Plato",
+      "era": "428–348 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "aristotle",
+      "name": "Aristotle",
+      "era": "384–322 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "epicurus",
+      "name": "Epicurus",
+      "era": "341–270 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "diogenes",
+      "name": "Diogenes",
+      "era": "412–323 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "cicero",
+      "name": "Cicero",
+      "era": "106–43 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "ovid",
+      "name": "Ovid",
+      "era": "43 BC–17 AD",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "sappho",
+      "name": "Sappho",
+      "era": "630–570 BC",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "lao_tzu",
+      "name": "Lao Tzu",
+      "era": "6th c. BC",
+      "kind": "philosopher",
+      "traditions": [
+        "taoism"
+      ]
+    },
+    {
+      "id": "zhuangzi",
+      "name": "Zhuangzi",
+      "era": "369–286 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "taoism"
+      ]
+    },
+    {
+      "id": "confucius",
+      "name": "Confucius",
+      "era": "551–479 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "confucian"
+      ]
+    },
+    {
+      "id": "mencius",
+      "name": "Mencius",
+      "era": "372–289 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "confucian"
+      ]
+    },
+    {
+      "id": "buddha",
+      "name": "The Buddha",
+      "era": "5th c. BC",
+      "kind": "philosopher",
+      "traditions": [
+        "zen"
+      ]
+    },
+    {
+      "id": "dogen",
+      "name": "Dōgen",
+      "era": "1200–1253",
+      "kind": "philosopher",
+      "traditions": [
+        "zen"
+      ]
+    },
+    {
+      "id": "basho",
+      "name": "Matsuo Bashō",
+      "era": "1644–1694",
+      "kind": "poet",
+      "traditions": [
+        "zen"
+      ]
+    },
+    {
+      "id": "shantideva",
+      "name": "Shantideva",
+      "era": "8th century",
+      "kind": "philosopher",
+      "traditions": [
+        "zen"
+      ]
+    },
+    {
+      "id": "rumi",
+      "name": "Rumi",
+      "era": "1207–1273",
+      "kind": "poet",
+      "traditions": [
+        "sufi"
+      ]
+    },
+    {
+      "id": "hafiz",
+      "name": "Hafiz",
+      "era": "1325–1390",
+      "kind": "poet",
+      "traditions": [
+        "sufi"
+      ]
+    },
+    {
+      "id": "khayyam",
+      "name": "Omar Khayyam",
+      "era": "1048–1131",
+      "kind": "poet",
+      "traditions": [
+        "sufi"
+      ]
+    },
+    {
+      "id": "kabir",
+      "name": "Kabir",
+      "era": "1440–1518",
+      "kind": "poet",
+      "traditions": [
+        "sufi"
+      ]
+    },
+    {
+      "id": "gibran",
+      "name": "Kahlil Gibran",
+      "era": "1883–1931",
+      "kind": "poet",
+      "traditions": [
+        "sufi"
+      ]
+    },
+    {
+      "id": "tagore",
+      "name": "Rabindranath Tagore",
+      "era": "1861–1941",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "montaigne",
+      "name": "Michel de Montaigne",
+      "era": "1533–1592",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "pascal",
+      "name": "Blaise Pascal",
+      "era": "1623–1662",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "spinoza",
+      "name": "Baruch Spinoza",
+      "era": "1632–1677",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "voltaire",
+      "name": "Voltaire",
+      "era": "1694–1778",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "era": "1712–1778",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "hume",
+      "name": "David Hume",
+      "era": "1711–1776",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "kant",
+      "name": "Immanuel Kant",
+      "era": "1724–1804",
+      "kind": "philosopher",
+      "traditions": [
+        "german_idealism",
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "hegel",
+      "name": "G.W.F. Hegel",
+      "era": "1770–1831",
+      "kind": "philosopher",
+      "traditions": [
+        "german_idealism"
+      ]
+    },
+    {
+      "id": "schopenhauer",
+      "name": "Arthur Schopenhauer",
+      "era": "1788–1860",
+      "kind": "philosopher",
+      "traditions": [
+        "german_idealism"
+      ]
+    },
+    {
+      "id": "nietzsche",
+      "name": "Friedrich Nietzsche",
+      "era": "1844–1900",
+      "kind": "philosopher",
+      "traditions": [
+        "german_idealism",
+        "existentialism"
+      ]
+    },
+    {
+      "id": "kierkegaard",
+      "name": "Søren Kierkegaard",
+      "era": "1813–1855",
+      "kind": "philosopher",
+      "traditions": [
+        "existentialism"
+      ]
+    },
+    {
+      "id": "camus",
+      "name": "Albert Camus",
+      "era": "1913–1960",
+      "kind": "philosopher",
+      "traditions": [
+        "absurdism",
+        "existentialism"
+      ]
+    },
+    {
+      "id": "sartre",
+      "name": "Jean-Paul Sartre",
+      "era": "1905–1980",
+      "kind": "philosopher",
+      "traditions": [
+        "existentialism"
+      ]
+    },
+    {
+      "id": "beauvoir",
+      "name": "Simone de Beauvoir",
+      "era": "1908–1986",
+      "kind": "philosopher",
+      "traditions": [
+        "existentialism"
+      ]
+    },
+    {
+      "id": "weil",
+      "name": "Simone Weil",
+      "era": "1909–1943",
+      "kind": "philosopher",
+      "traditions": [
+        "existentialism"
+      ]
+    },
+    {
+      "id": "arendt",
+      "name": "Hannah Arendt",
+      "era": "1906–1975",
+      "kind": "philosopher",
+      "traditions": [
+        "existentialism"
+      ]
+    },
+    {
+      "id": "russell",
+      "name": "Bertrand Russell",
+      "era": "1872–1970",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "wittgenstein",
+      "name": "Ludwig Wittgenstein",
+      "era": "1889–1951",
+      "kind": "philosopher",
+      "traditions": [
+        "german_idealism"
+      ]
+    },
+    {
+      "id": "james",
+      "name": "William James",
+      "era": "1842–1910",
+      "kind": "philosopher",
+      "traditions": [
+        "transcendental"
+      ]
+    },
+    {
+      "id": "emerson",
+      "name": "Ralph Waldo Emerson",
+      "era": "1803–1882",
+      "kind": "philosopher",
+      "traditions": [
+        "transcendental"
+      ]
+    },
+    {
+      "id": "thoreau",
+      "name": "Henry David Thoreau",
+      "era": "1817–1862",
+      "kind": "philosopher",
+      "traditions": [
+        "transcendental"
+      ]
+    },
+    {
+      "id": "whitman",
+      "name": "Walt Whitman",
+      "era": "1819–1892",
+      "kind": "poet",
+      "traditions": [
+        "transcendental",
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "dickinson",
+      "name": "Emily Dickinson",
+      "era": "1830–1886",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "shakespeare",
+      "name": "William Shakespeare",
+      "era": "1564–1616",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "milton",
+      "name": "John Milton",
+      "era": "1608–1674",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "dante",
+      "name": "Dante Alighieri",
+      "era": "1265–1321",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "blake",
+      "name": "William Blake",
+      "era": "1757–1827",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "wordsworth",
+      "name": "William Wordsworth",
+      "era": "1770–1850",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "coleridge",
+      "name": "Samuel Taylor Coleridge",
+      "era": "1772–1834",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "byron",
+      "name": "Lord Byron",
+      "era": "1788–1824",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "shelley",
+      "name": "Percy Bysshe Shelley",
+      "era": "1792–1822",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "keats",
+      "name": "John Keats",
+      "era": "1795–1821",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "tennyson",
+      "name": "Alfred, Lord Tennyson",
+      "era": "1809–1892",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "poe",
+      "name": "Edgar Allan Poe",
+      "era": "1809–1849",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "yeats",
+      "name": "W.B. Yeats",
+      "era": "1865–1939",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "rilke",
+      "name": "Rainer Maria Rilke",
+      "era": "1875–1926",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "frost",
+      "name": "Robert Frost",
+      "era": "1874–1963",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "eliot_ts",
+      "name": "T.S. Eliot",
+      "era": "1888–1965",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry",
+        "modernist"
+      ]
+    },
+    {
+      "id": "neruda",
+      "name": "Pablo Neruda",
+      "era": "1904–1973",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "dostoevsky",
+      "name": "Fyodor Dostoevsky",
+      "era": "1821–1881",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel",
+        "existentialism"
+      ]
+    },
+    {
+      "id": "tolstoy",
+      "name": "Leo Tolstoy",
+      "era": "1828–1910",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "chekhov",
+      "name": "Anton Chekhov",
+      "era": "1860–1904",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "turgenev",
+      "name": "Ivan Turgenev",
+      "era": "1818–1883",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "cervantes",
+      "name": "Miguel de Cervantes",
+      "era": "1547–1616",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "goethe",
+      "name": "Johann Wolfgang von Goethe",
+      "era": "1749–1832",
+      "kind": "novelist",
+      "traditions": [
+        "romantic_poetry",
+        "german_idealism"
+      ]
+    },
+    {
+      "id": "austen",
+      "name": "Jane Austen",
+      "era": "1775–1817",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "mary_shelley",
+      "name": "Mary Shelley",
+      "era": "1797–1851",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "hugo",
+      "name": "Victor Hugo",
+      "era": "1802–1885",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "dickens",
+      "name": "Charles Dickens",
+      "era": "1812–1870",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "charlotte_bronte",
+      "name": "Charlotte Brontë",
+      "era": "1816–1855",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "emily_bronte",
+      "name": "Emily Brontë",
+      "era": "1818–1848",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "melville",
+      "name": "Herman Melville",
+      "era": "1819–1891",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "eliot_george",
+      "name": "George Eliot",
+      "era": "1819–1880",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "flaubert",
+      "name": "Gustave Flaubert",
+      "era": "1821–1880",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "twain",
+      "name": "Mark Twain",
+      "era": "1835–1910",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "hardy",
+      "name": "Thomas Hardy",
+      "era": "1840–1928",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "wilde",
+      "name": "Oscar Wilde",
+      "era": "1854–1900",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "conrad",
+      "name": "Joseph Conrad",
+      "era": "1857–1924",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "proust",
+      "name": "Marcel Proust",
+      "era": "1871–1922",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "woolf",
+      "name": "Virginia Woolf",
+      "era": "1882–1941",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "joyce",
+      "name": "James Joyce",
+      "era": "1882–1941",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "kafka",
+      "name": "Franz Kafka",
+      "era": "1883–1924",
+      "kind": "novelist",
+      "traditions": [
+        "modernist",
+        "existentialism"
+      ]
+    },
+    {
+      "id": "hesse",
+      "name": "Hermann Hesse",
+      "era": "1877–1962",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "fitzgerald",
+      "name": "F. Scott Fitzgerald",
+      "era": "1896–1940",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "hemingway",
+      "name": "Ernest Hemingway",
+      "era": "1899–1961",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "steinbeck",
+      "name": "John Steinbeck",
+      "era": "1902–1968",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "borges",
+      "name": "Jorge Luis Borges",
+      "era": "1899–1986",
+      "kind": "novelist",
+      "traditions": [
+        "modernist"
+      ]
+    },
+    {
+      "id": "homer",
+      "name": "Homer",
+      "era": "8th c. BC",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "virgil",
+      "name": "Virgil",
+      "era": "70–19 BC",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "horace",
+      "name": "Horace",
+      "era": "65–8 BC",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "juvenal",
+      "name": "Juvenal",
+      "era": "55–127",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "catullus",
+      "name": "Catullus",
+      "era": "84–54 BC",
+      "kind": "poet",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "lucretius",
+      "name": "Lucretius",
+      "era": "99–55 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "plutarch",
+      "name": "Plutarch",
+      "era": "46–119",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient"
+      ]
+    },
+    {
+      "id": "aesop",
+      "name": "Aesop",
+      "era": "620–564 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient",
+        "aphorists"
+      ]
+    },
+    {
+      "id": "publilius",
+      "name": "Publilius Syrus",
+      "era": "1st c. BC",
+      "kind": "philosopher",
+      "traditions": [
+        "ancient",
+        "aphorists"
+      ]
+    },
+    {
+      "id": "sun_tzu",
+      "name": "Sun Tzu",
+      "era": "544–496 BC",
+      "kind": "philosopher",
+      "traditions": [
+        "confucian"
+      ]
+    },
+    {
+      "id": "augustine",
+      "name": "Augustine",
+      "era": "354–430",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "boethius",
+      "name": "Boethius",
+      "era": "477–524",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "aquinas",
+      "name": "Thomas Aquinas",
+      "era": "1225–1274",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "erasmus",
+      "name": "Erasmus",
+      "era": "1466–1536",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval",
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "machiavelli",
+      "name": "Niccolò Machiavelli",
+      "era": "1469–1527",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "more",
+      "name": "Thomas More",
+      "era": "1478–1535",
+      "kind": "philosopher",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "petrarch",
+      "name": "Petrarch",
+      "era": "1304–1374",
+      "kind": "poet",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "chaucer",
+      "name": "Geoffrey Chaucer",
+      "era": "1343–1400",
+      "kind": "poet",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "la_rochefoucauld",
+      "name": "La Rochefoucauld",
+      "era": "1613–1680",
+      "kind": "philosopher",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "chamfort",
+      "name": "Nicolas Chamfort",
+      "era": "1741–1794",
+      "kind": "philosopher",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "joubert",
+      "name": "Joseph Joubert",
+      "era": "1754–1824",
+      "kind": "philosopher",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "lichtenberg",
+      "name": "G.C. Lichtenberg",
+      "era": "1742–1799",
+      "kind": "philosopher",
+      "traditions": [
+        "aphorists",
+        "german_idealism"
+      ]
+    },
+    {
+      "id": "gracian",
+      "name": "Baltasar Gracián",
+      "era": "1601–1658",
+      "kind": "philosopher",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "bacon",
+      "name": "Francis Bacon",
+      "era": "1561–1626",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "hobbes",
+      "name": "Thomas Hobbes",
+      "era": "1588–1679",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "locke",
+      "name": "John Locke",
+      "era": "1632–1704",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "leibniz",
+      "name": "Gottfried Leibniz",
+      "era": "1646–1716",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "mill",
+      "name": "John Stuart Mill",
+      "era": "1806–1873",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "johnson",
+      "name": "Samuel Johnson",
+      "era": "1709–1784",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment",
+        "aphorists"
+      ]
+    },
+    {
+      "id": "carlyle",
+      "name": "Thomas Carlyle",
+      "era": "1795–1881",
+      "kind": "philosopher",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "ruskin",
+      "name": "John Ruskin",
+      "era": "1819–1900",
+      "kind": "philosopher",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "chesterton",
+      "name": "G.K. Chesterton",
+      "era": "1874–1936",
+      "kind": "novelist",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "shaw",
+      "name": "George Bernard Shaw",
+      "era": "1856–1950",
+      "kind": "novelist",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "santayana",
+      "name": "George Santayana",
+      "era": "1863–1952",
+      "kind": "philosopher",
+      "traditions": [
+        "transcendental"
+      ]
+    },
+    {
+      "id": "freud",
+      "name": "Sigmund Freud",
+      "era": "1856–1939",
+      "kind": "philosopher",
+      "traditions": [
+        "psychology"
+      ]
+    },
+    {
+      "id": "jung",
+      "name": "Carl Jung",
+      "era": "1875–1961",
+      "kind": "philosopher",
+      "traditions": [
+        "psychology"
+      ]
+    },
+    {
+      "id": "adler",
+      "name": "Alfred Adler",
+      "era": "1870–1937",
+      "kind": "philosopher",
+      "traditions": [
+        "psychology"
+      ]
+    },
+    {
+      "id": "schiller",
+      "name": "Friedrich Schiller",
+      "era": "1759–1805",
+      "kind": "poet",
+      "traditions": [
+        "german_idealism",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "heine",
+      "name": "Heinrich Heine",
+      "era": "1797–1856",
+      "kind": "poet",
+      "traditions": [
+        "german_idealism",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "holderlin",
+      "name": "Friedrich Hölderlin",
+      "era": "1770–1843",
+      "kind": "poet",
+      "traditions": [
+        "german_idealism",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "novalis",
+      "name": "Novalis",
+      "era": "1772–1801",
+      "kind": "poet",
+      "traditions": [
+        "german_idealism",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "donne",
+      "name": "John Donne",
+      "era": "1572–1631",
+      "kind": "poet",
+      "traditions": [
+        "medieval",
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "herbert",
+      "name": "George Herbert",
+      "era": "1593–1633",
+      "kind": "poet",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "marvell",
+      "name": "Andrew Marvell",
+      "era": "1621–1678",
+      "kind": "poet",
+      "traditions": [
+        "medieval"
+      ]
+    },
+    {
+      "id": "pope",
+      "name": "Alexander Pope",
+      "era": "1688–1744",
+      "kind": "poet",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "dryden",
+      "name": "John Dryden",
+      "era": "1631–1700",
+      "kind": "poet",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "burns",
+      "name": "Robert Burns",
+      "era": "1759–1796",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "clare",
+      "name": "John Clare",
+      "era": "1793–1864",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "arnold",
+      "name": "Matthew Arnold",
+      "era": "1822–1888",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "browning",
+      "name": "Robert Browning",
+      "era": "1812–1889",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "barrett_browning",
+      "name": "Elizabeth Barrett Browning",
+      "era": "1806–1861",
+      "kind": "poet",
+      "traditions": [
+        "romantic_poetry"
+      ]
+    },
+    {
+      "id": "rossetti",
+      "name": "Christina Rossetti",
+      "era": "1830–1894",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "hopkins",
+      "name": "Gerard Manley Hopkins",
+      "era": "1844–1889",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "housman",
+      "name": "A.E. Housman",
+      "era": "1859–1936",
+      "kind": "poet",
+      "traditions": [
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "owen",
+      "name": "Wilfred Owen",
+      "era": "1893–1918",
+      "kind": "poet",
+      "traditions": [
+        "war_poetry",
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "sassoon",
+      "name": "Siegfried Sassoon",
+      "era": "1886–1967",
+      "kind": "poet",
+      "traditions": [
+        "war_poetry"
+      ]
+    },
+    {
+      "id": "brooke",
+      "name": "Rupert Brooke",
+      "era": "1887–1915",
+      "kind": "poet",
+      "traditions": [
+        "war_poetry"
+      ]
+    },
+    {
+      "id": "longfellow",
+      "name": "Henry Wadsworth Longfellow",
+      "era": "1807–1882",
+      "kind": "poet",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "millay",
+      "name": "Edna St. Vincent Millay",
+      "era": "1892–1950",
+      "kind": "poet",
+      "traditions": [
+        "american_lit",
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "teasdale",
+      "name": "Sara Teasdale",
+      "era": "1884–1933",
+      "kind": "poet",
+      "traditions": [
+        "american_lit",
+        "modern_poetry"
+      ]
+    },
+    {
+      "id": "balzac",
+      "name": "Honoré de Balzac",
+      "era": "1799–1850",
+      "kind": "novelist",
+      "traditions": [
+        "french_novel"
+      ]
+    },
+    {
+      "id": "stendhal",
+      "name": "Stendhal",
+      "era": "1783–1842",
+      "kind": "novelist",
+      "traditions": [
+        "french_novel"
+      ]
+    },
+    {
+      "id": "zola",
+      "name": "Émile Zola",
+      "era": "1840–1902",
+      "kind": "novelist",
+      "traditions": [
+        "french_novel"
+      ]
+    },
+    {
+      "id": "maupassant",
+      "name": "Guy de Maupassant",
+      "era": "1850–1893",
+      "kind": "novelist",
+      "traditions": [
+        "french_novel"
+      ]
+    },
+    {
+      "id": "dumas",
+      "name": "Alexandre Dumas",
+      "era": "1802–1870",
+      "kind": "novelist",
+      "traditions": [
+        "french_novel",
+        "adventure"
+      ]
+    },
+    {
+      "id": "pushkin",
+      "name": "Alexander Pushkin",
+      "era": "1799–1837",
+      "kind": "poet",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "gogol",
+      "name": "Nikolai Gogol",
+      "era": "1809–1852",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "lermontov",
+      "name": "Mikhail Lermontov",
+      "era": "1814–1841",
+      "kind": "poet",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "gorky",
+      "name": "Maxim Gorky",
+      "era": "1868–1936",
+      "kind": "novelist",
+      "traditions": [
+        "russian_novel"
+      ]
+    },
+    {
+      "id": "defoe",
+      "name": "Daniel Defoe",
+      "era": "1660–1731",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "swift",
+      "name": "Jonathan Swift",
+      "era": "1667–1745",
+      "kind": "novelist",
+      "traditions": [
+        "aphorists"
+      ]
+    },
+    {
+      "id": "fielding",
+      "name": "Henry Fielding",
+      "era": "1707–1754",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "sterne",
+      "name": "Laurence Sterne",
+      "era": "1713–1768",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "gaskell",
+      "name": "Elizabeth Gaskell",
+      "era": "1810–1865",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "trollope",
+      "name": "Anthony Trollope",
+      "era": "1815–1882",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "thackeray",
+      "name": "William Thackeray",
+      "era": "1811–1863",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel"
+      ]
+    },
+    {
+      "id": "collins",
+      "name": "Wilkie Collins",
+      "era": "1824–1889",
+      "kind": "novelist",
+      "traditions": [
+        "victorian_novel",
+        "adventure"
+      ]
+    },
+    {
+      "id": "stoker",
+      "name": "Bram Stoker",
+      "era": "1847–1912",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "stevenson",
+      "name": "Robert Louis Stevenson",
+      "era": "1850–1894",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "kipling",
+      "name": "Rudyard Kipling",
+      "era": "1865–1936",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "doyle",
+      "name": "Arthur Conan Doyle",
+      "era": "1859–1930",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "wells",
+      "name": "H.G. Wells",
+      "era": "1866–1946",
+      "kind": "novelist",
+      "traditions": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "verne",
+      "name": "Jules Verne",
+      "era": "1828–1905",
+      "kind": "novelist",
+      "traditions": [
+        "adventure",
+        "french_novel"
+      ]
+    },
+    {
+      "id": "hawthorne",
+      "name": "Nathaniel Hawthorne",
+      "era": "1804–1864",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "irving",
+      "name": "Washington Irving",
+      "era": "1783–1859",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "alcott",
+      "name": "Louisa May Alcott",
+      "era": "1832–1888",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "henry_james",
+      "name": "Henry James",
+      "era": "1843–1916",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit",
+        "modernist"
+      ]
+    },
+    {
+      "id": "wharton",
+      "name": "Edith Wharton",
+      "era": "1862–1937",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "cather",
+      "name": "Willa Cather",
+      "era": "1873–1947",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "london",
+      "name": "Jack London",
+      "era": "1876–1916",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit",
+        "adventure"
+      ]
+    },
+    {
+      "id": "crane",
+      "name": "Stephen Crane",
+      "era": "1871–1900",
+      "kind": "novelist",
+      "traditions": [
+        "american_lit"
+      ]
+    },
+    {
+      "id": "gibbon",
+      "name": "Edward Gibbon",
+      "era": "1737–1794",
+      "kind": "philosopher",
+      "traditions": [
+        "enlightenment"
+      ]
+    },
+    {
+      "id": "thiruvalluvar",
+      "name": "Thiruvalluvar",
+      "tamilName": "திருவள்ளுவர்",
+      "language": "ta",
+      "era": "c. 4th century",
+      "kind": "poet",
+      "traditions": []
+    },
+    {
+      "id": "arunagirinathar",
+      "name": "Arunagirinathar",
+      "tamilName": "அருணகிரிநாதர்",
+      "language": "ta",
+      "era": "15th century",
+      "kind": "poet",
+      "traditions": []
+    },
+    {
+      "id": "pattinathar",
+      "name": "Pattinathar",
+      "tamilName": "பட்டினத்தார்",
+      "language": "ta",
+      "era": "c. 10th century",
+      "kind": "poet",
+      "traditions": []
+    },
+    {
+      "id": "bhadragiriyar",
+      "name": "Bhadragiriyar",
+      "tamilName": "பத்திரகிரியார்",
+      "language": "ta",
+      "era": "c. 10th century",
+      "kind": "poet",
+      "traditions": []
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/apps/marginalia/app/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- Nothing leaves the device: the page may load from, and talk to, only
+       its own site. No analytics, no fonts or scripts from anywhere else. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' blob: data:; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <!-- The app itself; search engines should send people to the page about it. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://vnktsh.com/apps/marginalia/">
+  <meta name="description" content="Marginalia: quotes from philosophers, novels, poems and classical Tamil, delivered through the day. Free, no ads, nothing collected.">
+  <meta name="theme-color" content="#F1EEE5">
+
+  <!-- Home Screen install on iPhone and iPad -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Marginalia">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Marginalia</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #F1EEE5; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 14px;
+      font: 600 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #6b5a48; }
+    #loading img { width: 96px; height: 96px; border-radius: 22px; }
+  </style>
+</head>
+<body>
+  <div id="loading" aria-live="polite">
+    <img src="icons/Icon-192.png" alt="">
+    Opening Marginalia…
+  </div>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

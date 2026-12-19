@@ -88,7 +88,11 @@
           <!-- Not deployed yet -->
           <div class="beam-view" id="view-setup" hidden>
             <div class="beam-center">
-              <span class="icon-tile tile-amber" aria-hidden="true">🍳</span>
+              <span class="icon-tile tile-amber" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z" />
+                </svg>
+              </span>
               <h2>Almost ready</h2>
               <p>Beam is still being set up and can’t pair devices yet. Check back soon.</p>
             </div>
@@ -190,7 +194,13 @@
           <!-- Something went wrong -->
           <div class="beam-view" id="view-error" hidden>
             <div class="beam-center">
-              <span class="icon-tile tile-terracotta" aria-hidden="true">🫖</span>
+              <span class="icon-tile tile-terracotta" aria-hidden="true">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
+                  <path d="M12 9v4" />
+                  <path d="M12 17h.01" />
+                </svg>
+              </span>
               <h2 id="error-title">Something went wrong</h2>
               <p id="error-text"></p>
               <p class="beam-hint beam-detail" id="error-detail" hidden></p>
@@ -223,19 +233,38 @@
         </div>
         <div class="grid grid-3">
           <div class="card">
-            <div class="icon-tile tile-terracotta">🔢</div>
+            <div class="icon-tile tile-terracotta">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9h16" />
+                <path d="M4 15h16" />
+                <path d="M10 3 8 21" />
+                <path d="M16 3l-2 18" />
+              </svg>
+            </div>
             <h3>Find each other</h3>
             <p>The code lets the two browsers find each other. A tiny matchmaker
               passes a few kilobytes of connection details between them, then hangs up.</p>
           </div>
           <div class="card">
-            <div class="icon-tile tile-amber">🍋</div>
+            <div class="icon-tile tile-amber">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6l8-3Z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
             <h3>Check the symbols</h3>
             <p>Both screens show four symbols worked out from each side’s
               encryption keys. If they match, nobody is in between.</p>
           </div>
           <div class="card">
-            <div class="icon-tile tile-sage">📦</div>
+            <div class="icon-tile tile-sage">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h13" />
+                <path d="M16 3l4 4-4 4" />
+                <path d="M17 17H4" />
+                <path d="M8 13l-4 4 4 4" />
+              </svg>
+            </div>
             <h3>Straight across</h3>
             <p>Files stream directly between the devices, a slice at a time, over
               your own network. The other side accepts first, and both see progress, speed and time left.</p>

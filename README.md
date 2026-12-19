@@ -99,6 +99,10 @@ vnktsh-portfolio/
     │   └── index.html
     ├── money-book/              MoneyBook's detail page (what it does, features)
     │   └── index.html
+    ├── marginalia/              Marginalia's detail page, privacy policy, and
+    │   ├── index.html             the web app itself under app/ (a Flutter web
+    │   ├── privacy/index.html     build copied in from ../marginalia — see
+    │   └── app/                   "Marginalia (apps/marginalia/)" below)
     └── beam/                    Beam: browser-to-browser file sending (the app itself)
         ├── index.html             page + the app's views
         ├── beam.js                pairing, WebRTC, transfers, progress
@@ -120,6 +124,19 @@ deployed and its address is set in the `beam-signal` meta tag in
 `apps/beam/index.html`, the page shows "Almost ready", so it's safe to ship
 before then. Not linked from `apps.html` or `sitemap.xml` yet: add the card
 and the URL once it's been tried on real phones.
+
+## Marginalia (apps/marginalia/)
+
+Same shape as MoneyBook: a features page with platform cards, and the
+Android `.apk`, macOS `.dmg` and Windows `Setup.exe` in `downloads/`. The
+difference is the web version, which lives on this site rather than its own
+host: `apps/marginalia/app/` is the output of `flutter build web` from the
+`../marginalia` project (its README → Releasing has the exact command, with
+`--base-href /apps/marginalia/app/`). Replace the whole folder on each
+release; don't edit files in it by hand. Its `index.html` carries a
+Content-Security-Policy `<meta>` that keeps the app from contacting any
+other host — GitHub Pages can't send that as a header, so it has to be in
+the page.
 
 ## Adding a new app
 

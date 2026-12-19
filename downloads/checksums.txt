@@ -25,3 +25,27 @@ is why each new version installs cleanly over the last.
   SHA-1    9a:d5:aa:a7:4f:9e:99:92:23:d9:af:da:ec:26:2f:8d:17:e9:44:a2
 
   Check yours with:  apksigner verify --print-certs MoneyBook-1.6.1.apk
+
+
+Marginalia 1.0.0 — file fingerprints
+====================================
+
+  macOS / Linux:  shasum -a 256 Marginalia-1.0.0.apk
+  Windows:        certutil -hashfile Marginalia-1.0.0.apk SHA256
+
+SHA-256
+-------
+943edb1b1b2f6217c94f90fee17d56bfa1c168fcdd1ecfe2aa2b2357aa7d95cd  Marginalia-1.0.0.apk
+a8ff0c9090c86fa5bed6aa5fd7620d3620d1320e3a46fdb437b732fd41083579  Marginalia-1.0.0.dmg
+62137c51168c7e7e5a061ed540fd8e8910871de05051c25b080af4fa5bb25e33  Marginalia-1.0.0-Setup.exe
+
+Android signing certificate
+---------------------------
+Every Marginalia APK is signed with this key, its own (not MoneyBook's). Android
+refuses an update signed by anyone else, so this fingerprint is how you know a
+future version really came from here.
+
+  SHA-256  1e:cf:e2:21:8b:07:40:e0:72:61:89:f7:5d:e5:3b:7d:7a:e2:a9:6f:10:a2:a2:bf:f6:32:16:96:74:f6:43:bc
+  SHA-1    02:54:88:09:2f:06:a2:e9:23:ce:07:7d:0e:a8:a5:4e:ae:41:fd:0b
+
+  Check yours with:  apksigner verify --print-certs Marginalia-1.0.0.apk

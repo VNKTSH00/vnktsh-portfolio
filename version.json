@@ -1,5 +1,5 @@
 {
-  "version": "1.15.2",
-  "released": "2026-12-19T09:58:03Z",
-  "note": "Beam: when a connection fails, the error screen now shows a troubleshooting line (which step it reached, what kinds of address each device offered, where the connection check stopped). beam.js/css ?v=2."
+  "version": "1.16.0",
+  "released": "2026-12-19T11:34:59Z",
+  "note": "Marginalia: a new app page with Android, macOS and Windows downloads and a web version at apps/marginalia/app/, plus a privacy policy, six screenshots and a card on the Apps page. Beam's icon tiles are now line icons instead of emoji."
 }
