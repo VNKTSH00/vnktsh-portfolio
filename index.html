@@ -56,7 +56,7 @@
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
 
   <script src="js/theme.js?v=1"></script>
-  <link rel="stylesheet" href="css/style.css?v=29" />
+  <link rel="stylesheet" href="css/style.css?v=30" />
 </head>
 <body>
 
@@ -148,34 +148,73 @@
       </div>
     </section>
 
-    <!-- ================= FEATURED APP ================= -->
+    <!-- ================= NEWEST APPS ================= -->
     <section class="section reveal">
       <div class="container">
         <div class="section-head">
           <h2>What's on the table</h2>
-          <p>The app I'm cooking right now. More will show up here as they're ready.</p>
+          <p>Three fresh from the kitchen. More will show up here as they're ready.</p>
         </div>
 
-        <div class="grid grid-1">
-          <!-- MoneyBook — whole card links to its detail page -->
-          <a href="apps/money-book/index.html" class="app-card">
+        <!-- The newest apps; every app is on apps.html. Each whole card links
+             to its own page. -->
+        <div class="grid app-grid">
+          <a href="apps/marginalia/index.html" class="app-card">
             <div class="app-card-media">
-              <span class="badge">Available now</span>
-              <img class="app-icon" src="assets/images/moneybook-icon-320.webp" width="320" height="320" alt="MoneyBook app icon" />
+              <span class="badge">New</span>
+              <img class="app-icon" src="assets/images/marginalia-icon-320.webp" width="320" height="320" alt="Marginalia app icon: an open book with flowers and a profile rising from its pages" />
             </div>
             <div class="app-card-body">
-              <h3>MoneyBook</h3>
+              <h3>Marginalia</h3>
               <span class="price-line">
                 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                 Free · No ads · Nothing collected
               </span>
-              <p>Track spending, set budgets, and see where your money actually goes — without the spreadsheet.</p>
+              <p>A few good lines through the day, from philosophers, novelists, poets and classical Tamil, at the times you choose.</p>
               <div class="app-links">
-                <span class="link-cta">Get it for Android, iPhone, Mac or Windows →</span>
+                <span class="link-cta">For Android, Mac, Windows or web →</span>
+              </div>
+            </div>
+          </a>
+          <a href="apps/netspeed/index.html" class="app-card">
+            <div class="app-card-media">
+              <span class="badge">New</span>
+              <img class="app-icon" src="assets/images/netspeed-icon.svg" width="320" height="320" alt="NetSpeed app icon: a speed dial with download and upload arrows" />
+            </div>
+            <div class="app-card-body">
+              <h3>NetSpeed</h3>
+              <span class="price-line">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Free · No ads · Nothing collected
+              </span>
+              <p>Your live internet speed in the status bar, so you can see at a glance whether anything is actually arriving.</p>
+              <div class="app-links">
+                <span class="link-cta">Get it for Android or Mac →</span>
+              </div>
+            </div>
+          </a>
+          <a href="apps/beam/index.html" class="app-card">
+            <div class="app-card-media">
+              <span class="badge">New</span>
+              <img class="app-icon" src="assets/images/beam-icon.svg" width="320" height="320" alt="Beam icon: a phone sending to a laptop" />
+            </div>
+            <div class="app-card-body">
+              <h3>Beam</h3>
+              <span class="price-line">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Free · No sign-up · Files never touch a server
+              </span>
+              <p>Send files of any size between two nearby devices on the same Wi-Fi, straight from one browser to the other.</p>
+              <div class="app-links">
+                <span class="link-cta">Open it in your browser →</span>
               </div>
             </div>
           </a>
         </div>
+
+        <p style="text-align:center;margin:40px 0 0;">
+          <a href="apps.html" class="btn btn-ghost">See every app</a>
+        </p>
       </div>
     </section>
 
@@ -222,7 +261,7 @@
               </svg>
             </div>
             <h3>Your data stays yours</h3>
-            <p>No accounts, no trackers, no analytics quietly taking notes. MoneyBook keeps everything on your device — there's no server to send it to.</p>
+            <p>No accounts, no trackers, no analytics quietly taking notes. The lines you save and the files you send stay on your own devices — there's no copy on a server.</p>
           </div>
 
           <div class="card">
@@ -270,7 +309,9 @@
             <p class="receipt-title">The Bill</p>
             <p class="receipt-sub">vnktsh.com · always open</p>
             <ul class="receipt-lines">
-              <li><span>MoneyBook</span><span>0.00</span></li>
+              <li><span>Marginalia</span><span>0.00</span></li>
+              <li><span>NetSpeed</span><span>0.00</span></li>
+              <li><span>Beam</span><span>0.00</span></li>
               <li><span>Every update, forever</span><span>0.00</span></li>
               <li><span>Help when it breaks</span><span>0.00</span></li>
               <li><span>Ads shown</span><span>none</span></li>
@@ -340,7 +381,7 @@
             <p>Designed and built by hand — a look that's yours, fast on any connection, and at home on a phone. You're looking at the sample.</p>
             <span class="link-cta">What I build for the web →</span>
           </a>
-          <a href="apps/money-book/index.html" class="card">
+          <a href="apps/marginalia/index.html" class="card">
             <div class="icon-tile tile-sage">
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="6" y="2" width="12" height="20" rx="2.5" />
@@ -348,8 +389,8 @@
               </svg>
             </div>
             <h3>Mobile &amp; desktop apps</h3>
-            <p>One app shipped to Android, iPhone, Mac and Windows, working offline, with data that stays on the device. MoneyBook is the proof.</p>
-            <span class="link-cta">See it in MoneyBook →</span>
+            <p>One app shipped to Android, Mac, Windows and the web, working offline, with data that stays on the device. Marginalia is the proof.</p>
+            <span class="link-cta">See it in Marginalia →</span>
           </a>
         </div>
         <div class="quiet-band" style="margin-top:56px;">
