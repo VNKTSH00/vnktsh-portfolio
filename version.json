@@ -1,5 +1,5 @@
 {
-  "version": "1.15.0",
-  "released": "2026-12-19T08:38:51Z",
-  "note": "How Beam works: a full write-up at web/beam/ (matchmaker, direct path, safety symbols, flow control, saving, limits, testing), linked from Beam and the Web menu. Apps page shows cards in three columns."
+  "version": "1.15.1",
+  "released": "2026-12-19T08:47:42Z",
+  "note": "Apps page grid grows with the menu: two apps sit as a centred pair, a third makes three columns, more wrap onto the next row."
 }

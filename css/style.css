@@ -584,6 +584,23 @@ strong { color: var(--ink); font-weight: 600; }
   .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; }
 }
 
+/* The Apps page grid grows with the menu: one or two apps sit as a
+   centred pair, a third turns it into three columns, and anything past
+   that wraps onto the next row. */
+.app-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.app-grid:not(:has(> :nth-child(3))) {
+  grid-template-columns: repeat(2, minmax(0, 460px));
+  justify-content: center;
+}
+@media (max-width: 900px) {
+  .app-grid,
+  .app-grid:not(:has(> :nth-child(3))) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .app-grid,
+  .app-grid:not(:has(> :nth-child(3))) { grid-template-columns: minmax(0, 460px); justify-content: center; }
+}
+
 .card {
   background: var(--card);
   border: 1px solid var(--card-border);
