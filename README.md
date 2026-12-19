@@ -158,6 +158,15 @@ as MoneyBook: a features page, a privacy policy, and the `.apk` and `.dmg` in
 `downloads/`, built from the `../netspeed` project (see its README). No iPhone
 version is possible, and there's no Windows one yet.
 
+## PDF Editor Lite (apps/pdf-editor/)
+
+Same shape as Marginalia: a features page, a privacy policy, the `.apk`, `.dmg`
+and `Setup.exe` in `downloads/`, and the web version on this site at
+`apps/pdf-editor/app/`. That folder is `dist/web` from the `../pdf-editor-lite`
+project (see its README → Releasing). Replace the whole folder on each release;
+don't edit files in it by hand. Its `index.html` carries a
+Content-Security-Policy `<meta>` that keeps it from contacting any other host.
+
 ## Adding a new app
 
 Every app gets two things:

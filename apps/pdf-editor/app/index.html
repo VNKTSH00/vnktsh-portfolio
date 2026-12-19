@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <title>PDF Editor Lite</title>
+  <meta name="description" content="Arrange, add and delete PDF pages, add text, pictures and highlights, and turn Word files and photos into PDFs. Free, and nothing leaves your device." />
+  <!-- Files stay on the device: the browser itself blocks any other address. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' blob:; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="stylesheet" href="app.css?v=1.0.0-mxur7e9w" />
+</head>
+<body>
+  <main id="home">
+    <div class="home-in">
+      <img src="icon.svg" width="64" height="64" alt="" />
+      <h1>PDF Editor Lite</h1>
+      <p class="lede">Open a PDF to edit it. Open a Word file or photos to make one.</p>
+      <button type="button" id="h-open" class="dropzone">
+        <span class="big" data-icon="open"></span>
+        <b>Choose files</b>
+        <small><span class="mouse-only">or drop them here. </span>PDF, Word (.docx), JPG, PNG, HEIC and more</small>
+      </button>
+      <button type="button" id="h-blank" class="btn">Start with a blank page</button>
+      <p class="quiet">Everything happens on this device. Your files are never uploaded.</p>
+    </div>
+  </main>
+
+  <div id="app" hidden>
+    <header class="top">
+      <button type="button" id="to-home" class="ibtn" title="Start screen" aria-label="Back to the start screen" data-icon="home"></button>
+      <input id="name" class="doc-name" aria-label="Document name" autocomplete="off" spellcheck="false" />
+      <div class="pair">
+        <button type="button" id="undo" class="ibtn" title="Undo" aria-label="Undo" data-icon="undo"></button>
+        <button type="button" id="redo" class="ibtn" title="Redo" aria-label="Redo" data-icon="redo"></button>
+      </div>
+      <button type="button" id="save" class="btn primary" data-icon="download"><span>Save PDF</span></button>
+    </header>
+
+    <nav class="rail" aria-label="Tools">
+      <button type="button" id="t-text" data-icon="text"><span>Text</span></button>
+      <button type="button" id="t-image" data-icon="image"><span>Picture</span></button>
+      <button type="button" id="t-highlight" data-icon="highlight" aria-pressed="false"><span>Highlight</span></button>
+      <button type="button" id="t-add" data-icon="addpage"><span>Add page</span></button>
+      <button type="button" id="t-arrange" data-icon="arrange"><span>Arrange</span></button>
+    </nav>
+
+    <aside id="side" class="side scroll" aria-label="Pages">
+      <div id="side-grid" role="listbox" aria-label="Pages" aria-multiselectable="true"></div>
+      <button type="button" id="side-add" class="side-add" data-icon="plus">Add page</button>
+    </aside>
+
+    <div class="middle">
+      <p id="tip" class="tip">Click anything you’ve added to change it. Double-click a page to type.</p>
+      <div id="stage" class="stage scroll" tabindex="-1"><div id="column" class="column"></div></div>
+      <div id="bar" class="bar" role="toolbar" aria-label="Options for what’s selected" hidden></div>
+      <div id="mark-hint" class="hint" hidden>Drag across the page to highlight <button type="button" id="mark-done">Done</button></div>
+      <div class="zoom" role="group" aria-label="Zoom">
+        <span id="where" aria-live="off"></span>
+        <button type="button" id="zoom-out" class="ibtn" title="Zoom out" aria-label="Zoom out" data-icon="minus"></button>
+        <button type="button" id="zoom-label" class="pct" title="Fit to width">100%</button>
+        <button type="button" id="zoom-in" class="ibtn" title="Zoom in" aria-label="Zoom in" data-icon="plus"></button>
+      </div>
+    </div>
+
+    <section id="arrange" class="arrange" aria-label="Arrange pages" hidden>
+      <header>
+        <h2>Arrange pages</h2>
+        <p id="arrange-count" aria-live="polite"></p>
+        <div class="pair">
+          <button type="button" id="undo2" class="ibtn" title="Undo" aria-label="Undo" data-icon="undo"></button>
+          <button type="button" id="redo2" class="ibtn" title="Redo" aria-label="Redo" data-icon="redo"></button>
+        </div>
+        <button type="button" id="arrange-done" class="btn primary">Done</button>
+      </header>
+      <div class="scroll"><div id="arrange-grid" role="listbox" aria-label="Pages" aria-multiselectable="true"></div></div>
+      <footer>
+        <button type="button" id="a-all" class="btn">Select all</button>
+        <button type="button" id="a-add" class="btn" data-icon="addpage"><span>Add page</span></button>
+        <button type="button" id="a-rotate" class="btn" data-needs data-icon="rotate"><span>Rotate</span></button>
+        <button type="button" id="a-copy" class="btn" data-needs data-icon="copy"><span>Duplicate</span></button>
+        <button type="button" id="a-delete" class="btn danger" data-needs data-icon="trash"><span>Delete</span></button>
+      </footer>
+    </section>
+  </div>
+
+  <div id="busy" class="busy" role="status" hidden><div><i></i><p></p></div></div>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <input type="file" id="picker" hidden tabindex="-1" />
+  <noscript>PDF Editor Lite needs JavaScript to run.</noscript>
+  <script type="module" src="app.js?v=1.0.0-mxur7e9w"></script>
+</body>
+</html>
