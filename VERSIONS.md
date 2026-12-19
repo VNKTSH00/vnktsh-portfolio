@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.20.0 — 20 December 2026
+
+PDF Editor Lite: arrange, add to and make PDFs. Features page, privacy policy, the browser version at apps/pdf-editor/app/, and downloads for Windows (beta), Mac and Android.
+
 ## v1.19.0 — 19 December 2026
 
 Home page: Marginalia, NetSpeed and Beam take the table, with a button to every app; MoneyBook stays on the Apps page. The browser's blue flash on tap is gone; a press dims the button instead. style.css ?v=30.
