@@ -1,5 +1,5 @@
 {
-  "version": "1.17.1",
-  "released": "2026-12-19T16:46:02Z",
-  "note": "Apps page: a row that isn't full now sits centred, so a fourth or fifth app no longer leaves a gap on the right. style.css ?v=28."
+  "version": "1.18.0",
+  "released": "2026-12-19T17:50:24Z",
+  "note": "Moonlight: a dark theme for the whole site, with a switch in the menu bar. It follows the visitor's device until they choose. The Breeze switch moved from the footer to sit beside it. style.css ?v=29, main.js ?v=7, new theme.js."
 }

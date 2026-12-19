@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.18.0 — 19 December 2026
+
+Moonlight: a dark theme for the whole site, with a switch in the menu bar. It follows the visitor's device until they choose. The Breeze switch moved from the footer to sit beside it. style.css ?v=29, main.js ?v=7, new theme.js.
+
 ## v1.17.1 — 19 December 2026
 
 Apps page: a row that isn't full now sits centred, so a fourth or fifth app no longer leaves a gap on the right. style.css ?v=28.
