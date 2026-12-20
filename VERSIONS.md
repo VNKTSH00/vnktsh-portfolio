@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.24.0 — 20 December 2026
+
+Use now: open the browser apps in one click at /use, /pdf and /marginalia. Marginalia gets arrows on computers and follows the site's light or dark choice
+
 ## v1.23.0 — 20 December 2026
 
 A 'How it's made' page for every app, fuller privacy policies, and a privacy policy for the website itself

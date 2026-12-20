@@ -1,6 +1,6 @@
 # vnktsh.com — personal portfolio
 
-A static, no-build-step portfolio site (plain HTML/CSS/JS). Pages: Home, Apps, About, Contact.
+A static, no-build-step portfolio site (plain HTML/CSS/JS). Pages: Home, Apps, Use now, Web, About, Contact.
 
 ## The theme — hospitality
 
@@ -100,6 +100,8 @@ The deployed site carries `version.json` at its root, so
 vnktsh-portfolio/
 ├── index.html      Home
 ├── apps.html        Apps / projects showcase
+├── use/index.html    "Use now": opens the browser apps in one click
+├── pdf/, marginalia/   Short addresses that forward to those apps
 ├── about.html        About me
 ├── contact.html       Contact form + socials
 ├── 404.html            Not-found page
@@ -192,6 +194,21 @@ code, the published download or the live site, so keep it that way:
   statistics, and a bot check with two cookies). If either is switched off in
   the Cloudflare dashboard, or anything else is added, update it and the
   "From the market" card in `web/this-site/`.
+
+## Use now (use/) and the short addresses
+
+`vnktsh.com/use` is a launcher: one tile per app that runs in the browser, and
+each tile opens the app itself rather than the page about it. `vnktsh.com/pdf`
+and `vnktsh.com/marginalia` are one-file folders that forward to
+`apps/pdf-editor/app/` and `apps/marginalia/app/`. They forward rather than hold
+a copy, so there's one app to update. Don't move the apps to another domain or
+subdomain: browsers keep saved data per domain, so people would lose theirs.
+
+For a new browser app, add a tile to `use/index.html`, an "Open in browser"
+button to its card on `apps.html`, and, if it earns a short address, a copy of
+`pdf/index.html` with the name and target changed. Keep its
+Content-Security-Policy line: the site's privacy policy says Cloudflare's scripts
+don't run on the short addresses.
 
 ## Adding a new app
 

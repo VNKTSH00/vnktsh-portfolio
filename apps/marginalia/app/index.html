@@ -25,12 +25,15 @@
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
   <title>Marginalia</title>
+  <script src="theme.js"></script>
   <style>
     html, body { margin: 0; height: 100%; background: #F1EEE5; }
     #loading { position: fixed; inset: 0; display: flex; flex-direction: column;
       align-items: center; justify-content: center; gap: 14px;
       font: 600 15px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       color: #6b5a48; }
+    [data-theme="moon"], [data-theme="moon"] body { background: #17181c; }
+    [data-theme="moon"] #loading { color: #9aa0ac; }
     #loading img { width: 96px; height: 96px; border-radius: 22px; }
   </style>
 </head>
