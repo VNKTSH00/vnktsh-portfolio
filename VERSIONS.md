@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.22.1 — 20 December 2026
+
+PDF Editor Lite 1.1.1: photos' hidden details, such as location, stay out of saved PDFs, and the browser version follows the site's light or dark theme
+
 ## v1.22.0 — 20 December 2026
 
 PDF Editor Lite 1.1.0: unsaved work is kept on your device and offered back

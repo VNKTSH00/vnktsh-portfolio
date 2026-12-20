@@ -1,5 +1,5 @@
 {
-  "version": "1.22.0",
-  "released": "2026-12-19T19:32:06Z",
-  "note": "PDF Editor Lite 1.1.0: unsaved work is kept on your device and offered back"
+  "version": "1.22.1",
+  "released": "2026-12-20T03:12:26Z",
+  "note": "PDF Editor Lite 1.1.1: photos' hidden details, such as location, stay out of saved PDFs, and the browser version follows the site's light or dark theme"
 }

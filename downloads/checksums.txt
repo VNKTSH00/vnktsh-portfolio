@@ -77,14 +77,14 @@ fingerprint is how you know a future version really came from here.
 PDF Editor Lite 1.1.0 — file fingerprints
 =========================================
 
-  macOS / Linux:  shasum -a 256 PDFEditorLite-1.1.0.apk
-  Windows:        certutil -hashfile PDFEditorLite-1.1.0.apk SHA256
+  macOS / Linux:  shasum -a 256 PDFEditorLite-1.1.1.apk
+  Windows:        certutil -hashfile PDFEditorLite-1.1.1.apk SHA256
 
 SHA-256
 -------
-559281f6e95e430321d51825bba375e1ac2115d0d7c231aa218c4e83270aa999  PDFEditorLite-1.1.0.apk
-bc4f9691b459ef287b2c3b3fad390b94c1e45ef06b836b87e639543e282321db  PDFEditorLite-1.1.0.dmg
-e339b250c1ef06f728c7377ca43d4704f93e4244dce2ea55dd72d618109d5898  PDFEditorLite-1.1.0-Setup.exe
+add10b342dc3e4a3fb1735512f30d700ac86a1d8452806fa276126f5b10ad0ce  PDFEditorLite-1.1.1.apk
+8eaa9ba82e5f92c34140c124bf5b4709f06770e7a38b7eeac38e83f912aa6dfa  PDFEditorLite-1.1.1.dmg
+1013c1cfcd010a9439b4de216af7d38e79037a0fdf4791f0f4b3e0ff32c319dd  PDFEditorLite-1.1.1-Setup.exe
 
 Android signing certificate
 ---------------------------
@@ -95,4 +95,4 @@ version really came from here.
   SHA-256  ba:b8:da:c4:ae:90:39:48:c2:3c:74:53:16:ef:db:bc:73:e0:2d:4a:13:5f:a1:90:32:16:a3:77:b8:8c:2b:14
   SHA-1    38:c1:cc:d3:f4:87:65:ea:fe:1b:dd:fe:44:a8:1d:83:93:a2:63:a8
 
-  Check yours with:  apksigner verify --print-certs PDFEditorLite-1.1.0.apk
+  Check yours with:  apksigner verify --print-certs PDFEditorLite-1.1.1.apk
