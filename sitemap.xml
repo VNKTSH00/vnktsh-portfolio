@@ -2,20 +2,26 @@
 <!-- Add each new app page here (see "Adding a new app" in README.md) and bump
      <lastmod> on pages whose content changes. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vnktsh.com/</loc><lastmod>2026-09-30</lastmod></url>
-  <url><loc>https://vnktsh.com/apps/money-book/</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://vnktsh.com/apps/marginalia/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vnktsh.com/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/money-book/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/marginalia/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/apps/netspeed/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/apps/pdf-editor/</loc><lastmod>2026-12-20</lastmod></url>
-  <url><loc>https://vnktsh.com/apps/beam/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/beam/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/apps.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/about.html</loc><lastmod>2026-09-26</lastmod></url>
-  <url><loc>https://vnktsh.com/contact.html</loc><lastmod>2026-09-25</lastmod></url>
-  <url><loc>https://vnktsh.com/apps/money-book/privacy/</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://vnktsh.com/apps/marginalia/privacy/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://vnktsh.com/contact.html</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/money-book/privacy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/marginalia/privacy/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/apps/netspeed/privacy/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/apps/pdf-editor/privacy/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://vnktsh.com/web.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://vnktsh.com/web/beam/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://vnktsh.com/web/this-site/</loc><lastmod>2026-09-26</lastmod></url>
+  <url><loc>https://vnktsh.com/web/beam/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/web/this-site/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/money-book/how-its-made/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/marginalia/how-its-made/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/netspeed/how-its-made/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/pdf-editor/how-its-made/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/apps/beam/privacy/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://vnktsh.com/privacy/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marginalia Privacy Policy — Venkatesh</title>
-  <meta name="description" content="Marginalia collects no data. Nothing is ever sent anywhere — install it and use it." />
+  <meta name="description" content="What Marginalia stores, including your reading history, where it is, every Android permission, and how to delete it all. Nothing is sent to the developer." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/marginalia/privacy/" />
 
@@ -13,11 +13,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vnktsh.com/apps/marginalia/privacy/" />
   <meta property="og:title" content="Marginalia Privacy Policy — Venkatesh" />
-  <meta property="og:description" content="Marginalia collects no data. Nothing is ever sent anywhere — install it and use it." />
-  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-moneybook.jpg" />
+  <meta property="og:description" content="What Marginalia stores, including your reading history, where it is, every Android permission, and how to delete it all. Nothing is sent to the developer." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Marginalia — a free, offline expense tracker for Android, iPhone, Mac and Windows" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg" />
 
@@ -26,45 +26,7 @@
 
   <script src="../../../js/theme.js?v=1"></script>
   <link rel="stylesheet" href="../../../css/style.css?v=30" />
-
-  <style>
-    /* Page-scoped additions for the legal content — reuses the site's
-       tokens (--card, --card-border, --ink-soft, --gradient) rather than
-       introducing a new palette. */
-    .legal {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .legal .updated {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      margin-bottom: 40px;
-    }
-    .legal-entry {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--card-border);
-    }
-    .legal-entry:last-child { border-bottom: none; }
-    .legal-entry h2 {
-      font-size: 1.15rem;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-    .legal-entry h2 .num {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      color: transparent;
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      font-weight: 700;
-    }
-    .legal-entry p { margin-bottom: 12px; }
-    .legal-entry p:last-child { margin-bottom: 0; }
-    .legal-entry strong { color: var(--ink); }
-    .legal-entry a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
-  </style>
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
 </head>
 <body>
 
@@ -104,46 +66,135 @@
         <span class="eyebrow"><span class="dot"></span> Legal</span>
         <h1>Privacy <span class="gradient-text">Policy</span></h1>
         <p>
-          Marginalia collects no data. None. You install it, you read —
-          that's the whole relationship.
+          Marginalia sends me nothing. What you read, star and write stays on your device, unless you, or your device's own backup, copy it somewhere else.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container legal">
-        <p class="updated">Effective 19 December 2026</p>
+        <p class="updated">Updated 20 December 2026 · Covers Marginalia 1.0.0 for Android, Mac, Windows and the browser</p>
 
-        <div class="legal-entry">
-          <h2><span class="num">01</span> We collect nothing</h2>
-          <p>Marginalia makes no network requests of any kind. All 5,903 quotes ship inside the app. There's no account, no server, no analytics, no crash reporting, no ads, and no trackers — not from us, and not from any third party.</p>
-          <p>What you add — your own quotes, stars, collections, reading history and settings — lives only in a database on your own device. We have no way to see it, identify you, or know the app is even installed.</p>
-          <p><strong>In the browser version</strong>, Marginalia runs from vnktsh.com and keeps everything in that browser's storage on your device. Opening the page loads the app itself from the site's host, like visiting any website, and that is the only request it makes. It sends nothing back, and the page is locked so it cannot contact any other site.</p>
+        <div class="legal-short">
+          <h2>The short version</h2>
+          <ul class="check-list">
+            <li>No account, server, ads, analytics or crash reports. I never receive your data</li>
+            <li>The app keeps a history of every quote you've read, with the time, on your device only</li>
+            <li>Quotes appear in notifications, so they may show on your lock screen</li>
+            <li>Backup files are ordinary files that anyone who has them can read</li>
+            <li>On Android, Google's phone backup may copy the app's data to your Google account</li>
+          </ul>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">02</span> Notifications are made on your device</h2>
-          <p>Quotes are scheduled by your own device, from the library already on it. No push service is involved and nothing is sent to deliver them. Turning notifications off in Marginalia or in your device's settings stops them entirely.</p>
+        <div class="legal-entry" id="collect">
+          <h2><span class="num">01</span> What I collect: nothing</h2>
+          <p>All 5,903 quotes are inside the app, so it has nothing to fetch. Nothing about you, what you read or what you write is sent to me or anyone else. I can't tell that you've installed it.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">03</span> Backups and sharing are yours to send</h2>
-          <p>A backup is a file the app writes wherever you choose to save it. Sharing a quote hands it to your device's share sheet, and it goes only where you send it.</p>
+        <div class="legal-entry" id="stored">
+          <h2><span class="num">02</span> What the app stores on your device</h2>
+          <p>One database file, <code class="doc-code">marginalia.db</code>, holding:</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Details</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">The library</th><td>The quotes that come with the app, and which ones you've starred.</td></tr>
+              <tr><th scope="row">Your own quotes</th><td>The text, author and any reminder times you set.</td></tr>
+              <tr><th scope="row">Collections</th><td>Their names and what you put in them.</td></tr>
+              <tr><th scope="row">Reading history</th><td>Each quote you've read and the date and time. It's used for your streak, your reading numbers and “a year ago today”. It's kept until you remove the app's data.</td></tr>
+              <tr><th scope="row">Delivery plan</th><td>Which quotes are due and when, for up to 7 days ahead. Past deliveries are deleted after 60 days.</td></tr>
+              <tr><th scope="row">Settings</th><td>Theme, sound, quiet hours, sources and the rest.</td></tr>
+            </tbody>
+          </table>
+          <h3>Where that is</h3>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">Folder</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android</th><td>The app's private storage, which other apps can't open.</td></tr>
+              <tr><th scope="row">Mac</th><td><code class="doc-code">~/Library/Containers/com.marginalia.marginalia</code></td></tr>
+              <tr><th scope="row">Windows</th><td><code class="doc-code">%APPDATA%\Venkatesh - vnktsh.com\Marginalia</code></td></tr>
+              <tr><th scope="row">Browser</th><td>The browser's own storage for vnktsh.com.</td></tr>
+            </tbody>
+          </table>
+          <p>The app doesn't encrypt this file, and it has no lock of its own. On a computer, someone who can sign in as you can open it.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">04</span> Suitable for all ages, including children under 13</h2>
-          <p>Since Marginalia collects no data from anyone, it's suitable for users of any age, including children under 13.</p>
+        <div class="legal-entry" id="notifications">
+          <h2><span class="num">03</span> Notifications</h2>
+          <p>Your own device schedules every quote. No push service is involved, so no company is told what you're shown or when.</p>
+          <p>A notification contains the quote itself, including quotes you wrote. Whether it can be read on your lock screen depends on your device's notification settings. Your device may also keep its own history of past notifications.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">05</span> Changes to this policy</h2>
-          <p>If this ever changes — it won't without a very good reason — we'll update the effective date above and say so in the app.</p>
+        <div class="legal-entry" id="backups">
+          <h2><span class="num">04</span> Backups and sharing</h2>
+          <p>A backup is a JSON file saved where you choose. It contains your settings, stars, collections, own quotes and <strong>your whole reading history</strong>. It isn't protected by a password.</p>
+          <p>Sharing a quote makes a picture and hands it to your device's share menu. The picture waits in the app's temporary storage until the next one replaces it or your device clears it. It goes only where you send it, and that service's rules then apply.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">06</span> Contact us</h2>
-          <p>Questions? <a href="../../../contact.html">Get in touch through the contact page</a> — it reaches me directly.</p>
+        <div class="legal-entry" id="osbackup">
+          <h2><span class="num">05</span> Your device's own backups</h2>
+          <p><strong>Android:</strong> Marginalia doesn't opt out of Android's backup. If backup is switched on in your phone's settings, Android may copy an app's private data to <strong>your own Google account</strong>, and restore it when you reinstall the app or move to a new phone. That copy would include your own quotes and reading history. Google holds it; I have no access to it. You can switch backup off in your phone's settings.</p>
+          <p><strong>Mac and Windows:</strong> Time Machine, File History or any other backup you run may include the app's file.</p>
+        </div>
+
+        <div class="legal-entry" id="permissions">
+          <h2><span class="num">06</span> Android permissions</h2>
+          <p><strong>Internet access isn't among them, so Android itself stops the app from going online.</strong> This is the full list in the published app:</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Permission</th><th scope="col">What it's for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Notifications</th><td>Showing you quotes. Android asks you first.</td></tr>
+              <tr><th scope="row">Start after a reboot</th><td>Putting the planned quotes back after the phone restarts.</td></tr>
+              <tr><th scope="row">Vibrate</th><td>Notifications.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="legal-entry" id="desktop">
+          <h2><span class="num">07</span> Mac and Windows</h2>
+          <p><strong>Mac:</strong> the app runs in Apple's sandbox with no network permission, so macOS stops it from going online. It can only open files you pick.</p>
+          <p><strong>Windows:</strong> Windows has no such block for an app like this. Marginalia has no code for going online, but here that's my word rather than something Windows enforces. It adds one registry entry under your own account so that Windows will show its notifications. The uninstaller removes it.</p>
+        </div>
+
+        <div class="legal-entry" id="browser">
+          <h2><span class="num">08</span> The browser version</h2>
+          <p>It loads from vnktsh.com. Like any website, the hosts see your IP address, your browser type and the time. What you read and write is never part of those requests.</p>
+          <p>The page tells your browser to refuse connections to any other address. That also blocks the visit statistics and bot check that Cloudflare adds elsewhere on this site, and the page sets no cookies. If you've been to other pages here, your browser may still send along a cookie that Cloudflare set there.</p>
+          <p>It reads one setting left by the rest of the site: whether you chose sunlight or moonlight.</p>
+        </div>
+
+        <div class="legal-entry" id="delete">
+          <h2><span class="num">09</span> Deleting your data</h2>
+          <ul>
+            <li><strong>Your own quotes and collections:</strong> delete them in the app and they're removed from the database.</li>
+            <li><strong>Reading history:</strong> the app has no button for clearing only this. Removing the app's data, below, does it.</li>
+            <li><strong>Android:</strong> uninstall the app, or clear its storage in the phone's settings. A Google backup is managed in your Google account.</li>
+            <li><strong>Mac:</strong> moving the app to the Bin leaves your data. Delete the folder listed above too.</li>
+            <li><strong>Windows:</strong> uninstalling leaves your data. Delete the folder listed above too.</li>
+            <li><strong>Browser:</strong> delete the site data for vnktsh.com. This also resets your other choices on this site, and any unsaved work in PDF Editor Lite.</li>
+          </ul>
+          <p>I hold no copy, so there's nothing for you to ask me to delete.</p>
+        </div>
+
+        <div class="legal-entry" id="children">
+          <h2><span class="num">10</span> Children</h2>
+          <p>Marginalia collects nothing from anyone of any age, so it's suitable for everyone, including children under 13. The contact form on this website isn't meant for children.</p>
+        </div>
+
+        <div class="legal-entry" id="website">
+          <h2><span class="num">11</span> Getting the app from this website</h2>
+          <p>Visiting vnktsh.com and downloading a file is a separate matter from using the app. The site's hosts see your IP address and what you asked for, like any website, and Cloudflare adds visit statistics and a bot check to its ordinary pages. The <a href="../../../privacy/index.html">website's own privacy policy</a> sets out all of it.</p>
+        </div>
+
+        <div class="legal-entry" id="changes">
+          <h2><span class="num">12</span> Changes to this policy</h2>
+          <p><strong>20 December 2026:</strong> rewritten in much more detail. What the app does hasn't changed. New here: Android's backup, the reading history and how long it's kept, quotes on the lock screen, what's in a backup file, the full permission list, and how to delete everything.</p>
+          <p><strong>19 December 2026:</strong> first version.</p>
+          <p>If the app ever starts handling your data differently, I'll describe it here, with the date, before offering that version. The installed apps can't go online to tell you, so this page is the place to check.</p>
+        </div>
+
+        <div class="legal-entry" id="contact">
+          <h2><span class="num">13</span> Questions</h2>
+          <p>Ask through the <a href="../../../contact.html">contact page</a>. Your message comes straight to me, Venkatesh: I make the app and I wrote this policy.</p>
         </div>
       </div>
     </section>
@@ -159,6 +210,7 @@
         <li><a href="../../../web.html">Web</a></li>
         <li><a href="../../../about.html">About</a></li>
         <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../how-its-made/index.html">How it's made</a></li>
       </ul>
       </div>
     </div>

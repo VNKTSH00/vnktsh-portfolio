@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MoneyBook Privacy Policy — Venkatesh</title>
-  <meta name="description" content="MoneyBook collects no data. Nothing is ever sent anywhere — install it and use it." />
+  <meta name="description" content="What MoneyBook stores, where it is, every Android permission, what&#x27;s in exports and backups, and how to delete it all. Nothing is sent to the developer." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/money-book/privacy/" />
 
@@ -13,11 +13,11 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vnktsh.com/apps/money-book/privacy/" />
   <meta property="og:title" content="MoneyBook Privacy Policy — Venkatesh" />
-  <meta property="og:description" content="MoneyBook collects no data. Nothing is ever sent anywhere — install it and use it." />
-  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-moneybook.jpg" />
+  <meta property="og:description" content="What MoneyBook stores, where it is, every Android permission, what&#x27;s in exports and backups, and how to delete it all. Nothing is sent to the developer." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="MoneyBook — a free, offline expense tracker for Android, iPhone, Mac and Windows" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg" />
 
@@ -26,45 +26,7 @@
 
   <script src="../../../js/theme.js?v=1"></script>
   <link rel="stylesheet" href="../../../css/style.css?v=30" />
-
-  <style>
-    /* Page-scoped additions for the legal content — reuses the site's
-       tokens (--card, --card-border, --ink-soft, --gradient) rather than
-       introducing a new palette. */
-    .legal {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .legal .updated {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      margin-bottom: 40px;
-    }
-    .legal-entry {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--card-border);
-    }
-    .legal-entry:last-child { border-bottom: none; }
-    .legal-entry h2 {
-      font-size: 1.15rem;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-    .legal-entry h2 .num {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      color: transparent;
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      font-weight: 700;
-    }
-    .legal-entry p { margin-bottom: 12px; }
-    .legal-entry p:last-child { margin-bottom: 0; }
-    .legal-entry strong { color: var(--ink); }
-    .legal-entry a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
-  </style>
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
 </head>
 <body>
 
@@ -104,41 +66,149 @@
         <span class="eyebrow"><span class="dot"></span> Legal</span>
         <h1>Privacy <span class="gradient-text">Policy</span></h1>
         <p>
-          MoneyBook collects no data. None. You install it, you use it —
-          that's the whole relationship.
+          MoneyBook sends me nothing. Your ledger stays on your device, unless you, or your device's own backup, copy it somewhere else.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container legal">
-        <p class="updated">Effective 3 September 2026 · iPhone section added 30 September 2026, widened to the browser version on every device 10 October 2026</p>
+        <p class="updated">Updated 20 December 2026 · Covers MoneyBook 1.6.1 for Android, Mac and Windows, and the browser version 0.4.0</p>
 
-        <div class="legal-entry">
-          <h2><span class="num">01</span> We collect nothing</h2>
-          <p>MoneyBook makes no network requests of any kind. There's no account, no server, no analytics, no crash reporting, no ads, and no trackers — not from us, and not from any third party. Everything you enter lives only in a database on your own device.</p>
-          <p>There is no connection between us and you once the app is installed. We have no way to see your data, identify you, or know the app is even on your phone.</p>
-          <p><strong>In the browser version</strong> (the only version on iPhone, and an option on Android, Mac and Windows), MoneyBook runs from money-book-online.pages.dev and keeps everything in that browser's storage on your device. Opening the page loads the app itself from Cloudflare, the host — like visiting any website — and that is the only request it makes. It sends nothing back, and the page is locked so it cannot contact any other site.</p>
+        <div class="legal-short">
+          <h2>The short version</h2>
+          <ul class="check-list">
+            <li>No account, server, ads, analytics or crash reports. I never receive your data</li>
+            <li>Your ledger and receipt photos are kept on your own device</li>
+            <li>The app doesn't encrypt them. The passcode locks the app's screen, not the files</li>
+            <li>Exports and backups are ordinary files that anyone who has them can read, and the app keeps its own copy of each one</li>
+            <li>On Android, Google's phone backup may copy the app's data to your Google account</li>
+          </ul>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">02</span> On-device security stays on-device</h2>
-          <p>If you set a passcode or enable Face ID / fingerprint unlock, that's handled entirely by your device's own secure storage and operating system. It never leaves your device, and we never have access to it.</p>
+        <div class="legal-entry" id="collect">
+          <h2><span class="num">01</span> What I collect: nothing</h2>
+          <p>The Android, Mac and Windows apps contain no code for going online. Nothing about you, your money or how you use the app is sent to me or anyone else. I can't tell that you've installed it.</p>
+          <p>An early build had accounts and syncing through an outside service. I took both out in September 2026, so that there would be nothing to collect.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">03</span> Suitable for all ages, including children under 13</h2>
-          <p>Since MoneyBook collects no data from anyone, it's suitable for users of any age, including children under 13.</p>
+        <div class="legal-entry" id="stored">
+          <h2><span class="num">02</span> What the app stores on your device</h2>
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Details</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Your ledger</th><td>Accounts, categories, entries (amount, date, note, fee), budgets and scheduled entries, in one database file called <code class="doc-code">moneybook.db</code>.</td></tr>
+              <tr><th scope="row">Receipt photos</th><td>A copy of each photo you attach, in a folder next to the database.</td></tr>
+              <tr><th scope="row">Settings</th><td>Currency, theme, text size, first day of the week and month, default account, reminder time, and whether the lock is on.</td></tr>
+              <tr><th scope="row">Your passcode</th><td>Never stored itself. The app keeps a scrambled form (a salted hash) in your device's protected storage. The scrambling is made slow on purpose, to slow down anyone guessing.</td></tr>
+              <tr><th scope="row">Error log</th><td>If something goes wrong, the technical message and time go into <code class="doc-code">moneybook_errors.log</code>. You can read it in Settings → Data → Diagnostics. It's never sent; you'd have to send it to me yourself.</td></tr>
+            </tbody>
+          </table>
+          <h3>Where that is</h3>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">Folder</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android</th><td>The app's private storage, which other apps can't open.</td></tr>
+              <tr><th scope="row">Mac</th><td><code class="doc-code">~/Library/Containers/com.moneybook.moneyBook</code></td></tr>
+              <tr><th scope="row">Windows</th><td><code class="doc-code">%APPDATA%\Venkatesh\Money Book</code></td></tr>
+              <tr><th scope="row">Browser</th><td>The browser's own storage for money-book-online.pages.dev.</td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">04</span> Changes to this policy</h2>
-          <p>If this ever changes — it won't without a very good reason — we'll update the effective date above and notify users in the app.</p>
+        <div class="legal-entry" id="protected">
+          <h2><span class="num">03</span> How it's protected, and how it isn't</h2>
+          <p><strong>The database isn't encrypted by the app.</strong> On a phone, the system keeps other apps out, and the phone's own encryption covers it while it's locked. On a computer, someone who can sign in as you can open the file.</p>
+          <p>The optional passcode (4 to 6 digits) and fingerprint or face unlock keep someone who picks up your device from opening the app. Your fingerprint and face are checked by the device; the app is only told yes or no. The app locks again after 30 seconds in the background.</p>
+          <p>The browser version has no lock. Anyone using the same browser profile can open it.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">05</span> Contact us</h2>
-          <p>Questions? <a href="../../../contact.html">Get in touch through the contact page</a> — it reaches me directly.</p>
+        <div class="legal-entry" id="exports">
+          <h2><span class="num">04</span> Exports and backups</h2>
+          <p>You can export entries as CSV, Excel or PDF, and make a full backup as a JSON file. <strong>None of these files is protected by a password.</strong> A full backup contains everything, including your receipt photos, but not your passcode.</p>
+          <p><strong>The app keeps its own copy of every export and backup you make</strong>, even if you cancel saving it. The copy isn't deleted afterwards, and “Clear all data” doesn't remove it. It's in:</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">Where the copy is</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android</th><td>The app's private storage. Uninstalling the app removes it.</td></tr>
+              <tr><th scope="row">Mac</th><td><code class="doc-code">~/Library/Containers/com.moneybook.moneyBook/Data/Documents</code></td></tr>
+              <tr><th scope="row">Windows</th><td>Your own Documents folder. The file names start with <code class="doc-code">moneybook_</code>.</td></tr>
+              <tr><th scope="row">Browser</th><td>No extra copy. The file goes straight to your downloads or the share menu.</td></tr>
+            </tbody>
+          </table>
+          <p>Once you share or save a file somewhere, such as an email or a cloud drive, that service's rules apply to it.</p>
+        </div>
+
+        <div class="legal-entry" id="osbackup">
+          <h2><span class="num">05</span> Your device's own backups</h2>
+          <p><strong>Android:</strong> MoneyBook doesn't opt out of Android's backup. If backup is switched on in your phone's settings, Android may copy an app's private data to <strong>your own Google account</strong>, and restore it when you reinstall the app or move to a new phone. That copy would include your ledger, receipts and any kept exports. Google limits it to 25 MB per app, so a larger ledger isn't backed up this way. Google holds that copy; I have no access to it. You can switch backup off in your phone's settings.</p>
+          <p><strong>Mac and Windows:</strong> Time Machine, File History or any other backup you run may include the app's files.</p>
+          <p>Don't rely on these as your only copy. Use the app's own backup for that.</p>
+        </div>
+
+        <div class="legal-entry" id="permissions">
+          <h2><span class="num">06</span> Android permissions</h2>
+          <p><strong>Internet access isn't among them, so Android itself stops the app from going online.</strong> This is the full list in the published app:</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Permission</th><th scope="col">What it's for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Notifications</th><td>Bill reminders and the nightly reminder. Android asks you first.</td></tr>
+              <tr><th scope="row">Exact alarms</th><td>Showing a reminder at the time you chose.</td></tr>
+              <tr><th scope="row">Start after a reboot</th><td>Putting your reminders back after the phone restarts.</td></tr>
+              <tr><th scope="row">Camera</th><td>Photographing a receipt, only when you tap to take one.</td></tr>
+              <tr><th scope="row">Biometrics, fingerprint</th><td>Unlocking the app, if you switch that on.</td></tr>
+              <tr><th scope="row">Vibrate</th><td>Reminder notifications.</td></tr>
+              <tr><th scope="row">Keep awake, run in the foreground, see network state</th><td>Brought in by the standard Android parts the app is built with. Seeing the network state tells an app whether the phone is online. It can't be used to send anything.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="legal-entry" id="desktop">
+          <h2><span class="num">07</span> Mac and Windows</h2>
+          <p><strong>Mac:</strong> the app runs in Apple's sandbox with no network permission, so macOS stops it from going online. It can only open files you pick.</p>
+          <p><strong>Windows:</strong> Windows has no such block for an app like this. MoneyBook has no code for going online, but here that's my word rather than something Windows enforces.</p>
+        </div>
+
+        <div class="legal-entry" id="browser">
+          <h2><span class="num">08</span> The browser version</h2>
+          <p>This is the only version for iPhone and iPad. It loads from money-book-online.pages.dev, which is hosted by Cloudflare. Like any web host, <strong>Cloudflare sees your IP address, your browser type and the time</strong> when the app loads or checks for an update.</p>
+          <p>What you enter is never part of those requests. It stays in that browser's storage. The page tells your browser to refuse connections to any other address, and it sets no cookies.</p>
+          <p>That storage is the only copy. Clearing the browser's data deletes it, and a browser can clear it on its own if you haven't visited for a while. Safari is the strictest. Adding the app to your Home Screen helps, and a backup file is safest.</p>
+        </div>
+
+        <div class="legal-entry" id="delete">
+          <h2><span class="num">09</span> Deleting your data</h2>
+          <ul>
+            <li><strong>One entry or photo:</strong> delete it in the app. It disappears from every screen and export, but the entry's record stays in the database, marked as deleted, until you use Clear all data.</li>
+            <li><strong>Everything at once:</strong> Settings → Data → Clear all data. This removes entries, accounts, budgets, scheduled entries and receipt photos. It keeps your categories, settings and passcode, the error log, and the copies of your exports described above.</li>
+            <li><strong>Android:</strong> uninstalling removes everything on the phone. A Google backup is managed in your Google account.</li>
+            <li><strong>Mac:</strong> moving the app to the Bin leaves your data. Delete the folder listed above too.</li>
+            <li><strong>Windows:</strong> uninstalling leaves your data. Delete the folder listed above, and any <code class="doc-code">moneybook_</code> files in Documents.</li>
+            <li><strong>Browser:</strong> delete the site data for money-book-online.pages.dev.</li>
+          </ul>
+          <p>I hold no copy, so there's nothing for you to ask me to delete.</p>
+        </div>
+
+        <div class="legal-entry" id="children">
+          <h2><span class="num">10</span> Children</h2>
+          <p>MoneyBook collects nothing from anyone of any age, so it's suitable for everyone, including children under 13. The contact form on this website isn't meant for children.</p>
+        </div>
+
+        <div class="legal-entry" id="website">
+          <h2><span class="num">11</span> Getting the app from this website</h2>
+          <p>Visiting vnktsh.com and downloading a file is a separate matter from using the app. The site's hosts see your IP address and what you asked for, like any website, and Cloudflare adds visit statistics and a bot check to its ordinary pages. The <a href="../../../privacy/index.html">website's own privacy policy</a> sets out all of it.</p>
+        </div>
+
+        <div class="legal-entry" id="changes">
+          <h2><span class="num">12</span> Changes to this policy</h2>
+          <p><strong>20 December 2026:</strong> rewritten in much more detail. What the app does hasn't changed. New here: Android's backup, the kept copies of exports, what isn't encrypted, the full permission list, what Cloudflare sees, and how to delete everything.</p>
+          <p><strong>10 October 2026:</strong> the browser version section was widened to cover every device. <strong>30 September 2026:</strong> an iPhone section was added. <strong>3 September 2026:</strong> first version.</p>
+          <p>If the app ever starts handling your data differently, I'll describe it here, with the date, before offering that version. The app can't go online to tell you, so this page is the place to check.</p>
+        </div>
+
+        <div class="legal-entry" id="contact">
+          <h2><span class="num">13</span> Questions</h2>
+          <p>Ask through the <a href="../../../contact.html">contact page</a>. Your message comes straight to me, Venkatesh: I make the app and I wrote this policy.</p>
         </div>
       </div>
     </section>
@@ -154,6 +224,7 @@
         <li><a href="../../../web.html">Web</a></li>
         <li><a href="../../../about.html">About</a></li>
         <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../how-its-made/index.html">How it's made</a></li>
       </ul>
       </div>
     </div>

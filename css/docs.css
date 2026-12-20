@@ -1,0 +1,74 @@
+/* Privacy policies and "how it's made" pages: numbered legal entries and
+   tables. Loaded after style.css and built from its tokens, so it follows
+   sunlight and moonlight on its own. */
+
+.legal { max-width: 760px; margin: 0 auto; }
+.legal .updated { font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 28px; }
+
+.legal-entry { padding: 30px 0; border-bottom: 1px solid var(--card-border); scroll-margin-top: 90px; }
+.legal-entry:last-child { border-bottom: none; }
+.legal-entry h2 { font-size: 1.2rem; display: flex; align-items: baseline; gap: 10px; }
+.legal-entry h2 .num {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  color: transparent;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-weight: 700;
+}
+.legal-entry h3 { font-size: 1rem; margin: 22px 0 6px; }
+.legal-entry p { margin-bottom: 12px; }
+.legal-entry > :last-child { margin-bottom: 0; }
+.legal-entry strong { color: var(--ink); }
+.legal-entry p a, .legal-entry li a, .legal-short a, .doc-table a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.legal-entry ul:not(.check-list) { margin: 0 0 12px; padding-left: 1.2em; list-style: disc; }
+.legal-entry ul:not(.check-list) li { margin-bottom: 8px; }
+
+.legal-short {
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 26px 28px;
+  margin-bottom: 14px;
+}
+.legal-short h2 { font-size: 1.15rem; margin-bottom: 10px; }
+
+/* Folder paths and file names are long and have no spaces to break at. */
+.doc-code { font-size: 0.86em; overflow-wrap: anywhere; }
+
+.doc-table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 0.95rem; }
+.doc-table th, .doc-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 16px 12px 0;
+  border-bottom: 1px solid var(--card-border);
+}
+.doc-table thead th { font-size: 0.8rem; color: var(--ink-soft); font-weight: 600; }
+.doc-table tbody th { color: var(--ink); font-weight: 600; width: 27%; }
+.doc-table tr > :last-child { padding-right: 0; }
+.doc-wide { max-width: 940px; margin: 0 auto; }
+
+.doc-table tbody tr:last-child > * { border-bottom: 0; }
+
+/* Phones: each row becomes a small block, with the column name above each cell. */
+@media (max-width: 640px) {
+  .doc-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .doc-table, .doc-table tbody, .doc-table tr, .doc-table th, .doc-table td { display: block; width: auto; }
+  .doc-table tbody th { width: auto; }
+  .doc-table tr { padding: 14px 0; border-bottom: 1px solid var(--card-border); }
+  .doc-table tbody tr:last-child { border-bottom: 0; }
+  .doc-table th, .doc-table td { padding: 0; border: 0; }
+  .doc-table td { margin-top: 6px; }
+  .doc-table td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+  }
+  .legal-short { padding: 22px 20px; }
+}

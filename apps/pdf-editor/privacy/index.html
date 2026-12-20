@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PDF Editor Lite Privacy Policy — Venkatesh</title>
-  <meta name="description" content="PDF Editor Lite collects no data, and your documents never leave your device." />
+  <meta name="description" content="Files opened in PDF Editor Lite are never uploaded. What&#x27;s kept on your device, what travels inside a saved PDF, and how to delete it." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/pdf-editor/privacy/" />
 
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vnktsh.com/apps/pdf-editor/privacy/" />
   <meta property="og:title" content="PDF Editor Lite Privacy Policy — Venkatesh" />
-  <meta property="og:description" content="PDF Editor Lite collects no data, and your documents never leave your device." />
+  <meta property="og:description" content="Files opened in PDF Editor Lite are never uploaded. What&#x27;s kept on your device, what travels inside a saved PDF, and how to delete it." />
   <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -26,45 +26,7 @@
 
   <script src="../../../js/theme.js?v=1"></script>
   <link rel="stylesheet" href="../../../css/style.css?v=30" />
-
-  <style>
-    /* Page-scoped additions for the legal content — reuses the site's
-       tokens (--card, --card-border, --ink-soft, --gradient) rather than
-       introducing a new palette. */
-    .legal {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .legal .updated {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      margin-bottom: 40px;
-    }
-    .legal-entry {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--card-border);
-    }
-    .legal-entry:last-child { border-bottom: none; }
-    .legal-entry h2 {
-      font-size: 1.15rem;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-    .legal-entry h2 .num {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      color: transparent;
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      font-weight: 700;
-    }
-    .legal-entry p { margin-bottom: 12px; }
-    .legal-entry p:last-child { margin-bottom: 0; }
-    .legal-entry strong { color: var(--ink); }
-    .legal-entry a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
-  </style>
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
 </head>
 <body>
 
@@ -104,58 +66,125 @@
         <span class="eyebrow"><span class="dot"></span> Legal</span>
         <h1>Privacy <span class="gradient-text">Policy</span></h1>
         <p>
-          PDF Editor Lite collects no data. None. Your documents never leave
-          your device.
+          Your documents are never uploaded. This page also covers what stays on your device, and what travels inside the PDFs you save.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container legal">
-        <p class="updated">Effective 20 December 2026</p>
+        <p class="updated">Updated 20 December 2026 · Covers PDF Editor Lite 1.1.1 for the browser, Android, Mac and Windows</p>
 
-        <div class="legal-entry">
-          <h2><span class="num">01</span> Your files stay with you</h2>
-          <p>PDF Editor Lite opens, changes and saves your files on your own device. They are never uploaded. There is no account, no server, no analytics, no crash reporting, no ads, and no trackers — not from us, and not from any third party.</p>
-          <p>We have no way to see your documents, identify you, or know the app is even installed.</p>
+        <div class="legal-short">
+          <h2>The short version</h2>
+          <ul class="check-list">
+            <li>No account, server, ads, analytics or crash reports. I never receive your files</li>
+            <li>Unsaved work is kept on your device, so closing the app by accident doesn't lose it</li>
+            <li>Where and when a photo was taken stays out of the PDF. Versions before 1.1.1 left it in</li>
+            <li>A PDF that was locked with a password is saved without one</li>
+          </ul>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">02</span> In the browser</h2>
-          <p>The browser version runs from vnktsh.com. Opening it loads the app itself from the site’s host, like visiting any website. The page is locked so it cannot contact any other site, and it sends nothing back. It sets no cookies. The only thing it keeps is unsaved work, described next.</p>
+        <div class="legal-entry" id="collect">
+          <h2><span class="num">01</span> What I collect: nothing</h2>
+          <p>The app opens, changes and saves files on your own device. They're never uploaded. Nothing about you or your documents is sent to me or anyone else. I can't tell that you've installed it.</p>
         </div>
 
-        <div class="legal-entry">
+        <div class="legal-entry" id="infile">
+          <h2><span class="num">02</span> What travels inside a PDF you save</h2>
+          <p>Worth knowing before you send one to someone:</p>
+          <ul>
+            <li><strong>Photos you add lose their hidden details.</strong> Phones often record the place, time and camera model inside a photo. Since version 1.1.1, the app leaves those out and keeps only the picture. <strong>Versions 1.0.0 and 1.1.0 left them in</strong>, so update if you have one of those. A PDF made with them may still have the details. To be rid of them, make it again from the original photos.</li>
+            <li><strong>Pictures already inside a PDF you open</strong> are saved as they were, with any hidden details they had.</li>
+            <li><strong>Locked PDFs come out unlocked.</strong> If you opened a PDF with its password, the new file has none.</li>
+            <li><strong>The document's name</strong> becomes the PDF's title. The file also records that PDF Editor Lite made it, and when.</li>
+            <li><strong>The original's author and similar details</strong> aren't carried over.</li>
+            <li><strong>Form answers</strong> become ordinary text on the page.</li>
+            <li><strong>Deleted pages</strong> aren't in the saved file. They're gone, not hidden.</li>
+            <li><strong>A highlight, text or picture placed over something doesn't remove what's underneath.</strong> Don't use them to black out private details.</li>
+          </ul>
+        </div>
+
+        <div class="legal-entry" id="unsaved">
           <h2><span class="num">03</span> Unsaved work</h2>
-          <p>So that closing the app by accident doesn’t cost you your work, a copy of a document with unsaved changes is kept on your own device, in the app’s or browser’s own storage. The copy includes the files you opened for it. It is never sent anywhere, and the password of a locked PDF is never kept.</p>
-          <p>The copy is deleted when you save the PDF, choose to leave without saving, or press <strong>Discard</strong> on the start screen. If you do none of these, it is deleted the first time you open the app after 30 days. On a shared computer, save or discard before you go: closing the window keeps the copy.</p>
+          <p>So that closing the app by accident doesn't cost you your work, a copy of a document with unsaved changes is kept on your own device. It's updated a moment after each change. It contains the whole of the files you opened for it, the document's name, and what you added. It's never sent anywhere, and the password of a locked PDF is never kept.</p>
+          <p>The copy is deleted when you save the PDF, choose to leave without saving, or press <strong>Discard</strong> on the start screen. If you do none of these, it's deleted the first time you see the start screen after 30 days. <strong>On a shared computer, save or discard before you go</strong>: closing the window keeps the copy.</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">Where the copy is</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Browser</th><td>The browser's own storage for vnktsh.com.</td></tr>
+              <tr><th scope="row">Android</th><td>The app's private storage, which other apps can't open.</td></tr>
+              <tr><th scope="row">Mac</th><td><code class="doc-code">~/Library/WebKit/com.vnktsh.pdfeditorlite</code></td></tr>
+              <tr><th scope="row">Windows</th><td><code class="doc-code">%LOCALAPPDATA%\PDF Editor Lite</code></td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">04</span> The installed apps</h2>
-          <p><strong>Android:</strong> the app does not ask for internet access or any other permission. It sees only the files you open in it or share to it.</p>
-          <p><strong>Mac and Windows:</strong> the app loads only its own files. On Windows it is displayed by WebView2, a component made and updated by Microsoft under <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft’s own privacy terms</a>.</p>
+        <div class="legal-entry" id="other">
+          <h2><span class="num">04</span> What else it keeps</h2>
+          <p><strong>Android:</strong> the last PDF you saved or shared stays in the app's private temporary storage until the next one replaces it or Android clears it.</p>
+          <p><strong>Browser:</strong> the app reads the light or dark choice you made on this site, so that it matches. It doesn't change it.</p>
+          <p>Apart from that and unsaved work, the app keeps no list of the files you've opened. Your device may keep its own, such as a recent files list.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">05</span> Saving and sharing are yours to do</h2>
-          <p>A saved PDF goes where you choose to put it. Sharing hands it to your device’s share sheet, and it goes only where you send it.</p>
-          <p>Photos often carry hidden details, such as where and when they were taken and with which camera. When you add a photo, those details are left out of the saved PDF. Pictures already inside a PDF you open are saved as they were.</p>
+        <div class="legal-entry" id="permissions">
+          <h2><span class="num">05</span> Android permissions</h2>
+          <p><strong>None at all.</strong> Without internet access, Android itself stops the app from going online. It sees only the files you open in it or share to it.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">06</span> Suitable for all ages, including children under 13</h2>
-          <p>Since PDF Editor Lite collects no data from anyone, it’s suitable for users of any age, including children under 13.</p>
+        <div class="legal-entry" id="desktop">
+          <h2><span class="num">06</span> Mac and Windows</h2>
+          <p><strong>Mac:</strong> the app is a window that loads only its own built-in pages and refuses to go anywhere else. It isn't sandboxed, so that's built into the app rather than enforced by macOS.</p>
+          <p><strong>Windows:</strong> the same, with every outside address refused. The window is drawn by WebView2, a part of Windows made and updated by Microsoft under <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft's own privacy terms</a>. The installer adds PDF Editor Lite to the “Open with” menu, under your account only.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">07</span> Changes to this policy</h2>
-          <p>If this ever changes — it won’t without a very good reason — we’ll update the effective date above.</p>
+        <div class="legal-entry" id="browser">
+          <h2><span class="num">07</span> The browser version</h2>
+          <p>It loads from vnktsh.com. Like any website, the hosts see your IP address, your browser type and the time. Your files are never part of those requests.</p>
+          <p>The page tells your browser to refuse connections to any other address. That also blocks the visit statistics and bot check that Cloudflare adds elsewhere on this site, and the page sets no cookies. If you've been to other pages here, your browser may still send along a cookie that Cloudflare set there.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">08</span> Contact us</h2>
-          <p>Questions? <a href="../../../contact.html">Get in touch through the contact page</a> — it reaches me directly.</p>
+        <div class="legal-entry" id="osbackup">
+          <h2><span class="num">08</span> Your device's own backups</h2>
+          <p>On Android, the app opts out of the phone's backup, so unsaved work isn't copied to your Google account. On a Mac or Windows PC, a backup you run yourself may include it.</p>
+        </div>
+
+        <div class="legal-entry" id="sharing">
+          <h2><span class="num">09</span> Saving and sharing</h2>
+          <p>A saved PDF goes where you choose to put it. Sharing hands it to your device's share menu, and it goes only where you send it. After that, the rules of wherever you sent it apply.</p>
+        </div>
+
+        <div class="legal-entry" id="delete">
+          <h2><span class="num">10</span> Deleting your data</h2>
+          <ul>
+            <li><strong>Unsaved work:</strong> press Discard on the start screen.</li>
+            <li><strong>Android:</strong> uninstalling removes everything.</li>
+            <li><strong>Windows:</strong> so does uninstalling.</li>
+            <li><strong>Mac:</strong> moving the app to the Bin doesn't remove unsaved work. Discard it first, or delete the folder listed above.</li>
+            <li><strong>Browser:</strong> delete the site data for vnktsh.com. This also resets your other choices on this site, and deletes everything in the browser version of Marginalia.</li>
+          </ul>
+          <p>PDFs you've saved are yours, and stay where you put them. I hold no copy of anything.</p>
+        </div>
+
+        <div class="legal-entry" id="children">
+          <h2><span class="num">11</span> Children</h2>
+          <p>PDF Editor Lite collects nothing from anyone of any age, so it's suitable for everyone, including children under 13. The contact form on this website isn't meant for children.</p>
+        </div>
+
+        <div class="legal-entry" id="website">
+          <h2><span class="num">12</span> Getting the app from this website</h2>
+          <p>Visiting vnktsh.com and downloading a file is a separate matter from using the app. The site's hosts see your IP address and what you asked for, like any website, and Cloudflare adds visit statistics and a bot check to its ordinary pages. The <a href="../../../privacy/index.html">website's own privacy policy</a> sets out all of it.</p>
+        </div>
+
+        <div class="legal-entry" id="changes">
+          <h2><span class="num">13</span> Changes to this policy</h2>
+          <p><strong>20 December 2026:</strong> first version, then a section on unsaved work for version 1.1.0, then hidden photo details for version 1.1.1, then this fuller rewrite. New here: what travels inside a saved PDF, where unsaved work is kept, the last shared file on Android, and how to delete everything.</p>
+          <p>If the app ever starts handling your files differently, I'll describe it here, with the date, before offering that version. The installed apps can't go online to tell you, so this page is the place to check.</p>
+        </div>
+
+        <div class="legal-entry" id="contact">
+          <h2><span class="num">14</span> Questions</h2>
+          <p>Ask through the <a href="../../../contact.html">contact page</a>. Your message comes straight to me, Venkatesh: I make the app and I wrote this policy.</p>
         </div>
       </div>
     </section>
@@ -171,6 +200,7 @@
         <li><a href="../../../web.html">Web</a></li>
         <li><a href="../../../about.html">About</a></li>
         <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../how-its-made/index.html">How it's made</a></li>
       </ul>
       </div>
     </div>

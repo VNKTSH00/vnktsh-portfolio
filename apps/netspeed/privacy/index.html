@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NetSpeed Privacy Policy — Venkatesh</title>
-  <meta name="description" content="NetSpeed collects no data. Nothing is ever sent anywhere — install it and use it." />
+  <meta name="description" content="What NetSpeed reads and keeps: byte counts, battery level and, only if you allow it, which app is open. Every Android permission explained. Nothing is sent." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/netspeed/privacy/" />
 
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://vnktsh.com/apps/netspeed/privacy/" />
   <meta property="og:title" content="NetSpeed Privacy Policy — Venkatesh" />
-  <meta property="og:description" content="NetSpeed collects no data. Nothing is ever sent anywhere — install it and use it." />
+  <meta property="og:description" content="What NetSpeed reads and keeps: byte counts, battery level and, only if you allow it, which app is open. Every Android permission explained. Nothing is sent." />
   <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -26,45 +26,7 @@
 
   <script src="../../../js/theme.js?v=1"></script>
   <link rel="stylesheet" href="../../../css/style.css?v=30" />
-
-  <style>
-    /* Page-scoped additions for the legal content — reuses the site's
-       tokens (--card, --card-border, --ink-soft, --gradient) rather than
-       introducing a new palette. */
-    .legal {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .legal .updated {
-      font-size: 0.85rem;
-      color: var(--ink-soft);
-      margin-bottom: 40px;
-    }
-    .legal-entry {
-      padding: 28px 0;
-      border-bottom: 1px solid var(--card-border);
-    }
-    .legal-entry:last-child { border-bottom: none; }
-    .legal-entry h2 {
-      font-size: 1.15rem;
-      display: flex;
-      align-items: baseline;
-      gap: 10px;
-    }
-    .legal-entry h2 .num {
-      font-family: var(--font-display);
-      font-size: 0.8rem;
-      color: transparent;
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      background-clip: text;
-      font-weight: 700;
-    }
-    .legal-entry p { margin-bottom: 12px; }
-    .legal-entry p:last-child { margin-bottom: 0; }
-    .legal-entry strong { color: var(--ink); }
-    .legal-entry a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
-  </style>
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
 </head>
 <body>
 
@@ -103,45 +65,114 @@
         <a href="../index.html" class="back-link">← Back to NetSpeed</a>
         <span class="eyebrow"><span class="dot"></span> Legal</span>
         <h1>Privacy <span class="gradient-text">Policy</span></h1>
-        <p>NetSpeed collects no data. It counts bytes and battery use on your device, and the counts stay there.</p>
+        <p>
+          NetSpeed counts how much data moves, never what's in it. It sends me nothing, and keeps almost nothing.
+        </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container legal">
-        <p class="updated">Effective 20 December 2026</p>
+        <p class="updated">Updated 20 December 2026 · Covers NetSpeed 1.1.1 for Android and 1.0.0 for Mac</p>
 
-        <div class="legal-entry">
-          <h2><span class="num">01</span> We collect nothing</h2>
-          <p>NetSpeed has no account, no server, no analytics, no crash reporting, no ads and no trackers. It makes no network connections of its own. The Android app doesn't request internet access, so Android wouldn't let it connect even if it tried.</p>
+        <div class="legal-short">
+          <h2>The short version</h2>
+          <ul class="check-list">
+            <li>No account, server, ads, analytics or crash reports. I never receive your data</li>
+            <li>It sees amounts only: not which sites you visit, or what you send</li>
+            <li>On Android, it can see which app is open only if you switch on Usage access</li>
+            <li>Apart from your settings, the one thing it saves is the result of your last battery check</li>
+          </ul>
         </div>
 
-        <div class="legal-entry">
+        <div class="legal-entry" id="collect">
+          <h2><span class="num">01</span> What I collect: nothing</h2>
+          <p>NetSpeed makes no connections of its own. Nothing about you, your traffic or your apps is sent to me or anyone else. I can't tell that you've installed it.</p>
+        </div>
+
+        <div class="legal-entry" id="reads">
           <h2><span class="num">02</span> What it reads</h2>
-          <p>Your device already counts how many bytes it has sent and received. NetSpeed reads those totals once a second and shows the difference. It sees amounts only: not which sites or apps the traffic belongs to, and never what's in it.</p>
-          <p>On Android it also reads the battery: its level, how much charge is left, how fast it's draining, and whether it's plugged in.</p>
-          <p><strong>Only if you switch on Usage access</strong> in Android's settings, it also reads which app is open, so it can show battery use next to that app's name. Leave it off and everything else still works. If your phone hides private notifications on its lock screen, the app's name is left out there.</p>
+          <h3>Data counters</h3>
+          <p>Your device already counts the bytes it has sent and received. NetSpeed reads those totals once a second and shows the difference. It doesn't sit in the path of your traffic, so it can't see sites, messages or files, or which app the traffic belongs to. On a Mac it reads the counters for Wi-Fi, Ethernet, USB and mobile connections.</p>
+          <h3>Battery, on Android</h3>
+          <p>The level, how much charge is left, how fast it's draining, and whether it's plugged in, every 5 seconds while the screen is on.</p>
+          <h3>Which app is open, on Android, only with Usage access</h3>
+          <p>This is off until you switch it on in Android's settings. With it on, NetSpeed reads Android's record of which app came to the front and when, and uses it to show battery use beside each app's name. When it starts, it <strong>looks back over up to the last 6 hours</strong> of that record to find the app that's open now. It doesn't show or keep what it passes on the way.</p>
+          <p>It sees that an app is open, not what you do in it. To turn an app's internal name into the name and icon you know, it can also see which apps on your phone can be opened from the home screen.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">03</span> What it keeps</h2>
-          <p>Only your settings, on your own device: whether the speed is switched on, and on a Mac, how it's displayed. On Android it also keeps whether battery use is shown, and the wording of your last battery check, which can name the app you had open.</p>
-          <p>The amount of data used, and the list of apps with their battery use, are held in memory only. They're gone when NetSpeed stops, and the battery list also clears when you unplug from a charger.</p>
+        <div class="legal-entry" id="stored">
+          <h2><span class="num">03</span> What it stores on your device</h2>
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Kept where</th><th scope="col">Until</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android settings: speed on or off, battery use on or off</th><td data-label="Kept where">The app's private storage</td><td data-label="Until">You uninstall it</td></tr>
+              <tr><th scope="row">The result of your last battery check. <strong>It can name the app you had open</strong></th><td data-label="Kept where">The app's private storage</td><td data-label="Until">The next check, or you uninstall it</td></tr>
+              <tr><th scope="row">Mac settings: units, one line or two</th><td data-label="Kept where"><code class="doc-code">~/Library/Preferences/com.vnktsh.netspeed.plist</code></td><td data-label="Until">You delete the file</td></tr>
+              <tr><th scope="row">Data used since it started</th><td data-label="Kept where">Memory only</td><td data-label="Until">NetSpeed stops</td></tr>
+              <tr><th scope="row">The list of apps with their battery use</th><td data-label="Kept where">Memory only</td><td data-label="Until">You unplug from a charger, or NetSpeed stops</td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">04</span> Android permissions</h2>
-          <p>Notifications, to draw the speed in the status bar; running in the background, to keep it there; and starting after a reboot, to put it back if you had it on. Usage access is optional and off until you switch it on; you can switch it off again in the same place.</p>
+        <div class="legal-entry" id="lockscreen">
+          <h2><span class="num">04</span> What other people can see</h2>
+          <p>The notification and the widget show your speed, and the notification can show the open app's name with its battery use. If your phone is set to hide private notifications on the lock screen, the app's name is left out there.</p>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">05</span> Changes to this policy</h2>
-          <p>If this ever changes, the effective date above will change with it.</p>
+        <div class="legal-entry" id="permissions">
+          <h2><span class="num">05</span> Android permissions</h2>
+          <p><strong>Internet access isn't among them, so Android itself stops the app from going online.</strong> This is the full list in the published app:</p>
+          <table class="doc-table">
+            <thead><tr><th scope="col">Permission</th><th scope="col">What it's for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Notifications</th><td>Drawing the speed in the status bar. Android asks you first.</td></tr>
+              <tr><th scope="row">Run in the foreground, special use</th><td>Keeping the number updating while you use other apps.</td></tr>
+              <tr><th scope="row">Start after a reboot</th><td>Putting the speed back if you had it on.</td></tr>
+              <tr><th scope="row">Usage access</th><td>Showing battery use by app. Optional. Switch it off again in the same place in Android's settings.</td></tr>
+            </tbody>
+          </table>
         </div>
 
-        <div class="legal-entry">
-          <h2><span class="num">06</span> Contact</h2>
-          <p>Questions? <a href="../../../contact.html">Get in touch through the contact page</a>.</p>
+        <div class="legal-entry" id="mac">
+          <h2><span class="num">06</span> On a Mac</h2>
+          <p>The Mac app isn't sandboxed, so macOS doesn't stop it from going online. It contains no code that does, but here that's my word rather than something Apple enforces. If you choose Open at login, macOS adds it to your login items.</p>
+        </div>
+
+        <div class="legal-entry" id="osbackup">
+          <h2><span class="num">07</span> Your device's own backups</h2>
+          <p>On Android, NetSpeed opts out of the phone's backup, so its data isn't copied to your Google account. On a Mac, Time Machine may include the small settings file.</p>
+        </div>
+
+        <div class="legal-entry" id="delete">
+          <h2><span class="num">08</span> Deleting your data</h2>
+          <ul>
+            <li><strong>Android:</strong> uninstall the app. Nothing is left behind.</li>
+            <li><strong>Mac:</strong> switch off Open at login, quit the app, move it to the Bin, then delete the settings file listed above.</li>
+          </ul>
+          <p>I hold no copy, so there's nothing for you to ask me to delete.</p>
+        </div>
+
+        <div class="legal-entry" id="children">
+          <h2><span class="num">09</span> Children</h2>
+          <p>NetSpeed collects nothing from anyone of any age, so it's suitable for everyone, including children under 13. The contact form on this website isn't meant for children.</p>
+        </div>
+
+        <div class="legal-entry" id="website">
+          <h2><span class="num">10</span> Getting the app from this website</h2>
+          <p>Visiting vnktsh.com and downloading a file is a separate matter from using the app. The site's hosts see your IP address and what you asked for, like any website, and Cloudflare adds visit statistics and a bot check to its ordinary pages. The <a href="../../../privacy/index.html">website's own privacy policy</a> sets out all of it.</p>
+        </div>
+
+        <div class="legal-entry" id="changes">
+          <h2><span class="num">11</span> Changes to this policy</h2>
+          <p><strong>20 December 2026:</strong> battery use and Usage access were added for NetSpeed 1.1. Later the same day, this page was rewritten in more detail. New here: the 6-hour look back, seeing which apps are installed, backups, the difference between Android and Mac, and how to delete everything.</p>
+          <p><strong>19 December 2026:</strong> first version.</p>
+          <p>If the app ever starts handling your data differently, I'll describe it here, with the date, before offering that version. The app can't go online to tell you, so this page is the place to check.</p>
+        </div>
+
+        <div class="legal-entry" id="contact">
+          <h2><span class="num">12</span> Questions</h2>
+          <p>Ask through the <a href="../../../contact.html">contact page</a>. Your message comes straight to me, Venkatesh: I make the app and I wrote this policy.</p>
         </div>
       </div>
     </section>
@@ -157,6 +188,7 @@
         <li><a href="../../../web.html">Web</a></li>
         <li><a href="../../../about.html">About</a></li>
         <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../how-its-made/index.html">How it's made</a></li>
       </ul>
       </div>
     </div>

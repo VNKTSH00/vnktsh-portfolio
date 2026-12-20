@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How MoneyBook Is Made — Venkatesh</title>
+  <meta name="description" content="How MoneyBook is made and how it runs: Flutter and SQLite, exact sums, reminders, the app lock, every build, its limits and the bugs that were fixed." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/apps/money-book/how-its-made/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://vnktsh.com/apps/money-book/how-its-made/" />
+  <meta property="og:title" content="How MoneyBook Is Made — Venkatesh" />
+  <meta property="og:description" content="How MoneyBook is made and how it runs: Flutter and SQLite, exact sums, reminders, the app lock, every build, its limits and the bugs that were fixed." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://vnktsh.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Apps",
+        "item": "https://vnktsh.com/apps.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "MoneyBook",
+        "item": "https://vnktsh.com/apps/money-book/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How it's made",
+        "item": "https://vnktsh.com/apps/money-book/how-its-made/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script src="../../../js/theme.js?v=1"></script>
+  <link rel="stylesheet" href="../../../css/style.css?v=30" />
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../../index.html">Home</a></li>
+        <li><a href="../../../apps.html" class="active">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button type="button" class="tool-btn breeze-toggle" aria-label="Breeze" aria-pressed="true" title="Moving leaves, light and page fades">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 C 5 10 10 5 19 5 C 19 14 14 19 5 19 Z"/><path d="M5 19 L 14 10"/><path class="slash" d="M4 4 L 20 20"/></svg>
+          <span>Breeze</span>
+        </button>
+        <button type="button" class="tool-btn theme-toggle" aria-label="Moonlight" aria-pressed="false" title="Switch between sunlight and moonlight">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A 8.5 8.5 0 1 1 9.5 4 A 6.8 6.8 0 0 0 20 14.5 Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../index.html" class="back-link">← Back to MoneyBook</a>
+        <span class="eyebrow"><span class="dot"></span> Recipe · MoneyBook</span>
+        <h1>How <span class="gradient-text">MoneyBook</span> is made</h1>
+        <p>
+          What it's built from, what happens when you add an expense, and how it runs on each device. <a href="../../../about.html#sous-chef" style="color:var(--link);font-weight:600;">AI helps me build my apps</a>; I decide what goes in, and I answer for what comes out.
+        </p>
+        <div class="recipe-meta">
+          <div>Runs on<b>Android, iPhone, Mac, Windows</b></div>
+          <div>Online services<b>None</b></div>
+          <div>Price<b>Free, all of it</b></div>
+          <div>Download<b>15 to 68 MB</b></div>
+          <div>Version<b>1.6.1 · browser 0.4.0</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="ingredients">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ingredients</h2>
+          <p>Everyday parts, all of them working on your own device.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>The app</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What it's built with.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Flutter and Dart</strong> <span>— one set of code for every device</span></div></li>
+              <li><div><strong>SQLite</strong> <span>— the database, a single file on your device</span></div></li>
+              <li><div><strong>Riverpod</strong> <span>— keeps every screen in step when something changes</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>The extras</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">Ready-made parts I added.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>fl_chart and table_calendar</strong> <span>— the charts and the calendar</span></div></li>
+              <li><div><strong>csv, excel and pdf</strong> <span>— write your exports on the device</span></div></li>
+              <li><div><strong>The system's own lock</strong> <span>— fingerprint and face checks, never done by the app</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Left out on purpose</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What MoneyBook doesn't have.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>A server or accounts</strong> <span>— so there's nowhere for your data to go</span></div></li>
+              <li><div><strong>Internet permission</strong> <span>— on Android, the system blocks the app from going online</span></div></li>
+              <li><div><strong>Ads, analytics and paid extras</strong> <span>— everything is free to everyone</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal has-frond" id="method">
+      <div class="container">
+        <svg class="ornament" viewBox="0 0 150 30" aria-hidden="true">
+          <line x1="2" y1="16" x2="52" y2="16" />
+          <line x1="98" y1="16" x2="148" y2="16" />
+          <path class="steam-rise" d="M67 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M75 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M83 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+        </svg>
+        <div class="section-head">
+          <h2>Method</h2>
+          <p>What happens from the first time you open it.</p>
+        </div>
+        <ol class="method">
+          <li id="setup">
+            <h3>Set the table</h3>
+            <p>The first time it opens, the app creates its database and fills in three accounts (Cash, Bank account and Credit card) and a starter set of categories: 13 groups for spending and 6 for income. You can change all of them.</p>
+          </li>
+          <li id="money">
+            <h3>Store money as whole numbers</h3>
+            <p>Computers are bad at decimals: added up in the usual way, 0.1 and 0.2 don't make exactly 0.3. So MoneyBook stores every amount in the smallest unit, such as paise or cents. ₹249.50 is kept as 24950, and totals are always exact. Currencies with no decimals, or with three, work the same way.</p>
+          </li>
+          <li id="entry">
+            <h3>Add an entry</h3>
+            <p>Saving writes one row to the database: amount, date, category, account and any note. Screens that show money watch the database, so balances, charts and budgets all update from that one change.</p>
+            <p>Account balances aren't stored. They're worked out from your entries every time, so a balance can't drift away from the entries behind it.</p>
+            <p>Moving money between your own accounts counts as a transfer. It changes both balances but never shows up as spending or income.</p>
+          </li>
+          <li id="budgets">
+            <h3>Work out budgets and charts</h3>
+            <p>Budgets and charts come from the same entries, for whichever month you're looking at. If your month starts on payday instead of the 1st, set that once and everything follows.</p>
+          </li>
+          <li id="recurring">
+            <h3>Post the regular bills</h3>
+            <p>Rent and subscriptions are kept as schedules. There's no server to post them, so the app does it when you open it or come back to it: it looks for anything that has come due, and adds it.</p>
+          </li>
+          <li id="reminders">
+            <h3>Remind you</h3>
+            <p>On Android and Mac, the app hands its reminders to the system in advance, up to 48 of them, so they arrive even when the app is closed. On Android they're set again after a restart.</p>
+          </li>
+          <li id="receipts">
+            <h3>Keep receipts</h3>
+            <p>A receipt photo is copied into the app's own folder, and the entry points to it. Deleting the original from your gallery doesn't affect it.</p>
+          </li>
+          <li id="lock">
+            <h3>Lock the door</h3>
+            <p>Your passcode is never stored. The app mixes it with random data and scrambles it 120,000 times (PBKDF2 with SHA-256), then keeps only the result in the device's protected storage. Typing the passcode repeats the same steps and compares. The app locks again after 30 seconds in the background.</p>
+            <p>This locks the app, not the files. The database itself isn't encrypted.</p>
+          </li>
+          <li id="out">
+            <h3>Take your data out</h3>
+            <p>Exports to CSV, Excel and PDF are made on your device. A full backup is one JSON file with everything in it, receipts included, and it works in both the installed apps and the browser version, so you can move between them.</p>
+          </li>
+          <li id="nosync">
+            <h3>Take syncing off the menu</h3>
+            <p>An early build had accounts and syncing through an outside service. It worked, but it meant holding people's financial records on a server. In September 2026 I removed it all: the sign-in, the sync and the code behind them.</p>
+            <p class="my-call"><b>My call</b>MoneyBook collects nothing. Moving between devices takes a backup file instead.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="builds">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it runs on each device</h2>
+          <p>The same code makes all four. These are the differences.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">How it's packed</th><th scope="col">What's different</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android</th><td data-label="How it's packed">An APK signed with my release key.</td><td data-label="What's different">It has a home screen widget for adding an expense, reminders, the app lock and the camera. Android blocks it from the internet.</td></tr>
+              <tr><th scope="row">Mac</th><td data-label="How it's packed">A DMG for Macs with Apple or Intel chips. Not checked by Apple, so macOS warns you the first time.</td><td data-label="What's different">Reminders, but no camera. Runs in Apple's sandbox with no network permission, and opens only files you pick.</td></tr>
+              <tr><th scope="row">Windows</th><td data-label="How it's packed">An installer built on GitHub's Windows machines. It needs no administrator password.</td><td data-label="What's different">No reminders, and no camera. I don't have a Windows PC, so this is the least tested version.</td></tr>
+              <tr><th scope="row">iPhone, or any browser</th><td data-label="How it's packed">The same app compiled for the browser, hosted on Cloudflare Pages.</td><td data-label="What's different">Works offline after the first visit. No app lock, widget or reminders.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="keeps">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it keeps, and where</h2>
+          <p>All of it is on your device.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Where</th><th scope="col">Good to know</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Your ledger</th><td data-label="Where">A database file in the app's own folder</td><td data-label="Good to know">Not encrypted by the app</td></tr>
+              <tr><th scope="row">Receipt photos</th><td data-label="Where">A folder beside the database. In the browser, inside the database</td><td data-label="Good to know">Copies, so your gallery isn't touched</td></tr>
+              <tr><th scope="row">Passcode</th><td data-label="Where">The device's protected storage, scrambled</td><td data-label="Good to know">Never included in a backup</td></tr>
+              <tr><th scope="row">Exports and backups</th><td data-label="Where">Wherever you save them, <strong>plus a copy the app keeps</strong></td><td data-label="Good to know">Readable by anyone who has the file</td></tr>
+            </tbody>
+          </table>
+          <p>The <a href="../privacy/index.html" style="color:var(--link);font-weight:600;">privacy policy</a> covers the rest, including every permission and how to delete everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="limits">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it can't do</h2>
+          <p>The price of having no server, plainly.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Between devices</h3>
+            <ul class="check-list">
+              <li>There's no syncing. Moving to another device means making a backup and restoring it there</li>
+              <li>If you lose the device and have no backup, I can't recover your ledger: there's no copy anywhere else that I can reach</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>In the browser</h3>
+            <ul class="check-list">
+              <li>The browser's storage is the only copy, and clearing site data deletes it</li>
+              <li>Safari can clear a site you haven't opened for about a week. Adding MoneyBook to the Home Screen helps; a backup is safest</li>
+              <li>I haven't tried it on a real iPhone yet</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="tested">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it was tasted</h2>
+          <p>Counts are from versions 1.6.0 and browser 0.4.0.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>216 automatic checks</h3>
+            <p>They cover the installed apps: sums, budgets, month ends, schedules, backups and the screens. One opens a database from an older version and makes sure nothing is lost in the upgrade.</p>
+          </div>
+          <div class="card">
+            <h3>193 for the browser</h3>
+            <p>The browser version has its own set, including moving a backup between it and the installed app.</p>
+          </div>
+          <div class="card">
+            <h3>A real phone</h3>
+            <p>Android releases have been installed over older ones and used on a Samsung Galaxy S23 Ultra, including a check that a reminder arrives on time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal has-utensils" id="sent-back">
+      <div class="container">
+        <div class="section-head">
+          <h2>Sent back to the kitchen</h2>
+          <p>Real faults from building MoneyBook, and what was done about each.</p>
+        </div>
+        <div class="ticket-rail">
+          <ol class="ticket-track" tabindex="0" aria-label="Bugs that were sent back">
+            <li class="ticket">
+              <div class="ticket-head"><span>Reminders</span><span>14 Sep 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>A 9 PM reminder that was set for 2:30 AM, and then never arrived at all.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">The app had misread the phone's time zone, and two other faults stopped the reminder from showing. All three were fixed in 1.3.0.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Delete</span><span>13 Sep 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>“Clear all data” left you with no accounts, so you couldn't add anything.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">The three starting accounts now come back straight away.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Release</span><span>13 Sep 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>The finished Android build crashed on opening, though the test build was fine.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">A tool that shrinks the app had removed a part it needed. That part is now kept.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Exports</span><span>8 Sep 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>A CSV export contained only the month you were looking at.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">You now choose the period, including all time.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Keyboard</span><span>1 Oct 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>The number pad on a keyboard did nothing in the amount box.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">It types the amount now. Fixed in 1.6.1.</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>That's the whole recipe.</h2>
+          <p>Try it for a week of expenses, then tell me what you'd change.</p>
+          <div class="hero-actions">
+            <a href="../index.html" class="btn btn-primary">Get MoneyBook</a>
+            <a href="../../../contact.html" class="btn btn-ghost">Tell me what you thought</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+      <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+      <ul class="footer-links">
+        <li><a href="../../../apps.html">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+      </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../../js/main.js?v=7"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

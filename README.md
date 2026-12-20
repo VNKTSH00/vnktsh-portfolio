@@ -104,6 +104,8 @@ vnktsh-portfolio/
 ├── contact.html       Contact form + socials
 ├── 404.html            Not-found page
 ├── css/style.css        All styling (edit colors in :root at the top)
+├── css/docs.css          Policies and "How it's made" pages only
+├── privacy/index.html     The website's own privacy policy
 ├── js/main.js             Mobile nav, menu bar switches, scroll reveal, contact form
 ├── js/theme.js            Picks sunlight or moonlight before the first paint
 ├── assets/favicon.svg       Site icon
@@ -111,7 +113,9 @@ vnktsh-portfolio/
     ├── _template/               Copy this to scaffold a new app page
     │   └── index.html
     ├── money-book/              MoneyBook's detail page (what it does, features)
-    │   └── index.html
+    │   ├── index.html
+    │   ├── privacy/index.html     every app has one
+    │   └── how-its-made/index.html  and one of these (Beam's is web/beam/)
     ├── marginalia/              Marginalia's detail page, privacy policy, and
     │   ├── index.html             the web app itself under app/ (a Flutter web
     │   ├── privacy/index.html     build copied in from ../marginalia — see
@@ -172,9 +176,26 @@ project (see its README → Releasing). Replace the whole folder on each release
 don't edit files in it by hand. Its `index.html` carries a
 Content-Security-Policy `<meta>` that keeps it from contacting any other host.
 
+## Privacy policies and "How it's made" pages
+
+The website's own policy is `privacy/index.html`; each app has its own. They
+share `css/docs.css`. Every statement in them was checked against the app's
+code, the published download or the live site, so keep it that way:
+
+- Before releasing an app version, check both of its pages against what
+  changed: what's stored and where, Android permissions
+  (`aapt2 dump permissions <apk>`), backups, what's inside exported files,
+  how to delete everything, limits and test counts.
+- When a policy changes, update the date at the top and add a line under
+  "Changes to this policy" saying what changed.
+- The website policy describes what Cloudflare adds to the pages (visit
+  statistics, and a bot check with two cookies). If either is switched off in
+  the Cloudflare dashboard, or anything else is added, update it and the
+  "From the market" card in `web/this-site/`.
+
 ## Adding a new app
 
-Every app gets two things:
+Every app gets four things:
 
 1. **A card** on `apps.html` (and, if it's the currently-featured app, on
    `index.html` too) — duplicate the `<article class="app-card">` block.
@@ -183,6 +204,9 @@ Every app gets two things:
    `apps/money-book/index.html`). This is where "what it does / features"
    content lives — it's a full page, not just a card blurb, so there's room
    to actually explain the app.
+3. **A privacy policy** at `apps/<app-slug>/privacy/index.html`.
+4. **A "How it's made" page** at `apps/<app-slug>/how-its-made/index.html`
+   (Beam's is `web/beam/`). Copy the nearest existing one for both.
 
 To scaffold a new one:
 

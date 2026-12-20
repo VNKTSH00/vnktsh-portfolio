@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How NetSpeed Is Made — Venkatesh</title>
+  <meta name="description" content="How NetSpeed is made and how it runs: reading byte counters, drawing a number as an icon, adding up battery use, its limits and how far it&#x27;s been tested." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/apps/netspeed/how-its-made/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://vnktsh.com/apps/netspeed/how-its-made/" />
+  <meta property="og:title" content="How NetSpeed Is Made — Venkatesh" />
+  <meta property="og:description" content="How NetSpeed is made and how it runs: reading byte counters, drawing a number as an icon, adding up battery use, its limits and how far it&#x27;s been tested." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://vnktsh.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Apps",
+        "item": "https://vnktsh.com/apps.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "NetSpeed",
+        "item": "https://vnktsh.com/apps/netspeed/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How it's made",
+        "item": "https://vnktsh.com/apps/netspeed/how-its-made/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script src="../../../js/theme.js?v=1"></script>
+  <link rel="stylesheet" href="../../../css/style.css?v=30" />
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../../index.html">Home</a></li>
+        <li><a href="../../../apps.html" class="active">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button type="button" class="tool-btn breeze-toggle" aria-label="Breeze" aria-pressed="true" title="Moving leaves, light and page fades">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 C 5 10 10 5 19 5 C 19 14 14 19 5 19 Z"/><path d="M5 19 L 14 10"/><path class="slash" d="M4 4 L 20 20"/></svg>
+          <span>Breeze</span>
+        </button>
+        <button type="button" class="tool-btn theme-toggle" aria-label="Moonlight" aria-pressed="false" title="Switch between sunlight and moonlight">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A 8.5 8.5 0 1 1 9.5 4 A 6.8 6.8 0 0 0 20 14.5 Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../index.html" class="back-link">← Back to NetSpeed</a>
+        <span class="eyebrow"><span class="dot"></span> Recipe · NetSpeed</span>
+        <h1>How <span class="gradient-text">NetSpeed</span> is made</h1>
+        <p>
+          How a 52 KB app puts a live number in your status bar, how it works out battery use, and what it can't know. <a href="../../../about.html#sous-chef" style="color:var(--link);font-weight:600;">AI helps me build my apps</a>; I decide what goes in, and I answer for what comes out.
+        </p>
+        <div class="recipe-meta">
+          <div>Runs on<b>Android 8+, macOS 13+</b></div>
+          <div>Outside libraries<b>None</b></div>
+          <div>Online services<b>None</b></div>
+          <div>Download<b>52 KB Android, 258 KB Mac</b></div>
+          <div>Version<b>Android 1.1.1 · Mac 1.0.0</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="ingredients">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ingredients</h2>
+          <p>Very little. That's why it's small.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>On Android</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What it's built with.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Kotlin</strong> <span>— and Android's own parts, nothing added</span></div></li>
+              <li><div><strong>TrafficStats</strong> <span>— the phone's own count of bytes in and out</span></div></li>
+              <li><div><strong>BatteryManager</strong> <span>— level, charge left and how fast it's draining</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>On a Mac</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">A separate, smaller app.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Swift</strong> <span>— one file of 189 lines</span></div></li>
+              <li><div><strong>The system's network counters</strong> <span>— one for each Wi-Fi, Ethernet or USB connection</span></div></li>
+              <li><div><strong>The menu bar</strong> <span>— the app has no window and no Dock icon</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Left out on purpose</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What NetSpeed doesn't have.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Internet permission</strong> <span>— on Android, the system blocks it from going online</span></div></li>
+              <li><div><strong>A speed test</strong> <span>— that would use up your data</span></div></li>
+              <li><div><strong>A VPN trick</strong> <span>— some apps route your traffic through themselves to measure it. This one doesn't</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal has-frond" id="method">
+      <div class="container">
+        <svg class="ornament" viewBox="0 0 150 30" aria-hidden="true">
+          <line x1="2" y1="16" x2="52" y2="16" />
+          <line x1="98" y1="16" x2="148" y2="16" />
+          <path class="steam-rise" d="M67 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M75 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M83 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+        </svg>
+        <div class="section-head">
+          <h2>Method</h2>
+          <p>What happens every second your screen is on.</p>
+        </div>
+        <ol class="method">
+          <li id="count">
+            <h3>Read the counters</h3>
+            <p>Your device keeps a running total of the bytes it has sent and received. Once a second, NetSpeed reads that total and subtracts the last one. The difference is your speed.</p>
+            <p>It counts bytes like a water meter counts litres. It can't see what they were or where they went.</p>
+          </li>
+          <li id="draw">
+            <h3>Draw the number</h3>
+            <p>Android gives an app no way to write text in the status bar, only to show a small icon. So NetSpeed draws the number as a tiny picture, and uses that as its icon. If the number hasn't changed, it skips the redraw.</p>
+          </li>
+          <li id="widget">
+            <h3>Update the widget</h3>
+            <p>The home screen widget shows the same figures, every 2 seconds.</p>
+          </li>
+          <li id="alive">
+            <h3>Stay running, and rest</h3>
+            <p>Android closes apps you aren't looking at, unless they say openly that they're running. That's why there's a permanent notification. When the screen turns off, NetSpeed stops counting completely, and starts again when it turns on. If you had it on before a restart, it comes back.</p>
+          </li>
+          <li id="battery">
+            <h3>Add up the battery</h3>
+            <p>Every 5 seconds, it reads how fast the whole phone is draining and adds that to whichever app is open. With Usage access off, it can't see which app that is, and shows only the total.</p>
+            <p>So the figure beside an app's name is what the <em>phone</em> used while that app was open, screen included. Android doesn't let ordinary apps measure one app on its own. An app shows up after a minute of use, and the list clears when you unplug from a charger.</p>
+          </li>
+          <li id="check">
+            <h3>Measure itself</h3>
+            <p>An app that shows battery use should own up to its own. The battery check switches NetSpeed off and on in eight steps of 30 seconds, in the order off, on, on, off, off, on, on, off, so that a slow change in the background affects both sides equally. It ignores the first 10 seconds of each step while things settle.</p>
+            <p>Then it gives the difference with a 95% margin. If the difference is too small to tell apart from chance, it says that.</p>
+          </li>
+          <li id="mac">
+            <h3>Do the same on a Mac</h3>
+            <p>The Mac app reads a counter for each connection and adds them up. It skips VPN tunnels: their traffic also passes through your Wi-Fi or cable, so counting both would double it. macOS may shift each reading by up to a quarter of a second, so that your Mac can do several small jobs at once and rest longer.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="builds">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it runs on each device</h2>
+          <p>Two separate apps that share an idea and no code.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">How it's packed</th><th scope="col">What's different</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Android</th><td data-label="How it's packed">A 52 KB APK signed with my release key.</td><td data-label="What's different">Status bar, notification, widget and battery use. Android blocks it from the internet.</td></tr>
+              <tr><th scope="row">Mac</th><td data-label="How it's packed">A DMG for Macs with Apple or Intel chips. Not checked by Apple, so macOS warns you the first time.</td><td data-label="What's different">Menu bar text on one line or two. No battery use. It isn't sandboxed, so nothing in macOS enforces that it stays offline. It simply has no code to go online.</td></tr>
+              <tr><th scope="row">iPhone, iPad</th><td data-label="How it's packed">Not possible.</td><td data-label="What's different">Apple lets no app put anything in the status bar.</td></tr>
+              <tr><th scope="row">Windows</th><td data-label="How it's packed">Not made.</td><td data-label="What's different"></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="keeps">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it keeps, and where</h2>
+          <p>Almost nothing.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Where</th><th scope="col">Until</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Your settings</th><td data-label="Where">The app's own storage</td><td data-label="Until">You uninstall it, or on a Mac, delete its settings file</td></tr>
+              <tr><th scope="row">The last battery check, which can name the app you had open</th><td data-label="Where">The app's own storage on Android</td><td data-label="Until">The next check</td></tr>
+              <tr><th scope="row">Data used, and battery use by app</th><td data-label="Where">Memory only</td><td data-label="Until">NetSpeed stops. The battery list also clears when you unplug</td></tr>
+            </tbody>
+          </table>
+          <p>The <a href="../privacy/index.html" style="color:var(--link);font-weight:600;">privacy policy</a> covers the rest, including every permission and how to delete everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="limits">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it can't do</h2>
+          <p>Where the number stops being useful, plainly.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>Speed</h3>
+            <ul class="check-list">
+              <li>It shows what you're using now, not the fastest your line could go. For that, use a speed test</li>
+              <li>It can't say which app is using the data</li>
+              <li>It counts everything, including traffic between devices at home</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Battery</h3>
+            <ul class="check-list">
+              <li>The figures are for the whole phone while an app is open, so a bright screen counts too</li>
+              <li>Some phones report their battery readings roughly or slowly, and the figures can only be as good as those</li>
+              <li>On newer phones, Usage access takes extra steps to switch on for apps from outside the Play Store</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="tested">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it was tasted</h2>
+          <p>This is the least tested of my apps. Here's exactly how far it got.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>5 checks on the maths</h3>
+            <p>They cover the battery check's sums and margins. The rest of the app was checked by using it.</p>
+          </div>
+          <div class="card">
+            <h3>An emulator, so far</h3>
+            <p>The Android app has been tried on a simulated Android 16 phone, installed through the browser as you would. It hasn't yet been tried on a real phone.</p>
+          </div>
+          <div class="card">
+            <h3>Its own cost</h3>
+            <p>On the emulator, NetSpeed used 2 to 4 seconds of processor time a minute. Playing a video used 106. An emulator can't measure a battery, so use the built-in check for your own phone's figure.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal has-utensils" id="sent-back">
+      <div class="container">
+        <div class="section-head">
+          <h2>Sent back to the kitchen</h2>
+          <p>The one that reached people.</p>
+        </div>
+        <div class="ticket-rail">
+          <ol class="ticket-track" tabindex="0" aria-label="Bugs that were sent back">
+            <li class="ticket">
+              <div class="ticket-head"><span>Permissions</span><span>20 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>Steps for switching on battery use by app that didn't work on newer phones, where the switch is greyed out.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">The app and its page now explain it: tap the greyed-out switch once, and Android then offers a way to allow it. Fixed in 1.1.1.</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>That's the whole recipe.</h2>
+          <p>Run the battery check on your phone and send me what it says. Those figures would help.</p>
+          <div class="hero-actions">
+            <a href="../index.html" class="btn btn-primary">Get NetSpeed</a>
+            <a href="../../../contact.html" class="btn btn-ghost">Tell me what you thought</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+      <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+      <ul class="footer-links">
+        <li><a href="../../../apps.html">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+      </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../../js/main.js?v=7"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

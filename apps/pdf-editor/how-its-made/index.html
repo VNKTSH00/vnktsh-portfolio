@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How PDF Editor Lite Is Made — Venkatesh</title>
+  <meta name="description" content="How PDF Editor Lite is made and how it runs: opening, arranging and saving PDFs on your own device, Word and photo conversion, its limits and its tests." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/apps/pdf-editor/how-its-made/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://vnktsh.com/apps/pdf-editor/how-its-made/" />
+  <meta property="og:title" content="How PDF Editor Lite Is Made — Venkatesh" />
+  <meta property="og:description" content="How PDF Editor Lite is made and how it runs: opening, arranging and saving PDFs on your own device, Word and photo conversion, its limits and its tests." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-site.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh.com — apps, made like a meal for friends" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://vnktsh.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Apps",
+        "item": "https://vnktsh.com/apps.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "PDF Editor Lite",
+        "item": "https://vnktsh.com/apps/pdf-editor/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "How it's made",
+        "item": "https://vnktsh.com/apps/pdf-editor/how-its-made/"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../../../assets/favicon.svg" />
+
+  <link rel="preload" href="../../../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script src="../../../js/theme.js?v=1"></script>
+  <link rel="stylesheet" href="../../../css/style.css?v=30" />
+  <link rel="stylesheet" href="../../../css/docs.css?v=1" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../../../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../../../index.html">Home</a></li>
+        <li><a href="../../../apps.html" class="active">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button type="button" class="tool-btn breeze-toggle" aria-label="Breeze" aria-pressed="true" title="Moving leaves, light and page fades">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 C 5 10 10 5 19 5 C 19 14 14 19 5 19 Z"/><path d="M5 19 L 14 10"/><path class="slash" d="M4 4 L 20 20"/></svg>
+          <span>Breeze</span>
+        </button>
+        <button type="button" class="tool-btn theme-toggle" aria-label="Moonlight" aria-pressed="false" title="Switch between sunlight and moonlight">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A 8.5 8.5 0 1 1 9.5 4 A 6.8 6.8 0 0 0 20 14.5 Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-1"></div>
+      <div class="container">
+        <a href="../index.html" class="back-link">← Back to PDF Editor Lite</a>
+        <span class="eyebrow"><span class="dot"></span> Recipe · PDF Editor Lite</span>
+        <h1>How <span class="gradient-text">PDF Editor Lite</span> is made</h1>
+        <p>
+          How a web page takes a PDF apart and puts it back together without sending it anywhere, and how it runs on each device. <a href="../../../about.html#sous-chef" style="color:var(--link);font-weight:600;">AI helps me build my apps</a>; I decide what goes in, and I answer for what comes out.
+        </p>
+        <div class="recipe-meta">
+          <div>Runs on<b>Browsers, Android, Mac, Windows (beta)</b></div>
+          <div>Uploads<b>None</b></div>
+          <div>Undo<b>200 steps</b></div>
+          <div>Download<b>5 to 8 MB</b></div>
+          <div>Version<b>1.1.1</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="ingredients">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ingredients</h2>
+          <p>Good open tools do the heavy lifting. My part is how they fit together.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>The app</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">One web app, used everywhere.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Plain JavaScript</strong> <span>— about ten small modules, no framework</span></div></li>
+              <li><div><strong>pdf.js</strong> <span>— draws the pages on your screen</span></div></li>
+              <li><div><strong>pdf-lib</strong> <span>— writes the new PDF, using a maintained copy</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>For other files</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What reads the rest.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>docx-preview</strong> <span>— lays out Word files</span></div></li>
+              <li><div><strong>heic-to</strong> <span>— opens iPhone photos where the browser can't</span></div></li>
+              <li><div><strong>Liberation, Carlito and Caladea</strong> <span>— free fonts that match the widths of common Word fonts</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Left out on purpose</h3>
+            <p style="color:var(--ink-soft);margin-bottom:16px;">What it doesn't have.</p>
+            <ul class="ingredient-list">
+              <li><div><strong>Uploads</strong> <span>— your file is opened where it already is</span></div></li>
+              <li><div><strong>Accounts, ads and analytics</strong> <span>— nothing to sign in to, nothing reported</span></div></li>
+              <li><div><strong>Editing a PDF's existing text</strong> <span>— hard to do well, so it isn't offered</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal has-frond" id="method">
+      <div class="container">
+        <svg class="ornament" viewBox="0 0 150 30" aria-hidden="true">
+          <line x1="2" y1="16" x2="52" y2="16" />
+          <line x1="98" y1="16" x2="148" y2="16" />
+          <path class="steam-rise" d="M67 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M75 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+          <path class="steam-rise" d="M83 27c-4.5-3.5-4.5-6.5 0-10s4.5-6.5 0-10" />
+        </svg>
+        <div class="section-head">
+          <h2>Method</h2>
+          <p>What happens between opening a file and saving a new one.</p>
+        </div>
+        <ol class="method">
+          <li id="open">
+            <h3>Open the file where it is</h3>
+            <p>Your browser or device hands the file to the app's memory. If it's locked, the app asks for the password and uses it only to open the file.</p>
+            <p class="my-call"><b>My call</b>A few things done well: the ones most people need most of the time.</p>
+          </li>
+          <li id="list">
+            <h3>Treat a document as a list of pages</h3>
+            <p>Inside, a document is a list. Each item says “page 3 of this file, turned sideways, with this text on it”. Moving, deleting or adding a page changes the list and never your original file.</p>
+            <p>Each change makes a new list and keeps the old one. Undo just goes back a list, up to 200 times.</p>
+          </li>
+          <li id="word">
+            <h3>Turn Word into pages</h3>
+            <p>A Word file has no fixed pages; Word works them out as it goes. The app lays the document out off screen, reads where each word landed, and writes those words as real text in a PDF, so you can still select and search them. Pages are cut between lines, never through one.</p>
+          </li>
+          <li id="photos">
+            <h3>Turn photos into pages</h3>
+            <p>Each photo becomes a page. A JPEG that's the right way up keeps its exact pixels, so it loses no quality. Most others are redrawn first.</p>
+            <p>Phones hide details inside a photo, such as where and when it was taken. The app copies across only the picture and its colour information, and leaves the rest behind.</p>
+          </li>
+          <li id="marks">
+            <h3>Add text, pictures and highlights</h3>
+            <p>What you add sits on top of the page until you save. Then it's written into the PDF. Tamil and other scripts with joined letters are written as sharp pictures, so they look right but can't be selected.</p>
+          </li>
+          <li id="save">
+            <h3>Build a new PDF</h3>
+            <p>Saving makes a new file and copies in only the pages on the list. A deleted page isn't hidden: it's never copied, and links that pointed to it are cut. Filled-in forms become ordinary text.</p>
+            <p>If a page is too damaged to copy, the app puts in a sharp picture of it instead, so you don't lose it.</p>
+          </li>
+          <li id="drafts">
+            <h3>Keep unsaved work</h3>
+            <p>A moment after each change, the app puts a copy of your work in storage on your own device. If it closes by accident, the start screen offers it back. Saving or discarding deletes the copy. A password is never kept with it.</p>
+          </li>
+          <li id="wrap">
+            <h3>Put the web app in a window</h3>
+            <p>The installed apps contain the whole web app, so they work offline from the first start. Each is a thin shell around the system's own web view. It adds what a web page can't do, such as appearing in “Open with”.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal" id="builds">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it runs on each device</h2>
+          <p>It's the same web app each time, in a different window.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">Device</th><th scope="col">How it's packed</th><th scope="col">What's different</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Browser</th><td data-label="How it's packed">Served from this site.</td><td data-label="What's different">Nothing to install. It's told to contact no other site.</td></tr>
+              <tr><th scope="row">Android</th><td data-label="How it's packed">An APK signed with my release key, with a small Java shell.</td><td data-label="What's different">Asks for no permissions at all, so Android blocks it from the internet. Other apps can share files to it.</td></tr>
+              <tr><th scope="row">Mac</th><td data-label="How it's packed">A DMG with a small Swift shell. Not checked by Apple, so macOS warns you the first time.</td><td data-label="What's different">Loads only its own built-in pages. It isn't sandboxed.</td></tr>
+              <tr><th scope="row">Windows (beta)</th><td data-label="How it's packed">An installer with a small C# shell. It needs no administrator password.</td><td data-label="What's different">Uses WebView2, a part of Windows made by Microsoft. Every outside address is refused.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="keeps">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it keeps, and where</h2>
+          <p>Only enough to rescue you from an accident.</p>
+        </div>
+        <div class="doc-wide">
+          <table class="doc-table">
+            <thead><tr><th scope="col">What</th><th scope="col">Where</th><th scope="col">Until</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Unsaved work, including the files you opened for it</th><td data-label="Where">The app's or browser's own storage</td><td data-label="Until">You save or discard it. Otherwise, the first time you see the start screen after 30 days</td></tr>
+              <tr><th scope="row">The last PDF you saved or shared, on Android</th><td data-label="Where">The app's private temporary storage</td><td data-label="Until">The next one replaces it, or Android clears it</td></tr>
+              <tr><th scope="row">Your saved PDFs</th><td data-label="Where">Wherever you put them</td><td data-label="Until">You delete them</td></tr>
+            </tbody>
+          </table>
+          <p>The <a href="../privacy/index.html" style="color:var(--link);font-weight:600;">privacy policy</a> covers the rest, including every permission and how to delete everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="limits">
+      <div class="container">
+        <div class="section-head">
+          <h2>What it can't do</h2>
+          <p>It's called Lite for a reason.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card">
+            <h3>PDFs</h3>
+            <ul class="check-list">
+              <li>It can't change text that's already in a PDF</li>
+              <li>A highlight or picture over something doesn't remove what's underneath, so don't use one to hide private details</li>
+              <li>A locked PDF is saved without its password</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Word and photos</h3>
+            <ul class="check-list">
+              <li>It doesn't open the old <code>.doc</code> format, only <code>.docx</code></li>
+              <li>A Word file with an unusual layout can come out looking different. Check it before you send it</li>
+              <li>Very large files depend on how much memory your device has</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal" id="tested">
+      <div class="container">
+        <div class="section-head">
+          <h2>How it was tasted</h2>
+          <p>Run before each release.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>18 full run-throughs</h3>
+            <p>A script uses the finished app the way a person would: arranging, marking, locked files, forms, damaged files, Word, photos, rescuing unsaved work. It runs in two browser engines, the kinds behind Chrome and Safari.</p>
+          </div>
+          <div class="card">
+            <h3>A real Windows machine</h3>
+            <p>The published installer was installed and used by a script on one of GitHub's Windows computers. As far as I know, nobody has used it on their own PC yet, so it's still marked beta.</p>
+          </div>
+          <div class="card">
+            <h3>Looking inside the file</h3>
+            <p>The checks open the saved PDF to make sure deleted pages and photos' hidden details are gone, and open the stored unsaved work to make sure no password is in it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal has-utensils" id="sent-back">
+      <div class="container">
+        <div class="section-head">
+          <h2>Sent back to the kitchen</h2>
+          <p>Real faults from building PDF Editor Lite.</p>
+        </div>
+        <div class="ticket-rail">
+          <ol class="ticket-track" tabindex="0" aria-label="Bugs that were sent back">
+            <li class="ticket">
+              <div class="ticket-head"><span>Photos</span><span>20 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>A photo's hidden details, such as where it was taken, went into the saved PDF.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">It turned up while the app was being checked for these pages. Since version 1.1.1, only the picture goes in.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Fonts</span><span>20 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>Adding text in some fonts crashed while saving.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">The part that trims fonts down to the letters you used was at fault. It was swapped for another.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Android</span><span>20 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>Pages came out blank, except for the last strip.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">Android's web view was losing what had been drawn. Pages are now drawn a different way there.</dd></div>
+              </dl>
+            </li>
+            <li class="ticket">
+              <div class="ticket-head"><span>Windows</span><span>20 Dec 2026</span></div>
+              <dl>
+                <div><dt>Served</dt><dd>On a small laptop screen, the window didn't fit.</dd></div>
+                <div><dt>Sent back</dt><dd class="sent-back">It now fills the screen when space is tight.</dd></div>
+              </dl>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>That's the whole recipe.</h2>
+          <p>Try it on a file that's been annoying you, then tell me how it went.</p>
+          <div class="hero-actions">
+            <a href="../index.html" class="btn btn-primary">Get PDF Editor Lite</a>
+            <a href="../../../contact.html" class="btn btn-ghost">Tell me what you thought</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+      <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+      <ul class="footer-links">
+        <li><a href="../../../apps.html">Apps</a></li>
+        <li><a href="../../../web.html">Web</a></li>
+        <li><a href="../../../about.html">About</a></li>
+        <li><a href="../../../contact.html">Contact</a></li>
+        <li><a href="../privacy/index.html">Privacy Policy</a></li>
+      </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../../../js/main.js?v=7"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
