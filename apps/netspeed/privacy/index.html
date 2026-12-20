@@ -74,7 +74,7 @@
 
     <section class="section">
       <div class="container legal">
-        <p class="updated">Updated 20 December 2026 · Covers NetSpeed 1.1.1 for Android and 1.0.0 for Mac</p>
+        <p class="updated">Updated 20 December 2026 · Covers NetSpeed 1.2.0 for Android and 1.0.0 for Mac</p>
 
         <div class="legal-short">
           <h2>The short version</h2>
@@ -96,7 +96,7 @@
           <h3>Data counters</h3>
           <p>Your device already counts the bytes it has sent and received. NetSpeed reads those totals once a second and shows the difference. It doesn't sit in the path of your traffic, so it can't see sites, messages or files, or which app the traffic belongs to. On a Mac it reads the counters for Wi-Fi, Ethernet, USB and mobile connections.</p>
           <h3>Battery, on Android</h3>
-          <p>The level, how much charge is left, how fast it's draining, and whether it's plugged in, every 5 seconds while the screen is on.</p>
+          <p>The level, how much charge is left, how fast it's draining, and whether it's plugged in, every 5 seconds while the screen is on. It uses these to estimate when the battery will run out.</p>
           <h3>Which app is open, on Android, only with Usage access</h3>
           <p>This is off until you switch it on in Android's settings. With it on, NetSpeed reads Android's record of which app came to the front and when, and uses it to show battery use beside each app's name. When it starts, it <strong>looks back over up to the last 6 hours</strong> of that record to find the app that's open now. It doesn't show or keep what it passes on the way.</p>
           <p>It sees that an app is open, not what you do in it. To turn an app's internal name into the name and icon you know, it can also see which apps on your phone can be opened from the home screen.</p>
@@ -111,6 +111,7 @@
               <tr><th scope="row">The result of your last battery check. <strong>It can name the app you had open</strong></th><td data-label="Kept where">The app's private storage</td><td data-label="Until">The next check, or you uninstall it</td></tr>
               <tr><th scope="row">Mac settings: units, one line or two</th><td data-label="Kept where"><code class="doc-code">~/Library/Preferences/com.vnktsh.netspeed.plist</code></td><td data-label="Until">You delete the file</td></tr>
               <tr><th scope="row">Data used since it started</th><td data-label="Kept where">Memory only</td><td data-label="Until">NetSpeed stops</td></tr>
+              <tr><th scope="row">The battery level over up to the last 12 hours, for the widget's graph</th><td data-label="Kept where">Memory only</td><td data-label="Until">NetSpeed stops</td></tr>
               <tr><th scope="row">The list of apps with their battery use</th><td data-label="Kept where">Memory only</td><td data-label="Until">You unplug from a charger, or NetSpeed stops</td></tr>
             </tbody>
           </table>
@@ -118,7 +119,7 @@
 
         <div class="legal-entry" id="lockscreen">
           <h2><span class="num">04</span> What other people can see</h2>
-          <p>The notification and the widget show your speed, and the notification can show the open app's name with its battery use. If your phone is set to hide private notifications on the lock screen, the app's name is left out there.</p>
+          <p>The notification and the widget show your speed, your battery and when it will run out. The notification can also show the open app's name with its battery use. If your phone is set to hide private notifications on the lock screen, the app's name is left out there.</p>
         </div>
 
         <div class="legal-entry" id="permissions">
@@ -166,6 +167,7 @@
 
         <div class="legal-entry" id="changes">
           <h2><span class="num">11</span> Changes to this policy</h2>
+          <p><strong>20 December 2026, NetSpeed 1.2:</strong> the estimate of when the battery will run out was added, with the battery level kept in memory for its graph. It needs no new permission.</p>
           <p><strong>20 December 2026:</strong> battery use and Usage access were added for NetSpeed 1.1. Later the same day, this page was rewritten in more detail. New here: the 6-hour look back, seeing which apps are installed, backups, the difference between Android and Mac, and how to delete everything.</p>
           <p><strong>19 December 2026:</strong> first version.</p>
           <p>If the app ever starts handling your data differently, I'll describe it here, with the date, before offering that version. The app can't go online to tell you, so this page is the place to check.</p>

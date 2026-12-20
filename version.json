@@ -1,5 +1,5 @@
 {
-  "version": "1.24.0",
-  "released": "2026-12-20T03:37:57Z",
-  "note": "Use now: open the browser apps in one click at /use, /pdf and /marginalia. Marginalia gets arrows on computers and follows the site's light or dark choice"
+  "version": "1.25.0",
+  "released": "2026-12-20T06:34:59Z",
+  "note": "NetSpeed 1.2.0 for Android: tells you when your battery will run out at the pace you're using it, in the notification and on a new widget graph"
 }

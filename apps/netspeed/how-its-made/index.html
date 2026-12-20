@@ -99,14 +99,14 @@
         <span class="eyebrow"><span class="dot"></span> Recipe · NetSpeed</span>
         <h1>How <span class="gradient-text">NetSpeed</span> is made</h1>
         <p>
-          How a 52 KB app puts a live number in your status bar, how it works out battery use, and what it can't know. <a href="../../../about.html#sous-chef" style="color:var(--link);font-weight:600;">AI helps me build my apps</a>; I decide what goes in, and I answer for what comes out.
+          How a 58 KB app puts a live number in your status bar, how it works out when your battery will run out, and what it can't know. <a href="../../../about.html#sous-chef" style="color:var(--link);font-weight:600;">AI helps me build my apps</a>; I decide what goes in, and I answer for what comes out.
         </p>
         <div class="recipe-meta">
           <div>Runs on<b>Android 8+, macOS 13+</b></div>
           <div>Outside libraries<b>None</b></div>
           <div>Online services<b>None</b></div>
-          <div>Download<b>52 KB Android, 258 KB Mac</b></div>
-          <div>Version<b>Android 1.1.1 · Mac 1.0.0</b></div>
+          <div>Download<b>58 KB Android, 258 KB Mac</b></div>
+          <div>Version<b>Android 1.2.0 · Mac 1.0.0</b></div>
         </div>
       </div>
     </section>
@@ -174,7 +174,7 @@
           </li>
           <li id="widget">
             <h3>Update the widget</h3>
-            <p>The home screen widget shows the same figures, every 2 seconds.</p>
+            <p>The home screen widget shows the same figures, every 2 seconds. Android widgets can't draw lines, so the battery graph is another small picture. It's redrawn only when the estimate or the level changes, or once a minute.</p>
           </li>
           <li id="alive">
             <h3>Stay running, and rest</h3>
@@ -184,6 +184,12 @@
             <h3>Add up the battery</h3>
             <p>Every 5 seconds, it reads how fast the whole phone is draining and adds that to whichever app is open. With Usage access off, it can't see which app that is, and shows only the total.</p>
             <p>So the figure beside an app's name is what the <em>phone</em> used while that app was open, screen included. Android doesn't let ordinary apps measure one app on its own. An app shows up after a minute of use, and the list clears when you unplug from a charger.</p>
+          </li>
+          <li id="forecast">
+            <h3>Work out when it runs out</h3>
+            <p>The same 5-second readings give a pace: how many percent an hour you're using. Recent readings count most, and a reading from two minutes ago counts about a third as much as a new one. What's left, divided by that pace, gives the time. Time with the screen off isn't counted, so the answer is for <em>using</em> the phone, not for leaving it in your pocket.</p>
+            <p>Some phones report their draw wrongly, so there's a check. Each time the battery drops by 1% while you're using the phone, NetSpeed compares that with what it predicted and corrects itself. If a phone reports no draw at all, it uses those drops alone, which takes longer to get going.</p>
+            <p>The further off the time is, the more it's rounded: to 10 minutes when there are more than 4 hours left, to a minute in the last hour.</p>
           </li>
           <li id="check">
             <h3>Measure itself</h3>
@@ -208,7 +214,7 @@
           <table class="doc-table">
             <thead><tr><th scope="col">Device</th><th scope="col">How it's packed</th><th scope="col">What's different</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Android</th><td data-label="How it's packed">A 52 KB APK signed with my release key.</td><td data-label="What's different">Status bar, notification, widget and battery use. Android blocks it from the internet.</td></tr>
+              <tr><th scope="row">Android</th><td data-label="How it's packed">A 58 KB APK signed with my release key.</td><td data-label="What's different">Status bar, notification, widget and battery. Android blocks it from the internet.</td></tr>
               <tr><th scope="row">Mac</th><td data-label="How it's packed">A DMG for Macs with Apple or Intel chips. Not checked by Apple, so macOS warns you the first time.</td><td data-label="What's different">Menu bar text on one line or two. No battery use. It isn't sandboxed, so nothing in macOS enforces that it stays offline. It simply has no code to go online.</td></tr>
               <tr><th scope="row">iPhone, iPad</th><td data-label="How it's packed">Not possible.</td><td data-label="What's different">Apple lets no app put anything in the status bar.</td></tr>
               <tr><th scope="row">Windows</th><td data-label="How it's packed">Not made.</td><td data-label="What's different"></td></tr>
@@ -230,6 +236,7 @@
             <tbody>
               <tr><th scope="row">Your settings</th><td data-label="Where">The app's own storage</td><td data-label="Until">You uninstall it, or on a Mac, delete its settings file</td></tr>
               <tr><th scope="row">The last battery check, which can name the app you had open</th><td data-label="Where">The app's own storage on Android</td><td data-label="Until">The next check</td></tr>
+              <tr><th scope="row">The battery level over the last 12 hours, for the graph</th><td data-label="Where">Memory only</td><td data-label="Until">NetSpeed stops</td></tr>
               <tr><th scope="row">Data used, and battery use by app</th><td data-label="Where">Memory only</td><td data-label="Until">NetSpeed stops. The battery list also clears when you unplug</td></tr>
             </tbody>
           </table>
@@ -256,6 +263,7 @@
           <div class="card">
             <h3>Battery</h3>
             <ul class="check-list">
+              <li>The run-out time is a forecast from the last few minutes. It can't know what you'll do next</li>
               <li>The figures are for the whole phone while an app is open, so a bright screen counts too</li>
               <li>Some phones report their battery readings roughly or slowly, and the figures can only be as good as those</li>
               <li>On newer phones, Usage access takes extra steps to switch on for apps from outside the Play Store</li>
@@ -273,12 +281,12 @@
         </div>
         <div class="grid grid-3">
           <div class="card">
-            <h3>5 checks on the maths</h3>
-            <p>They cover the battery check's sums and margins. The rest of the app was checked by using it.</p>
+            <h3>18 checks on the maths</h3>
+            <p>They cover the battery check's sums and margins, and the forecast: steady use, a sudden change of pace, and phones that report their draw wrongly or not at all. The rest of the app was checked by using it.</p>
           </div>
           <div class="card">
             <h3>An emulator, so far</h3>
-            <p>The Android app has been tried on a simulated Android 16 phone, installed through the browser as you would. It hasn't yet been tried on a real phone.</p>
+            <p>The Android app has been tried on a simulated Android 16 phone, installed through the browser as you would. It hasn't yet been tried on a real phone, so the run-out time has only been tested against made-up batteries.</p>
           </div>
           <div class="card">
             <h3>Its own cost</h3>

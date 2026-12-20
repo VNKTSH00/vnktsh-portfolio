@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NetSpeed — Free Live Network Speed in Your Status Bar, for Android and Mac</title>
-  <meta name="description" content="NetSpeed puts your live internet speed in the Android status bar, a home screen widget or the Mac menu bar, and shows battery use on Android. Free, tiny, nothing collected." />
+  <meta name="description" content="NetSpeed puts your live internet speed in the Android status bar, a home screen widget or the Mac menu bar, and on Android tells you when your battery will run out. Free, tiny, nothing collected." />
   <meta name="theme-color" content="#fbf6ec" />
   <link rel="canonical" href="https://vnktsh.com/apps/netspeed/" />
 
@@ -27,11 +27,11 @@
     "@id": "https://vnktsh.com/apps/netspeed/#app",
     "name": "NetSpeed",
     "url": "https://vnktsh.com/apps/netspeed/",
-    "description": "Shows your live download and upload speed in the Android status bar or the macOS menu bar, read from the device's own traffic counters. On Android, also a 2x2 home screen widget and an estimate of battery use while each app is open. Pauses with the screen off. No ads, no account, nothing collected.",
+    "description": "Shows your live download and upload speed in the Android status bar or the macOS menu bar, read from the device's own traffic counters. On Android, also a live estimate of when the battery will run out, a 2x2 home screen widget with a battery graph, and battery use while each app is open. Pauses with the screen off. No ads, no account, nothing collected.",
     "applicationCategory": "UtilitiesApplication",
     "applicationSubCategory": "Network monitor",
     "operatingSystem": "Android 8.0+, macOS 13+",
-    "softwareVersion": "1.1.1",
+    "softwareVersion": "1.2.0",
     "image": "https://vnktsh.com/assets/images/netspeed-icon.png",
     "screenshot": [
       "https://vnktsh.com/assets/images/netspeed/status-bar.png",
@@ -39,7 +39,7 @@
       "https://vnktsh.com/assets/images/netspeed/widget.webp"
     ],
     "downloadUrl": [
-      "https://vnktsh.com/downloads/NetSpeed-1.1.1.apk",
+      "https://vnktsh.com/downloads/NetSpeed-1.2.0.apk",
       "https://vnktsh.com/downloads/NetSpeed-1.0.0.dmg"
     ],
     "offers": {
@@ -147,13 +147,13 @@
       <div class="container">
         <a href="../../apps.html" class="back-link">← Back to Apps</a>
         <img class="ns-hero-icon" src="../../assets/images/netspeed-icon.svg" width="112" height="112" alt="NetSpeed icon: a speed dial with download and upload arrows" />
-        <span class="eyebrow"><span class="dot"></span> Free · Ready to install · Android v1.1.1</span>
+        <span class="eyebrow"><span class="dot"></span> Free · Ready to install · Android v1.2.0</span>
         <h1>Your internet speed, <span class="gradient-text">right where you can see it.</span></h1>
         <p>
           Many older phones showed a little "1.2 MB/s" beside the clock. Plenty of newer ones
           don't. NetSpeed puts it back: your live download and upload speed in the Android status bar,
-          or in the Mac menu bar. New on Android: a home screen widget, and how much battery
-          goes while you use each app.
+          or in the Mac menu bar. New on Android: it tells you what time your battery will run out
+          if you carry on the way you're going.
         </p>
         <p style="max-width:580px;margin:0 auto 28px;">
           It's a tiny download (under 300 KB), it never uses data itself, and it costs nothing — no ads,
@@ -214,7 +214,8 @@
             <h3>On Android: in the status bar</h3>
             <p>The speed sits up top beside your other icons, updated every second: download and upload added together. Pull down for download and upload separately and how much you've used.</p>
             <ul class="check-list">
-              <li>A 2×2 home screen widget</li>
+              <li>When your battery will run out, updated as you go</li>
+              <li>A 2×2 home screen widget with a battery graph</li>
               <li>Battery use while each app is open</li>
               <li>Wi-Fi and mobile data together</li>
               <li>Pauses while the screen is off</li>
@@ -268,20 +269,20 @@
             </li>
             <li class="gallery-slide">
               <figure>
-                <div class="shot"><img src="../../assets/images/netspeed/widget.webp" width="600" height="1333" loading="lazy" alt="An Android home screen with the NetSpeed widget showing download speed, upload speed and battery use per hour." style="object-position:top;" /></div>
-                <figcaption><span class="shot-num">02</span><strong>The widget</strong>Two squares by two on your home screen, refreshed every two seconds.</figcaption>
+                <div class="shot"><img src="../../assets/images/netspeed/widget.webp?v=2" width="600" height="1333" loading="lazy" alt="An Android home screen with the NetSpeed widget: download speed, upload speed, time until the battery is empty, and a small graph of battery percent with a dashed line running down to zero." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">02</span><strong>The widget</strong>Speed, and a battery graph. The dashed line is where you're heading, with the time it reaches zero.</figcaption>
               </figure>
             </li>
             <li class="gallery-slide">
               <figure>
-                <div class="shot"><img src="../../assets/images/netspeed/shade.webp" width="600" height="1333" loading="lazy" alt="Android notification shade: NetSpeed showing download and upload speeds, battery use for the app that is open, data used since it started, and a Stop button." style="object-position:top;" /></div>
-                <figcaption><span class="shot-num">03</span><strong>Pull down</strong>Download and upload separately, battery use for the app you have open, and data used.</figcaption>
+                <div class="shot"><img src="../../assets/images/netspeed/shade.webp?v=2" width="600" height="1333" loading="lazy" alt="Android notification shade: NetSpeed showing download and upload speeds, when the battery will be empty, battery use for the app that is open, data used since it started, and a Stop button." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">03</span><strong>Pull down</strong>When your battery will run out, what the open app has used, and data used.</figcaption>
               </figure>
             </li>
             <li class="gallery-slide">
               <figure>
-                <div class="shot"><img src="../../assets/images/netspeed/battery.webp" width="600" height="1333" loading="lazy" alt="The battery part of the NetSpeed app: what the phone is drawing now, battery use per app, and a check of what NetSpeed itself costs." style="object-position:top;" /></div>
-                <figcaption><span class="shot-num">04</span><strong>Battery</strong>What went while each app was open, and what NetSpeed costs you.</figcaption>
+                <div class="shot"><img src="../../assets/images/netspeed/battery.webp?v=2" width="600" height="1333" loading="lazy" alt="The battery part of the NetSpeed app: when the battery will be empty, battery use per app, and a check of what NetSpeed itself costs." style="object-position:top;" /></div>
+                <figcaption><span class="shot-num">04</span><strong>Battery</strong>When it runs out, what went while each app was open, and what NetSpeed costs you.</figcaption>
               </figure>
             </li>
           </ol>
@@ -321,9 +322,9 @@
               </svg>
             </div>
             <h3>Android</h3>
-            <p class="dl-meta">Version 1.1.1 · 52 KB · Android 8.0 or newer</p>
+            <p class="dl-meta">Version 1.2.0 · 58 KB · Android 8.0 or newer</p>
 
-            <a href="../../downloads/NetSpeed-1.1.1.apk" class="btn btn-plat btn-block" download>
+            <a href="../../downloads/NetSpeed-1.2.0.apk" class="btn btn-plat btn-block" download>
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4" />
                 <path d="M12 3v11" />
@@ -353,12 +354,12 @@
                 close Android's message. Then go back, tap <strong>Open App info</strong>, choose
                 <strong>⋮ → Allow restricted settings</strong>, and switch it on again. The ⋮ only appears
                 after that first tap. Newer phones ask this of any app that didn't come from a store.</li>
-              <li><strong>Already have an older version?</strong> Install this over it. Your settings stay.</li>
+              <li><strong>Already have an older version?</strong> Install this over it. Your settings and widget stay.</li>
             </ol>
 
             <div class="dl-foot">
               <p class="dl-meta" style="margin:0;">SHA-256 — check your download matches:</p>
-              <p class="hash">bab433122c3d0587a486d8eb2d1a54c7d231cdbd9d7b80059ffb51b1fb7cbd5b</p>
+              <p class="hash">4d1ff377ed1456c7438a98d218de0b9904be15adb8d78553d9f69c3354cf7a18</p>
             </div>
           </div>
 
@@ -447,6 +448,17 @@
             </div>
             <h3>Everything at once</h3>
             <p>It counts all traffic on the device, including background updates and backups, not just the app in front of you. A surprise number usually means something is syncing.</p>
+          </div>
+          <div class="card">
+            <div class="icon-tile tile-terracotta">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="7" width="16" height="10" rx="2" />
+                <path d="M21.5 10.5v3" />
+                <path d="M6 10.5v3" />
+              </svg>
+            </div>
+            <h3>The run-out time is a forecast</h3>
+            <p>It goes by the last few minutes. Open a game and the time comes closer; go back to reading and it moves away. Give it a few minutes to settle after a change. It assumes you keep using the phone, so putting it down for a while gets you longer.</p>
           </div>
           <div class="card">
             <div class="icon-tile tile-terracotta">
