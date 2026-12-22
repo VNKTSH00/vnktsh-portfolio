@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.25.1 — 22 December 2026
+
+NetSpeed 1.2.1 for Android: the widget's battery graph now shows clock times along the bottom
+
 ## v1.25.0 — 20 December 2026
 
 NetSpeed 1.2.0 for Android: tells you when your battery will run out at the pace you're using it, in the notification and on a new widget graph
