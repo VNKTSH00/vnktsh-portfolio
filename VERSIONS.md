@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.26.0 — 24 December 2026
+
+A small 'Ask' guide on every page: answers questions about the apps, privacy and hiring, entirely in your browser
+
 ## v1.25.1 — 22 December 2026
 
 NetSpeed 1.2.1 for Android: the widget's battery graph now shows clock times along the bottom

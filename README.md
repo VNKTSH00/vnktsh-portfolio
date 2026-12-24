@@ -110,6 +110,7 @@ vnktsh-portfolio/
 ├── privacy/index.html     The website's own privacy policy
 ├── js/main.js             Mobile nav, menu bar switches, scroll reveal, contact form
 ├── js/theme.js            Picks sunlight or moonlight before the first paint
+├── js/chat.js, css/chat.css  The on-device "Ask" guide (see The table guide)
 ├── assets/favicon.svg       Site icon
 └── apps/                     One folder per app, its own detail page(s)
     ├── _template/               Copy this to scaffold a new app page
@@ -194,6 +195,29 @@ code, the published download or the live site, so keep it that way:
   statistics, and a bot check with two cookies). If either is switched off in
   the Cloudflare dashboard, or anything else is added, update it and the
   "From the market" card in `web/this-site/`.
+
+## The table guide (js/chat.js, css/chat.css)
+
+The "Ask" button at the bottom right of every page opens a small question-and-
+answer guide. It is deliberately **not** an AI chatbot: it has no server and no
+API key, nothing a visitor types leaves their browser, and nothing is stored.
+That's what keeps it inside "nothing collected" and the website privacy policy
+(section 06). Don't add a model, an analytics call or any storage to it without
+rewriting that policy first.
+
+- Answers are written by hand in `TOPICS` at the top of `chat.js`, each with
+  keywords (`k`), paragraphs (`a`) and follow-up buttons (`f`). Links are
+  `[label](path)`, relative to the site root, so one answer works on every page.
+- **It goes stale like any copy.** When an app's platforms, features or status
+  change (Beam going live, a new app, a price claim), update the matching
+  entries, the same as the privacy and "How it's made" pages.
+- Each page loads it with one `<script src=".../js/chat.js?v=1">` after
+  `main.js`; the script loads `css/chat.css` itself. New pages get the tag
+  (see `apps/_template`). It is left off `apps/beam/index.html` on purpose, whose
+  Content-Security-Policy keeps the page from loading anything extra, and off the
+  browser apps under `*/app/`. Bump `?v=` on both when you change them.
+- Quick check of the matching, without a browser: load `chat.js` in Node with a
+  stubbed `window`/`document` and call `answerFor("how much does it cost")`.
 
 ## Use now (use/) and the short addresses
 
