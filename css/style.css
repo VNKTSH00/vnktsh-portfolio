@@ -314,14 +314,9 @@
     width: 104px;
     height: 104px;
     border-radius: 50%;
-    background:
-      /* the grey seas: wide, soft and overlapping, never neat dots */
-      radial-gradient(ellipse 34% 26% at 36% 32%, rgba(128, 146, 176, 0.42), transparent),
-      radial-gradient(ellipse 24% 30% at 27% 50%, rgba(128, 146, 176, 0.36), transparent),
-      radial-gradient(ellipse 26% 20% at 62% 36%, rgba(128, 146, 176, 0.34), transparent),
-      radial-gradient(ellipse 18% 22% at 72% 52%, rgba(128, 146, 176, 0.24), transparent),
-      radial-gradient(ellipse 24% 16% at 44% 70%, rgba(128, 146, 176, 0.2), transparent),
-      radial-gradient(circle at 44% 42%, #f4f3ea, #dde4ee 58%, #a9b9d0);
+    /* A full moon drawn for this site (tools/gen_moon.py): grey seas, craters
+       and the rays around Tycho, with a soft glow of moonlight around it. */
+    background: url(../assets/images/moon.webp) center / cover no-repeat;
     box-shadow: 0 0 36px rgba(206, 222, 244, 0.38), 0 0 130px 34px rgba(150, 184, 232, 0.2);
   }
   @media (max-width: 1100px) {

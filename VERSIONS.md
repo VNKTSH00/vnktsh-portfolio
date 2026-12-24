@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.26.1 — 24 December 2026
+
+The moon in Moonlight is now a drawn full moon, with grey seas, craters and rays, instead of a white dot
+
 ## v1.26.0 — 24 December 2026
 
 A small 'Ask' guide on every page: answers questions about the apps, privacy and hiring, entirely in your browser
