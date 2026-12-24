@@ -301,33 +301,6 @@
   [data-theme="moon"] .app-icon { background: #eef2f8; }
   [data-theme="moon"] .app-card-media,
   [data-theme="moon"] .avatar { color: rgba(231, 237, 246, 0.85); }
-
-  /* The moon itself, up in the corner of every page's opening, where the
-     afternoon light comes in by day. */
-  [data-theme="moon"] :is(.hero, .page-hero)::after {
-    content: "";
-    position: absolute;
-    z-index: 0;
-    pointer-events: none;
-    top: 64px;
-    right: max(5vw, calc(50vw - 600px));
-    width: 104px;
-    height: 104px;
-    border-radius: 50%;
-    /* A full moon drawn for this site (tools/gen_moon.py): grey seas, craters
-       and the rays around Tycho, with a soft glow of moonlight around it. */
-    background: url(../assets/images/moon.webp) center / cover no-repeat;
-    box-shadow: 0 0 36px rgba(206, 222, 244, 0.38), 0 0 130px 34px rgba(150, 184, 232, 0.2);
-  }
-  @media (max-width: 1100px) {
-    /* No clear sky beside the words here, so it peeks in from the edge. */
-    [data-theme="moon"] :is(.hero, .page-hero)::after {
-      top: 22px;
-      right: -22px;
-      width: 68px;
-      height: 68px;
-    }
-  }
 }
 
 * { box-sizing: border-box; }

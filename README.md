@@ -21,8 +21,7 @@ Practically, that means:
   display type instead of a tech-y geometric sans.
 - **After dark it's the same table by moonlight.** The Moonlight switch in the
   menu bar swaps every token for its night-time counterpart (paper → night sky,
-  terracotta → moon blue, amber → the pale gold of a low moon) and hangs a moon
-  behind each page's opening. It follows the visitor's device until they pick,
+  terracotta → moon blue, amber → the pale gold of a low moon). It follows the visitor's device until they pick,
   then remembers their choice. The Breeze switch sits beside it.
 - **The price is stated, not buried.** Every app card carries a `.price-line`
   ("Free · No ads · Nothing collected"), and the home page has `.receipt` — a

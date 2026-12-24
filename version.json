@@ -1,5 +1,5 @@
 {
-  "version": "1.26.1",
-  "released": "2026-12-24T02:55:47Z",
-  "note": "The moon in Moonlight is now a drawn full moon, with grey seas, craters and rays, instead of a white dot"
+  "version": "1.26.2",
+  "released": "2026-12-24T06:13:36Z",
+  "note": "Moonlight no longer draws a moon behind each page's opening"
 }

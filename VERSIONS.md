@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.26.2 — 24 December 2026
+
+Moonlight no longer draws a moon behind each page's opening
+
 ## v1.26.1 — 24 December 2026
 
 The moon in Moonlight is now a drawn full moon, with grey seas, craters and rays, instead of a white dot
