@@ -101,6 +101,8 @@ vnktsh-portfolio/
 ├── apps.html        Apps / projects showcase
 ├── use/index.html    "Use now": opens the browser apps in one click
 ├── pdf/, marginalia/   Short addresses that forward to those apps
+├── premarket/          Unlisted: the pre-market brief (generated; see "Unlisted: premarket/")
+├── _config.yml          Lets Jekyll serve premarket/'s _next/ files (same section)
 ├── about.html        About me
 ├── contact.html       Contact form + socials
 ├── 404.html            Not-found page
@@ -232,6 +234,26 @@ button to its card on `apps.html`, and, if it earns a short address, a copy of
 `pdf/index.html` with the name and target changed. Keep its
 Content-Security-Policy line: the site's privacy policy says Cloudflare's scripts
 don't run on the short addresses.
+
+## Unlisted: premarket/
+
+`vnktsh.com/premarket/` is a published copy of the India Pre-Market Probability Brief dashboard (the
+`india-premarket-brief` project next to this folder). It is deliberately unlisted: nothing on the site links
+to it, it isn't in `sitemap.xml` or the Ask guide's TOPICS, and its pages carry `noindex, nofollow`. Keep it that
+way, and don't add it to `robots.txt` either: a Disallow line would point straight at it. Unlisted isn't private:
+anyone with the link can open it, and this repository is public.
+
+The folder is generated, so don't edit it by hand. Republish it from the brief's backend, then release the site
+as usual:
+
+```bash
+cd ../india-premarket-brief/backend
+.venv/bin/python -m app.cli publish-site --site ../../vnktsh-portfolio --path premarket
+```
+
+`_config.yml` exists only for this folder. GitHub Pages builds the site with Jekyll, which skips any name starting
+with "_", and the dashboard's scripts live in `_next/`. `publish-site` refuses to publish if a build has a "_" name
+that `_config.yml` doesn't let through.
 
 ## Adding a new app
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.26.2",
-  "released": "2026-12-24T06:13:36Z",
-  "note": "Moonlight no longer draws a moon behind each page's opening"
+  "version": "1.27.0",
+  "released": "2026-12-25T07:23:28Z",
+  "note": "Add an unlisted page"
 }

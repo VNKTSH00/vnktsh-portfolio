@@ -1,0 +1,10 @@
+# GitHub Pages builds this site with Jekyll, which leaves out any file or folder whose name
+# starts with "_" (that's why apps/_template/ isn't on the live site). The unlisted dashboard
+# in premarket/ is a Next.js build: its scripts live in _next/, its page data in __next.*.txt
+# files, and some generated script names start with "_". Only those names are let through;
+# nothing else about the site changes.
+include:
+  - _next
+  - "__next*"
+  - "_*.js"
+  - "_*.css"
