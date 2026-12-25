@@ -243,13 +243,25 @@ to it, it isn't in `sitemap.xml` or the Ask guide's TOPICS, and its pages carry 
 way, and don't add it to `robots.txt` either: a Disallow line would point straight at it. Unlisted isn't private:
 anyone with the link can open it, and this repository is public.
 
-The folder is generated, so don't edit it by hand. Republish it from the brief's backend, then release the site
-as usual:
+The folder is generated, so don't edit it by hand. It refreshes itself every trading morning: the brief's
+scheduler republishes it right after the 09:09 IST report (a second try at 09:25), then commits and pushes
+`premarket/` and nothing else, as "Refresh the pre-market brief for <date>". GitHub Pages has it live a minute
+or two later. Those commits aren't releases; `./version.sh current` counts them apart.
+
+The refresh commits and pushes nothing while `main` has commits of yours that aren't on GitHub yet (pushing would
+publish them too), while another branch is checked out, or in the middle of a merge or rebase. It tries again at
+the next run. Uncommitted changes elsewhere in the site are left as they are, staged or not, and newer commits on
+GitHub are pulled in first when that can be done cleanly. `./version.sh restore` rolls `premarket/` back along
+with everything else; the next morning's refresh brings it up to date again.
+
+To refresh it by hand (the same steps, any day):
 
 ```bash
 cd ../india-premarket-brief/backend
-.venv/bin/python -m app.cli publish-site --site ../../vnktsh-portfolio --path premarket
+.venv/bin/python -m app.cli refresh-site      # --no-push: commit here, push later
 ```
+
+To stop the automatic refresh, set `publish: enabled: false` in `india-premarket-brief/config/settings.yaml`.
 
 `_config.yml` exists only for this folder. GitHub Pages builds the site with Jekyll, which skips any name starting
 with "_", and the dashboard's scripts live in `_next/`. `publish-site` refuses to publish if a build has a "_" name

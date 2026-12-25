@@ -118,10 +118,18 @@ cmd_current() {
   else
     say "  version   ${BOLD}${latest}${OFF}  $(git tag -l "$latest" --format='%(contents:subject)')"
   fi
-  local ahead=0
-  [ -n "$latest" ] && ahead="$(git rev-list --count "${latest}..HEAD" 2>/dev/null || echo 0)"
+  local ahead=0 refreshes=0
+  if [ -n "$latest" ]; then
+    # premarket/ refreshes itself every trading morning (README: "Unlisted: premarket/"). Commits that touch
+    # only that folder aren't release material, so they're counted apart.
+    ahead="$(git rev-list --count "${latest}..HEAD" -- . ':(exclude)premarket' 2>/dev/null || echo 0)"
+    refreshes=$(( $(git rev-list --count "${latest}..HEAD" 2>/dev/null || echo 0) - ahead ))
+  fi
   if [ "$ahead" -gt 0 ]; then
     say "  unreleased ${YELLOW}${ahead} commit(s)${OFF} since ${latest} — cut a release to snapshot them"
+  fi
+  if [ "$refreshes" -gt 0 ]; then
+    say "  premarket ${DIM}${refreshes} automatic refresh commit(s) since ${latest}; no release needed${OFF}"
   fi
   if tree_is_clean; then
     say "  worktree  ${GREEN}clean${OFF}"
