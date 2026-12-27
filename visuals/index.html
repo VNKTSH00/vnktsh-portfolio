@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vnktsh_visuals: Short Films Made with AI, by Venkatesh</title>
+  <meta name="description" content="The reels and 3D films Venkatesh makes for vnktsh_visuals on Instagram and YouTube, and how an AI orchestrator with four agents takes each one from an idea to a finished video." />
+  <meta name="theme-color" content="#fbf6ec" />
+  <link rel="canonical" href="https://vnktsh.com/visuals/" />
+
+  <!-- Social previews (Open Graph + Twitter/X) -->
+  <meta property="og:site_name" content="vnktsh" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vnktsh.com/visuals/" />
+  <meta property="og:title" content="vnktsh_visuals: Short Films Made with AI" />
+  <meta property="og:description" content="Philosophy, Tamil verses and a little 3D, and the team of AI agents that helps me make them." />
+  <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-visuals.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="vnktsh_visuals, with stills from three animated reels: Sisyphus, a farmer waiting for rain, and a hunter facing an elephant" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+
+  <link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script src="../js/theme.js?v=1"></script>
+  <link rel="stylesheet" href="../css/style.css?v=33" />
+  <style>
+    /* Page-scoped. The reels: tall posters, a silent preview on request. */
+    .reels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .reel { margin: 0; min-width: 0; }
+    .reel-frame { position: relative; aspect-ratio: 9 / 16; border-radius: 18px; overflow: hidden; background: #0d0f1a; box-shadow: var(--shadow); }
+    .reel-frame img, .reel-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+    .reel-btn {
+      position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px;
+      border: 0; border-radius: 999px; background: rgba(13, 15, 26, 0.72); color: #fff8ec; font: 600 0.85rem/1 var(--font-body); cursor: pointer;
+    }
+    .reel-btn:hover { background: rgba(13, 15, 26, 0.92); color: #fff8ec; }
+    .reel-btn:focus-visible { outline: 2px solid #fff8ec; outline-offset: 2px; }
+    .reel figcaption { padding: 16px 4px 0; }
+    .reel h3 { font-size: 1.12rem; line-height: 1.3; margin: 0 0 6px; }
+    .reel p { font-size: 0.92rem; margin: 0; color: var(--ink-soft); }
+    .film { display: grid; grid-template-columns: 1.7fr 1fr; gap: 40px; align-items: center; margin-top: 72px; }
+    .film video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 18px; display: block; background: #05070f; box-shadow: var(--shadow); }
+    .film p:last-child { margin-bottom: 0; }
+    .channel-note { text-align: center; max-width: 640px; margin: 64px auto 0; color: var(--ink-soft); }
+    .channel-note a, .aside-links a { color: var(--link); font-weight: 600; }
+
+    /* Two lanes: what I do on the left, what the agents do on the right. */
+    .lanes { list-style: none; margin: 0 auto; padding: 0; max-width: 980px; position: relative; display: grid; gap: 18px; }
+    .lanes::before { content: ""; position: absolute; top: 0; bottom: 0; left: 36%; width: 2px; background: var(--card-border-strong); }
+    .lane-heads, .step { display: grid; grid-template-columns: 36% 64%; }
+    .lane-heads { max-width: 980px; margin: 0 auto 18px; font: 600 1.15rem/1.3 var(--font-display); color: var(--ink); }
+    .lane-heads span:first-child { text-align: right; padding-right: 34px; }
+    .lane-heads span:last-child { padding-left: 34px; }
+    .step { position: relative; }
+    .step::before { content: ""; position: absolute; left: 36%; top: 30px; width: 14px; height: 14px; margin-left: -6px; border-radius: 50%; background: var(--sage-deep); box-shadow: 0 0 0 5px var(--linen); }
+    .step.me::before { background: var(--terracotta-deep); }
+    .step-body { grid-column: 2; margin-left: 34px; padding: 20px 24px; background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; }
+    .step.me .step-body { grid-column: 1; margin: 0 34px 0 0; background: var(--gradient-deep); border-color: transparent; }
+    .step h3 { font-size: 1.12rem; margin: 0 0 6px; }
+    .step p { font-size: 0.95rem; margin: 0; color: var(--ink-soft); }
+    .step.me h3, .step.me p { color: var(--ink-cream); }
+    .step-pair { grid-column: 2; margin-left: 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .step-pair .step-body { grid-column: auto; margin: 0; }
+    .step-pair .pair-note { grid-column: 1 / -1; margin: 24px 0 -4px; font-weight: 600; color: var(--sage-deep); }
+    .lane-tag { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+    @media (max-width: 960px) {
+      .reels { grid-template-columns: repeat(2, 1fr); gap: 32px 20px; max-width: 620px; margin: 0 auto; }
+      .film { grid-template-columns: 1fr; gap: 24px; }
+    }
+    @media (max-width: 760px) {
+      .lane-heads { display: none; }
+      .lanes::before { left: 6px; }
+      .step { display: block; padding-left: 30px; }
+      .step::before { left: 6px; top: 26px; }
+      .step-body, .step.me .step-body, .step-pair { margin: 0; }
+      .step-pair { grid-template-columns: 1fr; }
+      .step-pair .pair-note { margin: 20px 0 -4px; }
+      .lane-tag { position: static; display: block; width: auto; height: auto; clip-path: none; margin-bottom: 4px; font-size: 0.85rem; font-weight: 600; color: var(--sage-deep); }
+      .step.me .lane-tag { color: var(--ink-cream); }
+    }
+    @media (max-width: 420px) {
+      .reels { gap: 28px 14px; }
+      .reel h3 { font-size: 1.02rem; }
+      .reel-btn { left: 8px; bottom: 8px; padding: 0 13px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="../index.html" class="logo">
+        vnktsh
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../apps.html">Apps</a></li>
+        <li><a href="../use/">Use now</a></li>
+        <li><a href="../web.html">Web</a></li>
+        <li><a href="../visuals/" class="active">Visuals</a></li>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html" class="nav-cta">Say hello</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button type="button" class="tool-btn breeze-toggle" aria-label="Breeze" aria-pressed="true" title="Moving leaves, light and page fades">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 C 5 10 10 5 19 5 C 19 14 14 19 5 19 Z"/><path d="M5 19 L 14 10"/><path class="slash" d="M4 4 L 20 20"/></svg>
+          <span>Breeze</span>
+        </button>
+        <button type="button" class="tool-btn theme-toggle" aria-label="Moonlight" aria-pressed="false" title="Switch between sunlight and moonlight">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A 8.5 8.5 0 1 1 9.5 4 A 6.8 6.8 0 0 0 20 14.5 Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="blob blob-2"></div>
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span> vnktsh_visuals on Instagram and YouTube</span>
+        <h1>Short films, made with <span class="gradient-text">a small AI crew</span></h1>
+        <p>
+          vnktsh_visuals is where I tell small stories: a line of philosophy, an old Tamil
+          verse, a nudge to keep going. Most take less than a minute. AI agents do most
+          of the making. I choose the ideas, approve the script and decide what gets posted.
+        </p>
+        <div class="hero-actions" style="margin-top:28px;">
+          <a href="https://www.instagram.com/vnktsh_visuals/" class="btn btn-primary" target="_blank" rel="noopener">Follow on Instagram</a>
+          <a href="https://www.youtube.com/@vnktsh_visuals" class="btn btn-ghost" target="_blank" rel="noopener">Watch on YouTube</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE WORK =================
+         Only link a reel to a post that is public. Previews are silent on
+         purpose: the finished sound lives with the posted version. -->
+    <section class="section reveal" id="work">
+      <div class="container">
+        <div class="section-head">
+          <h2>What I've made so far</h2>
+          <p>
+            I started making these in December 2026. The three animated reels are drawn entirely in code,
+            with original music. Their previews here are silent.
+          </p>
+        </div>
+        <div class="reels">
+          <figure class="reel">
+            <div class="reel-frame">
+              <img src="../assets/visuals/sisyphus.webp" width="540" height="960" loading="lazy" decoding="async" alt="A silhouetted man pushes a boulder uphill in front of a low sun, under the words: What if the point was never the top?" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/sisyphus-preview.mp4" aria-label="Play silent preview: One must imagine Sisyphus happy">Play</button>
+            </div>
+            <figcaption>
+              <h3>One must imagine Sisyphus happy</h3>
+              <p>Camus on the walk back down the hill, in 27 seconds.</p>
+            </figcaption>
+          </figure>
+          <figure class="reel">
+            <div class="reel-frame">
+              <img src="../assets/visuals/kural-619.webp" width="540" height="960" loading="lazy" decoding="async" alt="A farmer in a red turban looks up at dark clouds over cracked earth, under the words: What if even God says no?" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-619-preview.mp4" aria-label="Play silent preview: What if even God says no?">Play</button>
+            </div>
+            <figcaption>
+              <h3>What if even God says no?</h3>
+              <p>Tirukkural 619. The rain never comes, so a farmer digs.</p>
+            </figcaption>
+          </figure>
+          <figure class="reel">
+            <div class="reel-frame">
+              <img src="../assets/visuals/kural-772.webp" width="540" height="960" loading="lazy" decoding="async" alt="A hunter with a spear faces an elephant at sunset, under the words: Would you rather hit a rabbit, or miss an elephant?" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-772-preview.mp4" aria-label="Play silent preview: Would you rather miss an elephant?">Play</button>
+            </div>
+            <figcaption>
+              <h3>Would you rather miss an elephant?</h3>
+              <p>Tirukkural 772, on easy wins and goals worth failing at.</p>
+            </figcaption>
+          </figure>
+          <figure class="reel">
+            <div class="reel-frame">
+              <img src="../assets/visuals/start-before-ready.webp" width="540" height="960" loading="lazy" decoding="async" alt="Sunrise over misty hills, under the words: Start before you feel ready." />
+              <a class="reel-btn" href="https://www.youtube.com/shorts/PsY2gpleMdI" target="_blank" rel="noopener">Watch on YouTube</a>
+            </div>
+            <figcaption>
+              <h3>Start before you feel ready</h3>
+              <p>My first Short: a few lines for a slow morning, over landscapes.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="film">
+          <video controls playsinline preload="none" width="960" height="540" poster="../assets/visuals/chronos.webp" aria-label="Chronos Mechanism, a 30-second 3D film of a brass clock">
+            <source src="../assets/visuals/chronos.mp4" type="video/mp4" />
+          </video>
+          <div>
+            <h2>Chronos Mechanism</h2>
+            <p>
+              A 3D study in Blender: a brass clock turns, comes apart and drifts around its
+              glowing core. The model is built by a script, and the score was written for it.
+            </p>
+            <p>30 seconds, 900 frames, with sound.</p>
+          </div>
+        </div>
+
+        <p class="channel-note">
+          Tamil stories now have a channel of their own,
+          <a href="https://www.instagram.com/vnktsh_tamil/" target="_blank" rel="noopener">vnktsh_tamil</a>,
+          told fully in Tamil.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= THE ORCHESTRATOR =================
+         Describes the make-content skill in ~/Documents/Content_Creation/.claude.
+         Keep it in step with SKILL.md and house-rules.md. -->
+    <section class="section section-alt reveal" id="how">
+      <div class="container">
+        <div class="section-head">
+          <h2>How a reel gets made</h2>
+          <p>
+            I made the first reels with AI one step at a time. Then I turned those steps into an
+            orchestrator: one AI that runs the job and hands each part to a specialist. This
+            is the path each new reel takes from here.
+          </p>
+        </div>
+
+        <div class="lane-heads" aria-hidden="true"><span>Me</span><span>The agents</span></div>
+        <ol class="lanes">
+          <li class="step me">
+            <div class="step-body">
+              <span class="lane-tag">Me</span>
+              <h3>Give it an idea</h3>
+              <p>A verse number, a quote or a single thought is enough.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The orchestrator opens the job</h3>
+              <p>It sets up the project, picks the channel and language, and briefs each agent in turn.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The writer drafts the script</h3>
+              <p>It checks the verse or quote against two sources, finds one image to carry the story, then writes the lines, the timing and the post text.</p>
+            </div>
+          </li>
+          <li class="step me">
+            <div class="step-body">
+              <span class="lane-tag">Me</span>
+              <h3>Approve the script</h3>
+              <p>Everything stops here until I say yes. If a line is off, it goes back.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-pair">
+              <p class="pair-note">Two agents, at the same time</p>
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The sound agent</h3>
+              <p>Composes a new score, voices the lines with an AI voice and mixes in the effects.</p>
+            </div>
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The animator</h3>
+              <p>Draws and moves every scene in code, then looks at its own stills and fixes what looks wrong.</p>
+            </div>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The orchestrator puts it together</h3>
+              <p>It renders the frames, sets the loudness and joins picture to sound.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The checker tries to fault it</h3>
+              <p>It tests the finished video against the script and fixes nothing itself. Each problem goes back to the agent that caused it, for up to two rounds.</p>
+            </div>
+          </li>
+          <li class="step me">
+            <div class="step-body">
+              <span class="lane-tag">Me</span>
+              <h3>Listen, then press Share</h3>
+              <p>I play it through on headphones. The agents fill in the caption, but they never publish.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section reveal has-code" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <h2>What's in the kitchen</h2>
+          <p>The orchestrator and its agents run in Claude Code on my Mac, with these tools.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Picture</h3>
+            <ul class="ingredient-list">
+              <li><div><strong>Python and Skia</strong> <span>draw the animated reels, frame by frame</span></div></li>
+              <li><div><strong>Blender</strong> <span>for 3D films</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Sound</h3>
+            <ul class="ingredient-list">
+              <li><div><strong>A small MIDI tool</strong> <span>turns each written score into music</span></div></li>
+              <li><div><strong>Kokoro and Piper</strong> <span>speak the English and Tamil lines. The Tamil voice was trained on OpenSLR 65 (CC BY-SA 4.0)</span></div></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Finish</h3>
+            <ul class="ingredient-list">
+              <li><div><strong>FFmpeg</strong> <span>joins, levels and measures the video</span></div></li>
+              <li><div><strong>Whisper</strong> <span>listens back, to check the words that were spoken</span></div></li>
+            </ul>
+          </div>
+        </div>
+        <div class="quiet-band aside-links" style="margin-top:56px;">
+          <p>AI is the crew here, the same way it's my sous-chef when I build apps.</p>
+          <a href="../about.html#sous-chef">How I work with AI →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt reveal">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Got a line worth filming?</h2>
+          <p>Send me a quote, a verse or an idea. If it stays with me, it may become the next reel.</p>
+          <div class="hero-actions">
+            <a href="../contact.html" class="btn btn-primary">Send me a line</a>
+            <a href="https://www.instagram.com/vnktsh_visuals/" class="btn btn-ghost" target="_blank" rel="noopener">See the latest on Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-creed">Made to be shared, not sold.</p>
+      <div class="footer-inner">
+        <span class="footer-note">© <span id="year"></span> Venkatesh · vnktsh.com</span>
+        <ul class="footer-links">
+          <li><a href="../apps.html">Apps</a></li>
+          <li><a href="../use/">Use now</a></li>
+          <li><a href="../web.html">Web</a></li>
+          <li><a href="../visuals/">Visuals</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../privacy/index.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="../js/main.js?v=7"></script>
+  <script src="../js/chat.js?v=2"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    /* Silent previews: nothing downloads until Play is pressed. One plays at a time. */
+    document.querySelectorAll('[data-preview]').forEach((btn) => {
+      const name = btn.getAttribute('aria-label').replace('Play ', '');
+      let video;
+      const label = (playing) => {
+        btn.textContent = playing ? 'Pause' : 'Play';
+        btn.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + name);
+      };
+      btn.addEventListener('click', () => {
+        if (!video) {
+          video = document.createElement('video');
+          video.muted = video.loop = video.playsInline = true;
+          video.src = btn.dataset.preview;
+          video.setAttribute('aria-hidden', 'true');
+          video.addEventListener('play', () => label(true));
+          video.addEventListener('pause', () => label(false));
+          video.addEventListener('error', () => { video.remove(); video = null; label(false); });
+          btn.before(video);
+        }
+        if (!video.paused) { video.pause(); return; }
+        document.querySelectorAll('.reel-frame video').forEach((v) => { if (v !== video) v.pause(); });
+        video.play().catch(() => label(false));
+      });
+    });
+  </script>
+</body>
+</html>

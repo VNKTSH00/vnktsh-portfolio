@@ -213,6 +213,14 @@
       ],
       f: ['tech', 'who'],
     },
+    visuals: {
+      k: ['visuals', 'vnktsh_visuals', 'reel', 'reels', 'shorts', 'video', 'videos', 'film', 'films', 'animation reel', 'content creation', 'content', 'instagram', 'insta', 'youtube', 'channel', 'blender', '3d', 'orchestrator', 'agent', 'agents'],
+      a: [
+        "vnktsh_visuals is Venkatesh's channel for short films: philosophy, Tamil verses and motivation, each under a minute, plus some 3D. It's on [Instagram](https://www.instagram.com/vnktsh_visuals/) and [YouTube](https://www.youtube.com/@vnktsh_visuals).",
+        "They're made with AI, and the page says how: an orchestrator hands the work to a writer, a sound maker, an animator and a checker, while he approves the script and decides what gets posted. [See the films and how they're made](visuals/index.html).",
+      ],
+      f: ['ai', 'hobbies', 'contact'],
+    },
     theme: {
       k: ['dark mode', 'dark', 'night', 'moonlight', 'moon', 'light mode', 'theme', 'breeze', 'animation', 'animations', 'motion', 'reduce motion', 'leaves', 'colours', 'colors'],
       a: ["The two switches in the menu bar at the top of every page are for you: **Moonlight** turns the site to its night-time palette (it follows your device until you choose), and **Breeze** turns off the drifting leaves, light and page fades if you'd rather have stillness."],
@@ -263,7 +271,7 @@
     iphone: 'On iPhone?', mac_windows: 'Mac, Windows, Android?', hire: 'Can I hire Venkatesh?',
     web_design: 'Websites', mobile: 'Mobile apps', tech: 'How is it made?', ai: 'Is it made with AI?',
     theme: 'Moonlight & Breeze', updates: 'Updates', bug: 'Report a problem', contact: 'Contact Venkatesh',
-    hobbies: 'Outside the code', tamil: 'Tamil',
+    hobbies: 'Outside the code', tamil: 'Tamil', visuals: 'Reels & films',
   };
 
   /* ---------------------------------------------------------

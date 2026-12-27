@@ -1,6 +1,6 @@
 # vnktsh.com — personal portfolio
 
-A static, no-build-step portfolio site (plain HTML/CSS/JS). Pages: Home, Apps, Use now, Web, About, Contact.
+A static, no-build-step portfolio site (plain HTML/CSS/JS). Pages: Home, Apps, Use now, Web, Visuals, About, Contact.
 
 ## The theme — hospitality
 
@@ -100,6 +100,7 @@ vnktsh-portfolio/
 ├── index.html      Home
 ├── apps.html        Apps / projects showcase
 ├── use/index.html    "Use now": opens the browser apps in one click
+├── visuals/index.html  vnktsh_visuals: the reels and the AI orchestrator that makes them
 ├── pdf/, marginalia/   Short addresses that forward to those apps
 ├── premarket/          Unlisted: the pre-market brief (generated; see "Unlisted: premarket/")
 ├── _config.yml          Lets Jekyll serve premarket/'s _next/ files (same section)
@@ -235,6 +236,19 @@ button to its card on `apps.html`, and, if it earns a short address, a copy of
 Content-Security-Policy line: the site's privacy policy says Cloudflare's scripts
 don't run on the short addresses.
 
+## Visuals (visuals/)
+
+`vnktsh.com/visuals/` shows the work made for the vnktsh_visuals Instagram and YouTube channel, and how the AI
+orchestrator makes it. The orchestrator itself lives in `~/Documents/Content_Creation/.claude/` (the `make-content` skill
+and four agents), not in this repository.
+
+- **Keep it true.** The "How a reel gets made" steps describe that skill and its `house-rules.md`. If the agents, the
+  approval step or the checks change, change the page and the `visuals` entry in `js/chat.js`.
+- **To add a reel**, copy a `.reel` figure. Posters are 540 x 960 WebP and previews are 480 px wide MP4s without sound,
+  both in `assets/visuals/`. Link a reel to its post only once it is public.
+- **No embeds.** YouTube and Instagram players would load from other companies, which the privacy policy (section 08)
+  says doesn't happen. Host the preview here and link out.
+
 ## Unlisted: premarket/
 
 `vnktsh.com/premarket/` is a published copy of the India Pre-Market Probability Brief dashboard (the
@@ -324,7 +338,8 @@ Search each file for `EDIT:` comments — every placeholder is flagged. In short
    `.price-line` on each one.
 2. **`about.html`** — bio, the "why I give it all away" cards, the sous-chef
    section, and skills.
-3. **`contact.html`** — LinkedIn is the only social link on the site; the
+3. **`contact.html`** — LinkedIn is the only social link here (Instagram and YouTube
+   are linked from `visuals/` and the Ask guide only); the
    GitHub link was deliberately removed so the code repos aren't discoverable
    from the public site. Don't re-add it. The support email is also kept off
    the page (out of reach of scrapers/spam) — the contact form is the intended

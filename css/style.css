@@ -520,6 +520,13 @@ strong { color: var(--ink); font-weight: 600; }
   }
 }
 
+/* Seven items only just fit on a small tablet, so they sit closer together. */
+@media (min-width: 781px) and (max-width: 980px) {
+  .nav-links { gap: 18px; }
+  .nav-links a { white-space: nowrap; }
+  .nav-links a.nav-cta { padding: 13px 24px; }
+}
+
 /* ---------- Menu bar switches ----------
    Breeze (moving leaves, the light that follows the mouse, page fades) and
    Moonlight (the dark theme). In the menu bar on every screen size, outside

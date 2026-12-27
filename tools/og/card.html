@@ -3,6 +3,7 @@
   Source for the 1200x630 link-preview images (og:image) in assets/images/og/.
   Regenerate with:  tools/og/render.sh
   ?card=site  -> og-site.png        ?card=moneybook -> og-moneybook.png
+  ?card=visuals -> og-visuals.png
 -->
 <html lang="en">
 <head>
@@ -30,7 +31,12 @@
   p { font-size: 28px; line-height: 1.4; color: #6a5949; margin-top: 26px; max-width: 700px; }
   .price { margin-top: 36px; font-family: Fraunces, serif; font-size: 26px; color: #5b6b44; }
   .icon { width: 280px; height: 280px; border-radius: 62px; box-shadow: 0 24px 60px rgba(74,48,26,0.22); }
-  .card-site .icon { display: none; }
+  .card-site .icon, .card-visuals .icon { display: none; }
+  .posters { display: none; }
+  .card-visuals { padding-right: 56px; gap: 40px; }
+  .card-visuals h1 { font-size: 62px; }
+  .card-visuals .posters { display: flex; gap: 16px; }
+  .posters img { width: 184px; height: 327px; border-radius: 18px; box-shadow: 0 18px 44px rgba(74,48,26,0.28); }
 </style>
 </head>
 <body>
@@ -41,6 +47,11 @@
     <div class="price" id="price"></div>
   </div>
   <img class="icon" src="../../assets/images/moneybook-icon.png" alt="" />
+  <div class="posters">
+    <img src="../../assets/visuals/sisyphus.webp" alt="" />
+    <img src="../../assets/visuals/kural-619.webp" alt="" />
+    <img src="../../assets/visuals/kural-772.webp" alt="" />
+  </div>
 <script>
   const cards = {
     site: {
@@ -52,6 +63,11 @@
       h: 'MoneyBook',
       p: 'A free, offline expense tracker and budget app for Android and Mac. No ads, no account, nothing collected.',
       price: 'Free · Android & macOS',
+    },
+    visuals: {
+      h: 'Short films, made with <em>a small AI crew</em>.',
+      p: 'Philosophy, Tamil verses and a little 3D.',
+      price: '@vnktsh_visuals',
     },
   };
   const key = new URLSearchParams(location.search).get('card') || 'site';
