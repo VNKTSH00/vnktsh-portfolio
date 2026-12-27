@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.28.0 — 27 December 2026
+
+Visuals: a page for the vnktsh_visuals reels and the AI orchestrator that makes them. style.css ?v=33, chat.js ?v=2
+
 ## v1.27.0 — 25 December 2026
 
 Add an unlisted page
