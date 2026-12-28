@@ -208,6 +208,21 @@
           </div>
         </div>
 
+        <div class="film">
+          <video controls playsinline preload="none" width="960" height="540" poster="../assets/visuals/ring-gate.webp" aria-label="Ring Gate, a silent 10-second film made in Unreal Engine: a stone ring over dark water ignites">
+            <source src="../assets/visuals/ring-gate.mp4" type="video/mp4" />
+          </video>
+          <div>
+            <h2>Ring Gate</h2>
+            <p>
+              A pilot in Unreal Engine: a camera drifts over dark water, and as the moon lines up
+              with a stone ring, the ring ignites. Python scripts in the editor build the stonework,
+              water, materials and lighting, then key the camera and the ignition in Sequencer.
+            </p>
+            <p>10 seconds, 240 frames, silent. Rendered with Movie Render Queue.</p>
+          </div>
+        </div>
+
         <p class="channel-note">
           Tamil stories now have a channel of their own,
           <a href="https://www.instagram.com/vnktsh_tamil/" target="_blank" rel="noopener">vnktsh_tamil</a>,
@@ -312,6 +327,7 @@
             <ul class="ingredient-list">
               <li><div><strong>Python and Skia</strong> <span>draw the animated reels, frame by frame</span></div></li>
               <li><div><strong>Blender</strong> <span>for 3D films</span></div></li>
+              <li><div><strong>Unreal Engine</strong> <span>for real-time 3D scenes and cinematics</span></div></li>
             </ul>
           </div>
           <div class="card">
@@ -371,7 +387,7 @@
   <button class="back-to-top" aria-label="Back to top">↑</button>
 
   <script src="../js/main.js?v=7"></script>
-  <script src="../js/chat.js?v=2"></script>
+  <script src="../js/chat.js?v=3"></script>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   <script>
     /* Silent previews: nothing downloads until Play is pressed. One plays at a time. */

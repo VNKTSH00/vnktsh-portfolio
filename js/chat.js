@@ -214,9 +214,9 @@
       f: ['tech', 'who'],
     },
     visuals: {
-      k: ['visuals', 'vnktsh_visuals', 'reel', 'reels', 'shorts', 'video', 'videos', 'film', 'films', 'animation reel', 'content creation', 'content', 'instagram', 'insta', 'youtube', 'channel', 'blender', '3d', 'orchestrator', 'agent', 'agents'],
+      k: ['visuals', 'vnktsh_visuals', 'reel', 'reels', 'shorts', 'video', 'videos', 'film', 'films', 'animation reel', 'content creation', 'content', 'instagram', 'insta', 'youtube', 'channel', 'blender', 'unreal', 'unreal engine', '3d', 'orchestrator', 'agent', 'agents'],
       a: [
-        "vnktsh_visuals is Venkatesh's channel for short films: philosophy, Tamil verses and motivation, each under a minute, plus some 3D. It's on [Instagram](https://www.instagram.com/vnktsh_visuals/) and [YouTube](https://www.youtube.com/@vnktsh_visuals).",
+        "vnktsh_visuals is Venkatesh's channel for short films: philosophy, Tamil verses and motivation, each under a minute, plus some 3D made in Blender and Unreal Engine. It's on [Instagram](https://www.instagram.com/vnktsh_visuals/) and [YouTube](https://www.youtube.com/@vnktsh_visuals).",
         "They're made with AI, and the page says how: an orchestrator hands the work to a writer, a sound maker, an animator and a checker, while he approves the script and decides what gets posted. [See the films and how they're made](visuals/index.html).",
       ],
       f: ['ai', 'hobbies', 'contact'],

@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.29.0 — 28 December 2026
+
+Visuals: add Ring Gate, a 10-second Unreal Engine film
+
 ## v1.28.0 — 27 December 2026
 
 Visuals: a page for the vnktsh_visuals reels and the AI orchestrator that makes them. style.css ?v=33, chat.js ?v=2
