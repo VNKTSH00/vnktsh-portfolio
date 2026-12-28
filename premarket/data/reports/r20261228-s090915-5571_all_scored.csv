@@ -1,0 +1,829 @@
+rank,symbol,name,industry,p_up,p_positive,p_downside,composite,expected_return_pct,flags,disclaimer
+1,GRASIM,Grasim Industries Limited,Construction Materials,0.5284,0.2537,0.5182,0.3175,0.44,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+2,CYIENTDLM,Cyient DLM Limited,Unclassified,0.5506,0.114,0.5855,0.0441,0.315,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+3,UBL,United Breweries Limited,Fast Moving Consumer Goods,0.5167,0.2659,0.5675,-0.0568,0.145,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+4,GROWW,Billionbrains Garage Ventures Limited,Financial Services,0.5195,0.255,0.5575,-0.0584,0.131,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+5,HINDZINC,Hindustan Zinc Limited,Metals & Mining,0.4924,0.2407,0.5182,-0.0617,0.103,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+6,GMRAIRPORT,GMR AIRPORTS LIMITED,Services,0.5055,0.2827,0.5675,-0.067,0.137,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+7,CSBBANK,CSB Bank Limited,Financial Services,0.5198,0.1452,0.5855,-0.0925,0.193,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+8,GAIL,GAIL (India) Limited,Oil Gas & Consumable Fuels,0.5004,0.2816,0.5658,-0.1046,0.103,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+9,CYIENT,Cyient Limited,Information Technology,0.5174,0.2449,0.6229,-0.1507,0.144,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+10,AXISBANK,Axis Bank Limited,Financial Services,0.4857,0.2961,0.5182,-0.1552,-0.012,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+11,TATAPOWER,Tata Power Company Limited,Power,0.4815,0.2844,0.5182,-0.1669,-0.013,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+12,ITC,ITC Limited,Fast Moving Consumer Goods,0.4767,0.3221,0.5182,-0.1827,-0.043,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+13,VOLTAMP,Voltamp Transformers Limited,Capital Goods,0.4767,0.2458,0.5675,-0.232,0.02,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+14,PPLPHARMA,Piramal Pharma Limited,Healthcare,0.4787,0.2876,0.5855,-0.2368,0.019,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+15,ELGIEQUIP,Elgi Equipments Limited,Capital Goods,0.4635,0.259,0.5855,-0.2398,0.045,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+16,AFFLE,Affle 3i Limited,Information Technology,0.4865,0.2431,0.6383,-0.2419,0.107,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+17,WELSPUNLIV,Welspun Living Limited,Textiles,0.4655,0.3207,0.6383,-0.2461,0.086,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+18,INDUSINDBK,IndusInd Bank Limited,Financial Services,0.4825,0.2749,0.629,-0.2518,0.072,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+19,FREDUN,Fredun Pharmaceuticals Limited,Unclassified,0.4738,0.2324,0.6229,-0.258,0.086,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+20,ZENSARTECH,Zensar Technologies Limited,Information Technology,0.4793,0.2559,0.6383,-0.2775,0.073,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+21,MEESHO,Meesho Limited,Consumer Services,0.4809,0.312,0.6592,-0.2805,0.071,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+22,HINDPETRO,Hindustan Petroleum Corporation Limited,Oil Gas & Consumable Fuels,0.4686,0.2995,0.5658,-0.2822,-0.052,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+23,J&KBANK,The Jammu & Kashmir Bank Limited,Financial Services,0.4885,0.1835,0.6605,-0.2856,0.125,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+24,ETHOSLTD,Ethos Limited,Unclassified,0.4643,0.2574,0.629,-0.2922,0.058,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+25,AKUMS,Akums Drugs and Pharmaceuticals Limited,Healthcare,0.4776,0.2552,0.6592,-0.304,0.08,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+26,FACT,Fertilizers and Chemicals Travancore Limited,Chemicals,0.4593,0.2238,0.6229,-0.3119,0.051,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+27,INDHOTEL,The Indian Hotels Company Limited,Consumer Services,0.4758,0.3506,0.629,-0.3154,-0.023,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+28,NATIONALUM,National Aluminium Company Limited,Metals & Mining,0.4722,0.2844,0.6229,-0.3189,0.001,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+29,ATLANTAELE,Atlanta Electricals Limited,Capital Goods,0.4734,0.2246,0.6699,-0.3228,0.096,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+30,IDBI,IDBI Bank Limited,Financial Services,0.4548,0.2631,0.5658,-0.323,-0.061,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+31,BAJAJHFL,Bajaj Housing Finance Limited,Financial Services,0.4547,0.2671,0.5575,-0.3239,-0.076,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+32,PAYTM,One 97 Communications Limited,Financial Services,0.4804,0.3923,0.6605,-0.3293,-0.015,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+33,EIDPARRY,EID Parry India Limited,Fast Moving Consumer Goods,0.4488,0.2897,0.5658,-0.3296,-0.075,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+34,AEROPLANE,Amir Chand Jagdish Kumar (Exports) Limited,Unclassified,0.4634,0.2992,0.6699,-0.3311,0.061,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+35,NEWGEN,Newgen Software Technologies Limited,Information Technology,0.4545,0.2539,0.6383,-0.3329,0.043,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+36,AUROPHARMA,Aurobindo Pharma Limited,Healthcare,0.4574,0.3028,0.5855,-0.3379,-0.068,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+37,BAJAJFINSV,Bajaj Finserv Limited,Financial Services,0.452,0.3059,0.58,-0.3385,-0.073,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+38,DABUR,Dabur India Limited,Fast Moving Consumer Goods,0.4445,0.2912,0.5855,-0.3453,-0.057,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+39,INA,Insolation Energy Limited,Unclassified,0.4765,0.2276,0.7364,-0.3515,0.163,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+40,MGL,Mahanagar Gas Limited,Oil Gas & Consumable Fuels,0.4567,0.2788,0.5855,-0.3596,-0.077,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+41,CHALET,Chalet Hotels Limited,Consumer Services,0.4672,0.2825,0.6383,-0.3622,-0.013,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+42,SANATHAN,Sanathan Textiles Limited,Unclassified,0.4797,0.2611,0.7167,-0.3672,0.098,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+43,DEEPAKNTR,Deepak Nitrite Limited,Chemicals,0.4566,0.2913,0.629,-0.3709,-0.03,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+44,NHPC,NHPC Limited,Power,0.4369,0.2847,0.5658,-0.3727,-0.103,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+45,TMPV,Tata Motors Passenger Vehicles Limited,Automobile and Auto Components,0.4486,0.2893,0.6229,-0.3786,-0.037,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+46,TCS,Tata Consultancy Services Limited,Information Technology,0.4587,0.338,0.6335,-0.3823,-0.06,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+47,IGL,Indraprastha Gas Limited,Oil Gas & Consumable Fuels,0.4434,0.29,0.5855,-0.3846,-0.095,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+48,LTTS,L&T Technology Services Limited,Information Technology,0.4664,0.3422,0.6592,-0.3967,-0.045,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+49,JYOTHYLAB,Jyothy Labs Limited,Fast Moving Consumer Goods,0.4579,0.3078,0.6592,-0.4016,-0.025,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+50,AMAGI,Amagi Media Labs Limited,Information Technology,0.4677,0.3033,0.7167,-0.4029,0.053,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+51,LATENTVIEW,Latent View Analytics Limited,Information Technology,0.4577,0.2675,0.7035,-0.4042,0.06,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+52,INDOCO,Indoco Remedies Limited,Unclassified,0.4979,0.1197,0.7729,-0.4077,0.194,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+53,LCL,Lohia Corp Limited,Unclassified,0.4598,0.2765,0.7167,-0.4117,0.065,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+54,JBMA,JBM Auto Limited,Automobile and Auto Components,0.4806,0.2049,0.7322,-0.4121,0.103,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+55,TMCV,Tata Motors Limited,Capital Goods,0.456,0.3494,0.6592,-0.4169,-0.059,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+56,BECTORFOOD,Mrs. Bectors Food Specialities Limited,Fast Moving Consumer Goods,0.4645,0.2866,0.7167,-0.4182,0.049,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+57,TRENT,Trent Limited,Consumer Services,0.4515,0.3181,0.6383,-0.4195,-0.073,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+58,ONEPOINT,One Point One Solutions Limited,Unclassified,0.464,0.3023,0.7364,-0.4264,0.063,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+59,DIACABS,Diamond Power Infrastructure Limited,Capital Goods,0.4558,0.2941,0.7167,-0.4264,0.046,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+60,OIL,Oil India Limited,Oil Gas & Consumable Fuels,0.4304,0.3341,0.5855,-0.428,-0.147,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+61,KEI,KEI Industries Limited,Capital Goods,0.4433,0.3021,0.6592,-0.4297,-0.035,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+62,SHIPROCKET,Shiprocket Limited,Unclassified,0.4533,0.2702,0.7035,-0.4334,0.033,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+63,FEDFINA,Fedbank Financial Services Limited,Financial Services,0.4639,0.2784,0.7364,-0.4341,0.067,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+64,CEMPRO,Cemindia Projects Limited,Construction,0.4727,0.264,0.7364,-0.4347,0.065,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+65,CENTURYPLY,Century Plyboards (India) Limited,Unclassified,0.4221,0.3213,0.5855,-0.4418,-0.146,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+66,ABSLAMC,Aditya Birla Sun Life AMC Limited,Financial Services,0.4562,0.2535,0.6699,-0.444,-0.022,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+67,GRSE,Garden Reach Shipbuilders & Engineers Limited,Capital Goods,0.4324,0.2973,0.6229,-0.4559,-0.103,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+68,PVRINOX,PVR INOX Limited,Media Entertainment & Publication,0.4573,0.3588,0.682,-0.457,-0.071,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+69,BHARTIARTL,Bharti Airtel Limited,Telecommunication,0.4237,0.4234,0.573,-0.4602,-0.236,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+70,CORONA,CORONA Remedies Limited,Unclassified,0.4574,0.2915,0.7167,-0.4605,0.011,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+71,SIGNATURE,Signatureglobal (India) Limited,Realty,0.4456,0.2845,0.682,-0.4609,-0.026,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+72,KOTAKBANK,Kotak Mahindra Bank Limited,Financial Services,0.4211,0.366,0.5675,-0.4621,-0.215,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+73,HAPPYFORGE,Happy Forgings Limited,Capital Goods,0.4602,0.3035,0.7167,-0.4633,-0.0,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+74,ADANIPOWER,Adani Power Limited,Power,0.4406,0.3101,0.6383,-0.4656,-0.104,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+75,DRREDDY,Dr. Reddy's Laboratories Limited,Healthcare,0.5412,0.1706,0.5182,-0.4661,0.185,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+76,BONFIG,Bonfiglioli Transmissions Limited,Unclassified,0.4473,0.2902,0.7364,-0.4678,0.044,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+77,LMW,LMW Limited,Unclassified,0.4471,0.2795,0.682,-0.4744,-0.038,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+78,RELIGARE,Religare Enterprises Limited,Financial Services,0.4674,0.2824,0.7167,-0.4754,-0.009,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+79,TTML,Tata Teleservices (Maharashtra) Limited,Telecommunication,0.451,0.3015,0.7167,-0.4757,-0.002,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+80,SBIN,State Bank of India,Financial Services,0.4261,0.3696,0.5855,-0.477,-0.21,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+81,GILLETTE,Gillette India Limited,Fast Moving Consumer Goods,0.4142,0.3236,0.5658,-0.4787,-0.206,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+82,TRUALT,TruAlt Bioenergy Limited,Unclassified,0.5082,0.0901,0.8381,-0.4821,0.222,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+83,BLSE,BLS E-Services Limited,Unclassified,0.4588,0.2968,0.761,-0.4822,0.052,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+84,V2RETAIL,V2 Retail Limited,Consumer Services,0.4631,0.3431,0.7729,-0.4829,0.042,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+85,LENSKART,Lenskart Solutions Limited,Consumer Services,0.4381,0.3619,0.6383,-0.4831,-0.145,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+86,SHAREINDIA,Share India Securities Limited,Financial Services,0.4444,0.2458,0.7035,-0.4867,0.001,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+87,POWERGRID,Power Grid Corporation of India Limited,Power,0.415,0.3406,0.5658,-0.4875,-0.224,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+88,CONCOR,Container Corporation of India Limited,Services,0.4209,0.2846,0.5855,-0.4876,-0.173,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+89,HEXT,Hexaware Technologies Limited,Information Technology,0.4515,0.2944,0.7167,-0.4926,-0.016,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+90,NH,Narayana Hrudayalaya Ltd.,Healthcare,0.4369,0.3117,0.6605,-0.4929,-0.095,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+91,SHRINGARMS,Shringar House of Mangalsutra Limited,Unclassified,0.4502,0.3007,0.7729,-0.4955,0.063,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+92,NAVA,NAVA LIMITED,Power,0.4464,0.28,0.7035,-0.4956,-0.027,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+93,ABBOTINDIA,Abbott India Limited,Healthcare,0.4312,0.2757,0.6383,-0.4967,-0.108,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+94,GSPCROP,GSP Crop Science Limited,Unclassified,0.4473,0.2505,0.7364,-0.5006,0.031,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+95,IMFA,Indian Metals & Ferro Alloys Limited,Metals & Mining,0.4432,0.2586,0.682,-0.5038,-0.053,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+96,INTERARCH,Interarch Building Solutions Limited,Unclassified,0.4518,0.2931,0.7364,-0.5073,-0.001,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+97,TBOTEK,TBO Tek Limited,Consumer Services,0.4391,0.3105,0.6699,-0.5098,-0.099,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+98,HOMEFIRST,Home First Finance Company India Limited,Financial Services,0.4569,0.2161,0.7364,-0.5099,0.03,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+99,KIMS,Krishna Institute of Medical Sciences Limited,Healthcare,0.4354,0.2959,0.6592,-0.5139,-0.108,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+100,ROLEXRINGS,Rolex Rings Limited,Unclassified,0.4504,0.3222,0.7364,-0.5149,-0.022,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+101,THELEELA,Leela Palaces Hotels & Resorts Limited,Consumer Services,0.4542,0.3469,0.7167,-0.5154,-0.068,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+102,CIEINDIA,CIE Automotive India Limited,Automobile and Auto Components,0.4311,0.2725,0.6592,-0.5182,-0.097,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+103,MANORAMA,Manorama Industries Limited,Fast Moving Consumer Goods,0.4484,0.34,0.7167,-0.5287,-0.072,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+104,GNA,GNA Axles Limited,Unclassified,0.4415,0.2891,0.7364,-0.5339,-0.015,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+105,KPIL,Kalpataru Projects International Limited,Construction,0.4292,0.2844,0.6592,-0.5445,-0.127,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+106,HINDCOPPER,Hindustan Copper Limited,Metals & Mining,0.4186,0.3116,0.6383,-0.5472,-0.164,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+107,NSLNISP,NMDC Steel Limited,Metals & Mining,0.4135,0.2985,0.6229,-0.5488,-0.177,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+108,CAPLIPOINT,Caplin Point Laboratories Limited,Healthcare,0.4262,0.3042,0.682,-0.5496,-0.105,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+109,HDFCBANK,HDFC Bank Limited,Financial Services,0.4058,0.4041,0.5855,-0.555,-0.285,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+110,ASTRAZEN,AstraZeneca Pharma India Limited,Unclassified,0.4258,0.3088,0.6699,-0.5571,-0.133,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+111,MARKOLINES,Markolines Pavement Technologies Limited,Unclassified,0.445,0.2463,0.7167,-0.5572,-0.05,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+112,PITTIENG,Pitti Engineering Limited,Unclassified,0.4331,0.2735,0.7167,-0.5581,-0.053,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+113,HINDALCO,Hindalco Industries Limited,Metals & Mining,0.4042,0.3753,0.5855,-0.5582,-0.272,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+114,KALAMANDIR,Sai Silks (Kalamandir) Limited,Unclassified,0.4445,0.2746,0.7985,-0.5599,0.056,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+115,IBULLSLTD,Indiabulls Limited,Unclassified,0.4412,0.3206,0.7524,-0.5618,-0.035,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+116,NAZARA,Nazara Technologies Limited,Media Entertainment & Publication,0.4507,0.2923,0.7621,-0.5657,-0.019,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+117,GAEL,Gujarat Ambuja Exports Limited,Fast Moving Consumer Goods,0.4379,0.2927,0.7364,-0.5686,-0.048,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+118,BLSPOLY,BLS Polymers Limited,Unclassified,0.4457,0.2978,0.7905,-0.5688,0.022,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+119,INDIAMART,Indiamart Intermesh Limited,Consumer Services,0.4202,0.298,0.6592,-0.572,-0.152,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+120,TATACAP,Tata Capital Limited,Financial Services,0.4296,0.3407,0.6592,-0.5731,-0.184,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+121,SARDAEN,Sarda Energy & Minerals Limited,Metals & Mining,0.4256,0.2707,0.6699,-0.5731,-0.129,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+122,SWANCORP,SWAN CORP LIMITED,Chemicals,0.4309,0.2722,0.7729,-0.5814,0.011,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+123,CHOLAHLDNG,Cholamandalam Financial Holdings Limited,Financial Services,0.4411,0.3222,0.7364,-0.5833,-0.081,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+124,EUREKAFORB,Eureka Forbes Limited,Unclassified,0.4464,0.3256,0.761,-0.585,-0.053,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+125,CAMS,Computer Age Management Services Limited,Financial Services,0.4312,0.308,0.7013,-0.5902,-0.123,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+126,EQUITASBNK,Equitas Small Finance Bank Limited,Financial Services,0.4431,0.3112,0.7729,-0.5925,-0.032,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+127,BAYERCROP,Bayer Cropscience Limited,Unclassified,0.403,0.3311,0.629,-0.5967,-0.222,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+128,SUDARSCHEM,Sudarshan Chemical Industries Limited,Chemicals,0.4521,0.2762,0.7729,-0.5975,-0.028,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+129,GMDCLTD,Gujarat Mineral Development Corporation Limited,Metals & Mining,0.4537,0.1967,0.7905,-0.5991,0.034,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+130,JSWCEMENT,JSW Cement Limited,Construction Materials,0.3891,0.3685,0.7364,-0.5994,-0.068,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+131,SEDEMAC,SEDEMAC Mechatronics Limited,Automobile and Auto Components,0.4385,0.3126,0.7364,-0.6032,-0.093,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+132,LT,Larsen & Toubro Limited,Construction,0.3954,0.4129,0.5855,-0.6069,-0.33,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+133,HINDUNILVR,Hindustan Unilever Limited,Fast Moving Consumer Goods,0.4112,0.4341,0.629,-0.6076,-0.292,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+134,APOLLO,Apollo Micro Systems Limited,Capital Goods,0.4304,0.3221,0.7167,-0.6079,-0.124,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+135,NORTHARC,Northern Arc Capital Limited,Financial Services,0.4321,0.2776,0.7524,-0.6101,-0.052,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+136,ACC,ACC Limited,Construction Materials,0.3943,0.3833,0.7729,-0.611,-0.038,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+137,SIEMENS,Siemens Limited,Capital Goods,0.4143,0.3018,0.6592,-0.6114,-0.188,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+138,CASTROLIND,Castrol India Limited,Oil Gas & Consumable Fuels,0.3883,0.3283,0.5675,-0.6114,-0.313,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+139,TRITURBINE,Triveni Turbine Limited,Capital Goods,0.4237,0.2811,0.7167,-0.6164,-0.106,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+140,GABRIEL,Gabriel India Limited,Automobile and Auto Components,0.4325,0.3201,0.7364,-0.6167,-0.105,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+141,SHREECEM,SHREE CEMENT LIMITED,Construction Materials,0.3901,0.4019,0.7364,-0.6183,-0.105,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+142,JMFINANCIL,JM Financial Limited,Financial Services,0.4281,0.3104,0.7035,-0.6199,-0.148,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+143,ONGC,Oil & Natural Gas Corporation Limited,Oil Gas & Consumable Fuels,0.3892,0.3902,0.5855,-0.622,-0.328,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+144,PENIND,Pennar Industries Limited,Unclassified,0.4277,0.3097,0.7364,-0.6222,-0.1,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+145,MEDPLUS,Medplus Health Services Limited,Consumer Services,0.4256,0.2926,0.7167,-0.6225,-0.119,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+146,GVPIL,GE Power India Limited,Unclassified,0.428,0.2925,0.7729,-0.6234,-0.038,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+147,FINEORG,Fine Organic Industries Limited,Unclassified,0.4508,0.2395,0.8043,-0.6274,0.009,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+148,BLUESTARCO,Blue Star Limited,Consumer Durables,0.4225,0.3046,0.7167,-0.6277,-0.127,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+149,POLYCAB,Polycab India Limited,Capital Goods,0.4003,0.3383,0.6383,-0.6325,-0.244,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+150,PAGEIND,Page Industries Limited,Textiles,0.3986,0.3467,0.6592,-0.6386,-0.222,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+151,LALPATHLAB,Dr. Lal Path Labs Ltd.,Healthcare,0.416,0.3274,0.7013,-0.6396,-0.167,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+152,MARKSANS,Marksans Pharma Limited,Healthcare,0.4239,0.2873,0.7364,-0.6412,-0.104,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+153,VAIBHAVGBL,Vaibhav Global Limited,Consumer Durables,0.4277,0.2712,0.7729,-0.6438,-0.048,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+154,GALAXYSURF,Galaxy Surfactants Limited,Unclassified,0.4267,0.3019,0.7524,-0.6446,-0.094,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+155,RKFORGE,Ramkrishna Forgings Limited,Automobile and Auto Components,0.4256,0.3344,0.7167,-0.6458,-0.163,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+156,3MINDIA,3M India Limited,Unclassified,0.4053,0.3228,0.6699,-0.6495,-0.211,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+157,MANYAVAR,Vedant Fashions Limited,Consumer Services,0.4287,0.3206,0.7364,-0.65,-0.134,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+158,GODREJCP,Godrej Consumer Products Limited,Fast Moving Consumer Goods,0.4191,0.3756,0.7035,-0.6511,-0.203,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+159,ETERNAL,ETERNAL LIMITED,Consumer Services,0.407,0.4052,0.6605,-0.6522,-0.271,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+160,GPIL,Godawari Power And Ispat limited,Capital Goods,0.4091,0.3168,0.7035,-0.6527,-0.165,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+161,NTPC,NTPC Limited,Power,0.3903,0.3738,0.6229,-0.653,-0.296,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+162,SMLMAH,SML Mahindra Limited,Capital Goods,0.4288,0.3056,0.7729,-0.655,-0.077,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+163,JUBLINGREA,Jubilant Ingrevia Limited,Chemicals,0.445,0.2154,0.8043,-0.6561,-0.002,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+164,CGCL,Capri Global Capital Limited,Financial Services,0.454,0.3648,0.8403,-0.6566,-0.033,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+165,CHAMBLFERT,Chambal Fertilizers & Chemicals Limited,Chemicals,0.4022,0.3171,0.6592,-0.6566,-0.229,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+166,LXCHEM,Laxmi Organic Industries Limited,Chemicals,0.4202,0.2687,0.7621,-0.6593,-0.071,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+167,UNITDSPR,United Spirits Limited,Fast Moving Consumer Goods,0.4284,0.3887,0.7364,-0.6596,-0.178,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+168,IKS,Inventurus Knowledge Solutions Limited,Information Technology,0.4275,0.3323,0.7364,-0.6597,-0.149,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+169,GODFRYPHLP,Godfrey Phillips India Limited,Fast Moving Consumer Goods,0.4098,0.3028,0.7037,-0.6602,-0.166,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+170,SENCO,Senco Gold Limited,Consumer Durables,0.4097,0.3142,0.7035,-0.6626,-0.174,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+171,SAFARI,Safari Industries (India) Limited,Consumer Durables,0.4351,0.2881,0.7985,-0.6655,-0.047,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+172,GRWRHITECH,Garware Hi-Tech Films Limited,Capital Goods,0.4258,0.3136,0.7524,-0.6671,-0.121,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+173,PAISALO,Paisalo Digital Limited,Financial Services,0.4309,0.2537,0.7729,-0.6701,-0.068,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+174,AAVAS,Aavas Financiers Limited,Financial Services,0.4146,0.312,0.7167,-0.6709,-0.166,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+175,RAINBOW,Rainbow Childrens Medicare Limited,Healthcare,0.4095,0.3095,0.7035,-0.6711,-0.18,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+176,BEL,Bharat Electronics Limited,Capital Goods,0.3912,0.3987,0.6229,-0.6711,-0.327,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+177,TRANSRAILL,Transrail Lighting Limited,Capital Goods,0.3994,0.2959,0.682,-0.6724,-0.197,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+178,LICI,Life Insurance Corporation Of India,Financial Services,0.394,0.4026,0.6229,-0.6739,-0.335,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+179,MACPOWER,Macpower CNC Machines Limited,Unclassified,0.4375,0.3399,0.8043,-0.6755,-0.076,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+180,DELHIVERY,Delhivery Limited,Services,0.4104,0.3477,0.682,-0.6786,-0.24,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+181,TTKPRESTIG,TTK Prestige Limited,Consumer Durables,0.4273,0.2997,0.7729,-0.6789,-0.097,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+182,TIMKEN,Timken India Limited,Capital Goods,0.399,0.3079,0.6699,-0.6834,-0.232,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+183,JPL,Jio Platforms Limited,Unclassified,0.3711,0.4505,0.6229,-0.6839,-0.346,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+184,KAJARIACER,Kajaria Ceramics Limited,Consumer Durables,0.414,0.3417,0.7035,-0.6878,-0.217,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+185,JISLJALEQS,Jain Irrigation Systems Limited,Unclassified,0.4204,0.3084,0.7729,-0.6888,-0.104,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+186,IOC,Indian Oil Corporation Limited,Oil Gas & Consumable Fuels,0.386,0.4048,0.6335,-0.689,-0.327,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+187,OFSS,Oracle Financial Services Software Limited,Information Technology,0.4139,0.342,0.7013,-0.6916,-0.224,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+188,NBCC,NBCC (India) Limited,Construction,0.3968,0.2867,0.682,-0.6919,-0.209,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+189,MAHACOAL,Mahanadi Coalfields Limited,Unclassified,0.4231,0.3802,0.7364,-0.6926,-0.201,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+190,RBLBANK,RBL Bank Limited,Financial Services,0.4182,0.3235,0.7322,-0.6978,-0.179,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+191,ASAHIINDIA,Asahi India Glass Limited,Automobile and Auto Components,0.4101,0.3396,0.7167,-0.6985,-0.203,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+192,ABCAPITAL,Aditya Birla Capital Limited,Financial Services,0.4034,0.3386,0.682,-0.6986,-0.248,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+193,PIDILITIND,Pidilite Industries Limited,Chemicals,0.3874,0.3556,0.6592,-0.699,-0.275,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+194,AONESTEELS,A-One Steels India Limited,Unclassified,0.4283,0.3254,0.7905,-0.6998,-0.105,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+195,OSWALPUMPS,Oswal Pumps Limited,Capital Goods,0.4064,0.2862,0.7524,-0.7,-0.121,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+196,AEROFLEX,Aeroflex Industries Limited,Capital Goods,0.4302,0.252,0.8239,-0.7013,-0.022,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+197,ICICIAMC,ICICI Prudential Asset Management Company Limited,Financial Services,0.3872,0.3814,0.6335,-0.7022,-0.33,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+198,AWFIS,Awfis Space Solutions Limited,Unclassified,0.4148,0.3046,0.7729,-0.7022,-0.11,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+199,JIOFIN,Jio Financial Services Limited,Financial Services,0.3828,0.384,0.6229,-0.7024,-0.343,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+200,CEIGALL,Ceigall India Limited,Construction,0.4184,0.3091,0.7364,-0.7079,-0.176,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+201,INDUSTOWER,Indus Towers Limited,Telecommunication,0.3889,0.4416,0.6592,-0.7102,-0.331,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+202,SCI,Shipping Corporation Of India Limited,Services,0.4224,0.2918,0.8042,-0.7115,-0.073,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+203,VTL,Vardhman Textiles Limited,Textiles,0.3961,0.3495,0.7035,-0.7121,-0.228,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+204,LOTUSDEV,Sri Lotus Developers and Realty Limited,Realty,0.4368,0.3646,0.8043,-0.7125,-0.125,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+205,ARVIND,Arvind Limited,Textiles,0.4056,0.3396,0.7167,-0.7183,-0.219,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+206,MSUMI,Motherson Sumi Wiring India Limited,Automobile and Auto Components,0.4155,0.3481,0.7364,-0.7193,-0.204,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+207,TI,Tilaknagar Industries Limited,Fast Moving Consumer Goods,0.4099,0.3258,0.7364,-0.7199,-0.188,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+208,JINDALSAW,Jindal Saw Limited,Capital Goods,0.3988,0.3023,0.7167,-0.7296,-0.204,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+209,GODIGIT,Go Digit General Insurance Limited,Unclassified,0.4346,0.2653,0.7364,-0.7317,-0.044,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+210,NITINSPIN,Nitin Spinners Limited,Unclassified,0.4187,0.3231,0.7729,-0.7319,-0.153,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+211,WIPRO,Wipro Limited,Information Technology,0.4034,0.3988,0.7167,-0.7324,-0.26,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+212,RITES,RITES Limited,Construction,0.3937,0.2986,0.682,-0.7331,-0.253,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+213,NAUKRI,Info Edge (India) Limited,Consumer Services,0.4011,0.3508,0.7167,-0.7339,-0.235,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+214,INDIANB,Indian Bank,Financial Services,0.4043,0.3275,0.7035,-0.735,-0.248,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+215,EIEL,Enviro Infra Engineers Limited,Utilities,0.4088,0.2457,0.7729,-0.7384,-0.111,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+216,MAPMYINDIA,C.E. Info Systems Limited,Information Technology,0.4186,0.2896,0.7985,-0.7395,-0.105,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+217,GESHIP,The Great Eastern Shipping Company Limited,Services,0.4209,0.3429,0.7729,-0.7436,-0.177,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+218,JSL,Jindal Stainless Limited,Metals & Mining,0.4005,0.3082,0.7035,-0.7439,-0.243,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+219,DALBHARAT,Dalmia Bharat Limited,Construction Materials,0.3931,0.3989,0.8255,-0.7466,-0.101,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+220,NCC,NCC Limited,Construction,0.399,0.3171,0.7167,-0.7478,-0.23,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+221,RACLGEAR,RACL Geartech Limited,Unclassified,0.4204,0.3113,0.7985,-0.7485,-0.127,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+222,SHRIPISTON,SPR Auto Technologies Limited,Automobile and Auto Components,0.4142,0.3264,0.7729,-0.7489,-0.167,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+223,MARICO,Marico Limited,Fast Moving Consumer Goods,0.3891,0.4736,0.7013,-0.7543,-0.328,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+224,NMDC,NMDC Limited,Metals & Mining,0.3701,0.3565,0.6229,-0.7553,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+225,SMSPHARMA,SMS Pharmaceuticals Limited,Unclassified,0.4144,0.3208,0.7729,-0.7555,-0.171,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+226,JAINREC,Jain Resource Recycling Limited,Metals & Mining,0.44,0.2128,0.7035,-0.7567,0.022,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+227,RAMCOCEM,The Ramco Cements Limited,Construction Materials,0.3784,0.3794,0.8043,-0.7576,-0.119,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+228,MKJEWELS,M. K. Sons Fine Jewels Limited,Unclassified,0.4094,0.2462,0.8255,-0.7593,-0.054,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+229,GNFC,Gujarat Narmada Valley Fertilizers and Chemicals Limited,Chemicals,0.3805,0.3183,0.6699,-0.7615,-0.296,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+230,INDIACEM,The India Cements Limited,Construction Materials,0.3893,0.4086,0.8403,-0.7637,-0.097,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+231,TATASTEEL,Tata Steel Limited,Metals & Mining,0.3841,0.3842,0.6592,-0.7638,-0.351,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+232,BAJAJ-AUTO,Bajaj Auto Limited,Automobile and Auto Components,0.3765,0.4234,0.6699,-0.7654,-0.349,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+233,VEEGALAND,Veegaland Developers Limited,Unclassified,0.4111,0.3038,0.7985,-0.7669,-0.132,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+234,SBILIFE,SBI Life Insurance Company Limited,Financial Services,0.3825,0.3929,0.6699,-0.768,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+235,HBLENGINE,HBL Engineering Limited,Capital Goods,0.4034,0.3188,0.7364,-0.7681,-0.226,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+236,BBOX,Black Box Limited,Information Technology,0.4219,0.3648,0.8043,-0.7683,-0.166,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+237,MSTCLTD,Mstc Limited,Services,0.4152,0.2965,0.7985,-0.7698,-0.136,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+238,DALMIASUG,Dalmia Bharat Sugar and Industries Limited,Unclassified,0.419,0.3145,0.8043,-0.77,-0.14,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+239,DELTACORP,Delta Corp Limited,Unclassified,0.4079,0.2679,0.8043,-0.7709,-0.106,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+240,IXIGO,Le Travenues Technology Limited,Consumer Services,0.4213,0.312,0.8381,-0.7728,-0.093,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+241,WEBELSOLAR,Websol Energy System Limited,Capital Goods,0.4137,0.3264,0.8043,-0.7736,-0.144,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+242,PFC,Power Finance Corporation Limited,Financial Services,0.3766,0.3833,0.6699,-0.7772,-0.341,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+243,POCL,Pondy Oxides & Chemicals Limited,Unclassified,0.4154,0.3113,0.8043,-0.7848,-0.149,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+244,BANCOINDIA,Banco Products (I) Limited,Automobile and Auto Components,0.4045,0.3066,0.7729,-0.7848,-0.183,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+245,DCBBANK,DCB Bank Limited,Financial Services,0.421,0.3329,0.7985,-0.7859,-0.176,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+246,TATAINVEST,Tata Investment Corporation Limited,Financial Services,0.3955,0.3168,0.7364,-0.7873,-0.237,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+247,BORORENEW,BOROSIL RENEWABLES LIMITED,Capital Goods,0.4006,0.3181,0.7729,-0.788,-0.188,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+248,PFOCUS,Prime Focus Limited,Media Entertainment & Publication,0.4168,0.293,0.8403,-0.789,-0.092,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+249,VEDL,Vedanta Limited,Metals & Mining,0.3782,0.3411,0.7035,-0.7905,-0.284,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+250,63MOONS,63 moons technologies limited,Unclassified,0.4063,0.329,0.7905,-0.791,-0.176,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+251,TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,Fast Moving Consumer Goods,0.3947,0.4031,0.7167,-0.792,-0.313,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+252,ABB,ABB India Limited,Capital Goods,0.3727,0.3805,0.6605,-0.7922,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+253,BAJFINANCE,Bajaj Finance Limited,Financial Services,0.3977,0.4713,0.7364,-0.7964,-0.325,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+254,UNIVCABLES,Universal Cables Limited,Unclassified,0.408,0.289,0.8255,-0.7982,-0.112,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+255,ANTHEM,Anthem Biosciences Limited,Healthcare,0.4064,0.3293,0.7563,-0.7984,-0.235,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+256,DOMS,DOMS Industries Limited,Fast Moving Consumer Goods,0.4086,0.3371,0.7985,-0.804,-0.184,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+257,TORNTPHARM,Torrent Pharmaceuticals Limited,Healthcare,0.3756,0.3666,0.6699,-0.8041,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+258,BLUEJET,Blue Jet Healthcare Limited,Healthcare,0.4038,0.3105,0.7905,-0.8045,-0.178,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+259,MANKIND,Mankind Pharma Limited,Healthcare,0.373,0.3653,0.6592,-0.8073,-0.374,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+260,BSE,BSE Limited,Financial Services,0.3894,0.3748,0.7167,-0.8074,-0.309,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+261,MBAPL,Madhya Bharat Agro Products Limited,Chemicals,0.3853,0.3492,0.7167,-0.8125,-0.297,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+262,DLF,DLF Limited,Realty,0.3823,0.4271,0.7035,-0.813,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+263,LUMINO,Lumino Industries Limited,Unclassified,0.4052,0.3171,0.7985,-0.8131,-0.179,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+264,BATAINDIA,Bata India Limited,Consumer Durables,0.3636,0.3518,0.6592,-0.8155,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+265,SCHAEFFLER,Schaeffler India Limited,Automobile and Auto Components,0.3871,0.3873,0.7167,-0.8163,-0.322,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+266,PETRONET,Petronet LNG Limited,Oil Gas & Consumable Fuels,0.3896,0.3873,0.7167,-0.8211,-0.329,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+267,NETWEB,Netweb Technologies India Limited,Information Technology,0.3887,0.3423,0.7364,-0.8234,-0.279,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+268,LGEINDIA,LG Electronics India Limited,Consumer Durables,0.3965,0.4039,0.7364,-0.8263,-0.32,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+269,NTPCGREEN,NTPC Green Energy Limited,Power,0.3645,0.3519,0.6699,-0.8279,-0.364,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+270,TORNTPOWER,Torrent Power Limited,Power,0.4029,0.3392,0.682,-0.8286,-0.228,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+271,CGPOWER,CG Power and Industrial Solutions Limited,Capital Goods,0.3862,0.3923,0.7167,-0.8292,-0.336,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+272,ARE&M,Amara Raja Energy & Mobility Limited,Automobile and Auto Components,0.3675,0.3529,0.682,-0.8327,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+273,CUMMINSIND,Cummins India Limited,Capital Goods,0.3857,0.3856,0.7167,-0.8347,-0.338,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+274,VENUSPIPES,Venus Pipes & Tubes Limited,Unclassified,0.4067,0.2984,0.8043,-0.8356,-0.185,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+275,GICRE,General Insurance Corporation of India,Financial Services,0.3736,0.4019,0.7037,-0.836,-0.355,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+276,KPRMILL,K.P.R. Mill Limited,Textiles,0.386,0.3716,0.7518,-0.836,-0.28,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+277,HDFCAMC,HDFC Asset Management Company Limited,Financial Services,0.3903,0.4052,0.7364,-0.8381,-0.326,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+278,ACMESOLAR,Acme Solar Holdings Limited,Power,0.4006,0.3355,0.7729,-0.8403,-0.249,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+279,HAPPSTMNDS,Happiest Minds Technologies Limited,Information Technology,0.3766,0.3348,0.7364,-0.8419,-0.281,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+280,IONEXCHANG,ION Exchange (India) Limited,Utilities,0.4085,0.242,0.8403,-0.843,-0.112,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+281,GATEWAY,Gateway Distriparks Limited,Unclassified,0.4041,0.3082,0.8043,-0.8448,-0.197,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+282,ASHOKLEY,Ashok Leyland Limited,Capital Goods,0.372,0.3928,0.7037,-0.8468,-0.36,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+283,ICRA,ICRA Limited,Unclassified,0.3721,0.3561,0.7035,-0.8472,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+284,EMBDL,Embassy Developments Limited,Realty,0.4071,0.3425,0.8043,-0.8477,-0.22,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+285,SONACOMS,Sona BLW Precision Forgings Limited,Automobile and Auto Components,0.381,0.3762,0.7167,-0.8481,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+286,PRICOLLTD,Pricol Limited,Automobile and Auto Components,0.3922,0.3667,0.7594,-0.8502,-0.287,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+287,ANANDRATHI,Anand Rathi Wealth Limited,Financial Services,0.3513,0.4168,0.6699,-0.8506,-0.405,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+288,VARMORA,Varmora Granito Limited,Unclassified,0.4131,0.3466,0.8255,-0.8506,-0.199,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+289,USHAMART,Usha Martin Limited,Capital Goods,0.3942,0.3516,0.7729,-0.8528,-0.263,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+290,ECLERX,eClerx Services Limited,Services,0.4019,0.3072,0.8043,-0.8532,-0.202,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+291,ICICIGI,ICICI Lombard General Insurance Company Limited,Financial Services,0.3806,0.3867,0.7167,-0.8567,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+292,SBC,SBC Exports Limited,Unclassified,0.3926,0.3155,0.7621,-0.8583,-0.265,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+293,JLHL,Jupiter Life Line Hospitals Limited,Unclassified,0.4013,0.3059,0.8255,-0.8604,-0.176,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+294,CENTUM,Centum Electronics Limited,Capital Goods,0.4256,0.3872,0.8526,-0.8618,-0.202,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+295,HDFCLIFE,HDFC Life Insurance Company Limited,Financial Services,0.3748,0.3715,0.7035,-0.8639,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+296,VBL,Varun Beverages Limited,Fast Moving Consumer Goods,0.3864,0.3918,0.7364,-0.8641,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+297,ASIANPAINT,Asian Paints Limited,Consumer Durables,0.4494,0.3473,0.58,-0.8674,-0.121,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+298,SMARTWORKS,Smartworks Coworking Spaces Limited,Unclassified,0.3743,0.3369,0.7364,-0.8706,-0.309,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+299,NYKAA,FSN E-Commerce Ventures Limited,Consumer Services,0.3834,0.4011,0.7364,-0.8715,-0.351,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+300,CIPLA,Cipla Limited,Healthcare,0.3673,0.4189,0.7167,-0.8728,-0.374,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+301,TEGA,Tega Industries Limited,Capital Goods,0.3974,0.3389,0.8043,-0.8749,-0.235,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+302,VIKRAMSOLR,Vikram Solar Limited,Capital Goods,0.4031,0.3295,0.8403,-0.8774,-0.185,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+303,ITCHOTELS,ITC Hotels Limited,Consumer Services,0.3934,0.4189,0.7729,-0.8788,-0.322,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+304,CCL,CCL Products (India) Limited,Fast Moving Consumer Goods,0.379,0.375,0.7364,-0.8827,-0.345,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+305,HINDOILEXP,Hindustan Oil Exploration Company Limited,Unclassified,0.4058,0.3035,0.864,-0.8836,-0.145,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+306,CARBORUNIV,Carborundum Universal Limited,Capital Goods,0.3942,0.3465,0.8043,-0.8843,-0.245,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+307,RECLTD,REC Limited,Financial Services,0.3703,0.3644,0.7167,-0.8852,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+308,HYUNDAI,Hyundai Motor India Limited,Automobile and Auto Components,0.3697,0.3816,0.7167,-0.8862,-0.372,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+309,HEROMOTOCO,Hero MotoCorp Limited,Automobile and Auto Components,0.3756,0.3997,0.7364,-0.8873,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+310,AFCONS,Afcons Infrastructure Limited,Construction,0.3807,0.2817,0.7905,-0.8877,-0.224,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+311,LEMONTREE,Lemon Tree Hotels Limited,Consumer Services,0.3785,0.369,0.7364,-0.889,-0.347,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+312,APLAPOLLO,APL Apollo Tubes Limited,Capital Goods,0.3956,0.4255,0.7905,-0.8898,-0.312,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+313,SHARDACROP,Sharda Cropchem Limited,Chemicals,0.3686,0.3323,0.7364,-0.8915,-0.322,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+314,MIIL,Meghna Infracon Infrastructure Limited,Unclassified,0.4113,0.3784,0.8381,-0.8921,-0.236,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+315,CESC,CESC Limited,Power,0.3794,0.3735,0.7524,-0.8968,-0.334,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+316,PERSISTENT,Persistent Systems Limited,Information Technology,0.387,0.393,0.7563,-0.8972,-0.346,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+317,JINDALSTEL,JINDAL STEEL LIMITED,Metals & Mining,0.3772,0.3674,0.7364,-0.8975,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+318,PFIZER,Pfizer Limited,Healthcare,0.3551,0.3287,0.7037,-0.9017,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+319,SBIFUNDS,SBI Funds Management Limited,Unclassified,0.3737,0.4084,0.7524,-0.9031,-0.352,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+320,DEVYANI,Devyani International Limited,Consumer Services,0.3921,0.341,0.8043,-0.9052,-0.261,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+321,MASTEK,Mastek Limited,Information Technology,0.3927,0.3068,0.7985,-0.9054,-0.254,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+322,IRCTC,Indian Railway Catering And Tourism Corporation Limited,Consumer Services,0.358,0.4351,0.7364,-0.9057,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+323,GSFC,Gujarat State Fertilizers & Chemicals Limited,Chemicals,0.3579,0.3349,0.7035,-0.9061,-0.376,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+324,BALUFORGE,Balu Forge Industries Limited,Capital Goods,0.3925,0.324,0.8043,-0.9084,-0.256,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+325,HAVELLS,Havells India Limited,Consumer Durables,0.3623,0.4134,0.7364,-0.9103,-0.375,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+326,VINCOFE,Vintage Coffee And Beverages Limited,Unclassified,0.3909,0.3346,0.8043,-0.9104,-0.262,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+327,CARERATING,CARE Ratings Limited,Unclassified,0.3724,0.3554,0.7364,-0.9105,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+328,POWERMECH,Power Mech Projects Limited,Construction,0.3684,0.3194,0.7524,-0.9113,-0.311,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+329,KRISHANA,Krishana Phoschem Limited,Unclassified,0.3758,0.3612,0.7524,-0.9113,-0.339,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+330,QPOWER,Quality Power Electrical Equipments Limited,Capital Goods,0.4033,0.3405,0.8255,-0.9114,-0.247,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+331,MRF,MRF Limited,Automobile and Auto Components,0.3454,0.4225,0.7167,-0.9118,-0.393,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+332,RADICO,Radico Khaitan Limited,Fast Moving Consumer Goods,0.3831,0.3878,0.7524,-0.9124,-0.361,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+333,ASTRAL,Astral Limited,Capital Goods,0.3716,0.3682,0.7364,-0.9129,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+334,AJANTPHARM,Ajanta Pharma Limited,Healthcare,0.3682,0.3524,0.7322,-0.913,-0.359,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+335,ZYDUSLIFE,Zydus Lifesciences Limited,Healthcare,0.3694,0.3774,0.7364,-0.914,-0.368,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+336,SBICARD,SBI Cards and Payment Services Limited,Financial Services,0.3645,0.3581,0.7167,-0.9142,-0.383,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+337,PNBGILTS,PNB Gilts Limited,Unclassified,0.4014,0.3238,0.8403,-0.9146,-0.217,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+338,HONAUT,Honeywell Automation India Limited,Capital Goods,0.3639,0.3612,0.7364,-0.9171,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+339,ASIANTILES,Asian Granito India Limited,Unclassified,0.3922,0.2978,0.8381,-0.9174,-0.201,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+340,NESTLEIND,Nestle India Limited,Fast Moving Consumer Goods,0.3587,0.4681,0.7524,-0.9225,-0.387,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+341,APOLLOHOSP,Apollo Hospitals Enterprise Limited,Healthcare,0.3488,0.4505,0.7167,-0.9226,-0.422,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+342,GODREJAGRO,Godrej Agrovet Limited,Fast Moving Consumer Goods,0.3878,0.3648,0.8043,-0.9245,-0.288,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+343,ANURAS,Anupam Rasayan India Limited,Chemicals,0.384,0.3963,0.7729,-0.9273,-0.35,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+344,DIXON,Dixon Technologies (India) Limited,Consumer Durables,0.3736,0.3572,0.7524,-0.9277,-0.351,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+345,JSWSTEEL,JSW Steel Limited,Metals & Mining,0.3572,0.4431,0.7364,-0.934,-0.408,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+346,TATACOMM,Tata Communications Limited,Telecommunication,0.3949,0.4148,0.8255,-0.9355,-0.299,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+347,KROSS,Kross Limited,Unclassified,0.401,0.3404,0.8526,-0.9362,-0.229,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+348,UTTAMSUGAR,Uttam Sugar Mills Limited,Unclassified,0.3911,0.3003,0.8381,-0.9376,-0.222,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+349,IEX,Indian Energy Exchange Limited,Financial Services,0.3644,0.3507,0.7364,-0.9402,-0.375,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+350,BHARTIHEXA,Bharti Hexacom Limited,Telecommunication,0.3777,0.4351,0.7985,-0.9408,-0.338,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+351,JSWINFRA,JSW Infrastructure Limited,Services,0.3894,0.3669,0.8043,-0.9431,-0.309,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+352,PRAJIND,Praj Industries Limited,Capital Goods,0.3785,0.3195,0.8042,-0.945,-0.277,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+353,ICICILIFE,ICICI Life Insurance Limited,Financial Services,0.3712,0.3478,0.7729,-0.9455,-0.331,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+354,PINELABS,Pine Labs Limited,Financial Services,0.3972,0.4033,0.8239,-0.9458,-0.309,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+355,POONAWALLA,Poonawalla Fincorp Limited,Financial Services,0.3926,0.3958,0.7985,-0.9464,-0.339,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+356,RALLIS,Rallis India Limited,Chemicals,0.3598,0.3428,0.7364,-0.9491,-0.376,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+357,VGUARD,V-Guard Industries Limited,Consumer Durables,0.3814,0.3767,0.7905,-0.9507,-0.335,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+358,SOBHA,Sobha Limited,Realty,0.3844,0.3849,0.8042,-0.9527,-0.323,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+359,CLEAN,Clean Science and Technology Limited,Chemicals,0.391,0.2837,0.8403,-0.9533,-0.226,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+360,CDSL,Central Depository Services (India) Limited,Financial Services,0.3768,0.3819,0.7621,-0.9535,-0.378,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+361,ULTRACEMCO,UltraTech Cement Limited,Construction Materials,0.4078,0.4297,0.6605,-0.9544,-0.086,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+362,THERMAX,Thermax Limited,Capital Goods,0.3625,0.4112,0.7729,-0.9556,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+363,COLPAL,Colgate Palmolive (India) Limited,Fast Moving Consumer Goods,0.3634,0.407,0.7729,-0.956,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+364,INFY,Infosys Limited,Information Technology,0.3755,0.5198,0.7905,-0.9563,-0.406,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+365,REDINGTON,Redington Limited,Services,0.3978,0.3467,0.8381,-0.9573,-0.271,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+366,ASHAPURMIN,Ashapura Minechem Limited,Metals & Mining,0.398,0.294,0.864,-0.9598,-0.209,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+367,GRINDWELL,Grindwell Norton Limited,Capital Goods,0.3784,0.3517,0.8042,-0.9601,-0.308,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+368,JUBLFOOD,Jubilant Foodworks Limited,Consumer Services,0.3733,0.3639,0.7729,-0.9623,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+369,MARUTI,Maruti Suzuki India Limited,Automobile and Auto Components,0.3581,0.4917,0.7524,-0.963,-0.438,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+370,SHYAMMETL,Shyam Metalics and Energy Limited,Capital Goods,0.3832,0.3817,0.8043,-0.9635,-0.331,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+371,M&M,Mahindra & Mahindra Limited,Automobile and Auto Components,0.3604,0.4979,0.7524,-0.9682,-0.449,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+372,APOLLOTYRE,Apollo Tyres Limited,Automobile and Auto Components,0.3698,0.3563,0.7729,-0.9686,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+373,ASKAUTOLTD,ASK Automotive Limited,Unclassified,0.378,0.3453,0.8255,-0.9689,-0.281,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+374,SAIL,Steel Authority of India Limited,Metals & Mining,0.4388,0.3028,0.6335,-0.9692,-0.109,F&O_BAN,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+375,COALINDIA,Coal India Limited,Oil Gas & Consumable Fuels,0.3471,0.5119,0.7524,-0.9694,-0.444,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+376,BALKRISIND,Balkrishna Industries Limited,Automobile and Auto Components,0.3702,0.437,0.7985,-0.9703,-0.361,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+377,KTKBANK,The Karnataka Bank Limited,Financial Services,0.3787,0.3508,0.8042,-0.971,-0.319,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+378,INDGN,Indegene Limited,Healthcare,0.373,0.3533,0.7729,-0.9727,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+379,AZAD,Azad Engineering Limited,Capital Goods,0.382,0.3682,0.8043,-0.973,-0.333,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+380,PNCINFRA,PNC Infratech Limited,Construction,0.382,0.3009,0.8239,-0.9738,-0.27,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+381,FRACTAL,Fractal Analytics Limited,Information Technology,0.3833,0.3769,0.8043,-0.9746,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+382,NAVINFLUOR,Navin Fluorine International Limited,Chemicals,0.3797,0.3797,0.7985,-0.9759,-0.348,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+383,CHOICEIN,Choice International Limited,Financial Services,0.366,0.3356,0.7729,-0.9761,-0.351,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+384,EMCURE,Emcure Pharmaceuticals Limited,Healthcare,0.3808,0.3765,0.8042,-0.9859,-0.349,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+385,ABREL,Aditya Birla Real Estate Limited,Realty,0.3883,0.3987,0.8381,-0.9864,-0.317,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+386,GOKEX,Gokaldas Exports Limited,Textiles,0.3827,0.4266,0.8403,-0.9874,-0.323,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+387,FLUOROCHEM,Gujarat Fluorochemicals Limited,Chemicals,0.3815,0.3757,0.8042,-0.9893,-0.352,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+388,BERGEPAINT,Berger Paints (I) Limited,Consumer Durables,0.3732,0.4148,0.8043,-0.9903,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+389,MANIPALHOS,Manipal Health Enterprises Limited,Unclassified,0.3854,0.3771,0.8255,-0.9905,-0.326,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+390,KANOHAR,Kanohar Electricals Limited,Unclassified,0.3829,0.3149,0.8381,-0.9908,-0.274,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+391,SUNDARMFIN,Sundaram Finance Limited,Financial Services,0.3777,0.381,0.8042,-0.9915,-0.353,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+392,JSFB,Jana Small Finance Bank Limited,Financial Services,0.4349,0.2459,0.7729,-0.9943,0.007,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+393,DEEPA,Deepa Jewellers Limited,Unclassified,0.3889,0.3205,0.864,-0.9976,-0.251,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+394,SAILIFE,Sai Life Sciences Limited,Healthcare,0.3917,0.384,0.8403,-0.9977,-0.321,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+395,DHANBANK,Dhanlaxmi Bank Limited,Unclassified,0.3854,0.3023,0.864,-1.0002,-0.241,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+396,GLAND,Gland Pharma Limited,Healthcare,0.367,0.3522,0.7729,-1.0008,-0.385,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+397,ANANTRAJ,Anant Raj Limited,Realty,0.3838,0.3796,0.8255,-1.0009,-0.336,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+398,MUTHOOTFIN,Muthoot Finance Limited,Financial Services,0.3561,0.4058,0.7729,-1.001,-0.401,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+399,ZENTEC,Zen Technologies Limited,Capital Goods,0.3804,0.3761,0.8042,-1.0011,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+400,VOLTAS,Voltas Limited,Consumer Durables,0.3644,0.4474,0.8043,-1.0035,-0.385,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+401,IGIL,International Gemological Institute Limited,Services,0.3895,0.3914,0.8403,-1.0045,-0.329,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+402,MAHSEAMLES,Maharashtra Seamless Limited,Unclassified,0.3897,0.3647,0.8526,-1.0046,-0.298,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+403,ROTO,Roto Pumps Limited,Unclassified,0.383,0.3177,0.8403,-1.0054,-0.287,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+404,COCHINSHIP,Cochin Shipyard Limited,Capital Goods,0.3612,0.3491,0.7621,-1.0058,-0.398,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+405,TIINDIA,Tube Investments of India Limited,Automobile and Auto Components,0.362,0.4003,0.7985,-1.0062,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+406,SUZLON,Suzlon Energy Limited,Capital Goods,0.3617,0.3884,0.7905,-1.0085,-0.379,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+407,PDSL,PDS Limited,Textiles,0.3811,0.4196,0.8526,-1.0098,-0.322,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+408,CLEANMAX,Clean Max Enviro Energy Solutions Limited,Power,0.3792,0.3849,0.8239,-1.0106,-0.346,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+409,HPL,HPL Electric & Power Limited,Unclassified,0.3745,0.343,0.8526,-1.0128,-0.28,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+410,AADHARHFC,Aadhar Housing Finance Limited,Financial Services,0.3698,0.3586,0.7985,-1.0134,-0.365,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+411,AWL,AWL Agri Business Limited,Fast Moving Consumer Goods,0.3551,0.4278,0.7905,-1.0136,-0.397,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+412,FIEMIND,Fiem Industries Limited,Automobile and Auto Components,0.3833,0.3717,0.8403,-1.0146,-0.323,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+413,IRFC,Indian Railway Finance Corporation Limited,Financial Services,0.362,0.3482,0.7729,-1.0149,-0.392,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+414,AVANTIFEED,Avanti Feeds Limited,Fast Moving Consumer Goods,0.3766,0.3497,0.8403,-1.0154,-0.306,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+415,ASTERDM,Aster DM Quality Care Limited,Healthcare,0.3821,0.371,0.8255,-1.0162,-0.345,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+416,CARYSIL,CARYSIL LIMITED,Unclassified,0.3675,0.352,0.7985,-1.0163,-0.362,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+417,TMB,Tamilnad Mercantile Bank Limited,Financial Services,0.3694,0.3243,0.8381,-1.0165,-0.291,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+418,EICHERMOT,Eicher Motors Limited,Automobile and Auto Components,0.3457,0.5106,0.761,-1.0169,-0.476,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+419,BHARATCOAL,Bharat Coking Coal Limited,Oil Gas & Consumable Fuels,0.3558,0.338,0.7729,-1.0174,-0.383,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+420,TRIDENT,Trident Limited,Textiles,0.3667,0.3576,0.8043,-1.0184,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+421,ELECTCAST,Electrosteel Castings Limited,Capital Goods,0.3661,0.3529,0.8043,-1.0187,-0.355,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+422,APEX,Apex Frozen Foods Limited,Unclassified,0.3787,0.351,0.8526,-1.0191,-0.294,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+423,SUPREMEIND,Supreme Industries Limited,Capital Goods,0.3584,0.4161,0.7985,-1.0206,-0.389,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+424,GMRP&UI,GMR Power and Urban Infra Limited,Power,0.3732,0.3555,0.8042,-1.021,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+425,FCL,Fineotex Chemical Limited,Unclassified,0.3828,0.3277,0.8631,-1.0211,-0.273,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+426,ENRIN,Siemens Energy India Limited,Capital Goods,0.362,0.4143,0.7985,-1.0212,-0.393,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+427,BASF,BASF India Limited,Unclassified,0.3534,0.3848,0.7985,-1.0213,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+428,CCAVENUE,AvenuesAI Limited,Unclassified,0.3807,0.3717,0.8381,-1.0229,-0.332,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+429,FORTIS,Fortis Healthcare Limited,Healthcare,0.3663,0.3521,0.7905,-1.0231,-0.38,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+430,PRIVISCL,Privi Speciality Chemicals Limited,Chemicals,0.3612,0.4246,0.8043,-1.0236,-0.391,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+431,HUDCO,Housing & Urban Development Corporation Limited,Financial Services,0.3656,0.3544,0.7985,-1.0254,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+432,SAKSOFT,Saksoft Limited,Unclassified,0.3853,0.3414,0.876,-1.0255,-0.267,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+433,SIRCA,Sirca Paints India Limited,Unclassified,0.3321,0.4007,0.7518,-1.0262,-0.431,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+434,AMBER,Amber Enterprises India Limited,Consumer Durables,0.3626,0.3419,0.7985,-1.0268,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+435,IOB,Indian Overseas Bank,Financial Services,0.3655,0.3515,0.8043,-1.0277,-0.362,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+436,ARMEE,ArMee Infotech Limited,Unclassified,0.3899,0.3779,0.864,-1.0283,-0.311,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+437,STARHEALTH,Star Health and Allied Insurance Company Limited,Financial Services,0.3828,0.3712,0.8381,-1.029,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+438,VESUVIUS,Vesuvius India Limited,Capital Goods,0.3607,0.3431,0.8042,-1.0292,-0.355,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+439,ALIVUS,Alivus Life Sciences Limited,Unclassified,0.3811,0.3752,0.8403,-1.0294,-0.338,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+440,PNGJL,P N Gadgil Jewellers Limited,Consumer Durables,0.3728,0.358,0.8239,-1.0298,-0.346,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+441,SONATSOFTW,Sonata Software Limited,Information Technology,0.3699,0.3375,0.8255,-1.0307,-0.331,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+442,ENDURANCE,Endurance Technologies Limited,Automobile and Auto Components,0.379,0.3656,0.8381,-1.0324,-0.337,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+443,NATCOPHARM,Natco Pharma Limited,Healthcare,0.3656,0.3439,0.8042,-1.0324,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+444,GRANULES,Granules India Limited,Healthcare,0.3666,0.3697,0.7985,-1.0328,-0.387,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+445,ADANIENT,Adani Enterprises Limited,Metals & Mining,0.362,0.401,0.8043,-1.0334,-0.389,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+446,CARTRADE,Cartrade Tech Limited,Consumer Services,0.3871,0.3893,0.8526,-1.0338,-0.337,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+447,VAML,Vedanta Aluminium Metal Limited,Metals & Mining,0.3706,0.4491,0.864,-1.0344,-0.434,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+448,TANLA,Tanla Platforms Limited,Information Technology,0.3832,0.3654,0.8526,-1.0344,-0.321,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+449,SOUTHBANK,The South Indian Bank Limited,Financial Services,0.381,0.3958,0.8403,-1.0346,-0.353,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+450,BIKAJI,Bikaji Foods International Limited,Unclassified,0.3615,0.4044,0.8239,-1.0349,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+451,SALSTEEL,S.A.L. Steel Limited,Unclassified,0.3735,0.3445,0.8526,-1.0351,-0.302,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+452,JKCEMENT,JK Cement Limited,Construction Materials,0.3543,0.4686,0.8631,-1.0352,-0.329,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+453,RHIM,RHI MAGNESITA INDIA LIMITED,Capital Goods,0.3589,0.3696,0.8042,-1.0358,-0.373,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+454,PARADEEP,Paradeep Phosphates Limited,Chemicals,0.3749,0.3447,0.8381,-1.0362,-0.326,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+455,BALRAMCHIN,Balrampur Chini Mills Limited,Fast Moving Consumer Goods,0.37,0.3424,0.8255,-1.037,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+456,TATACHEM,Tata Chemicals Limited,Chemicals,0.3631,0.3517,0.7985,-1.0372,-0.378,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+457,GLASSWALL,Glass Wall Systems (India) Limited,Unclassified,0.3745,0.315,0.8526,-1.0383,-0.291,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+458,RUNWALENTR,Runwal Enterprises Limited,Unclassified,0.3854,0.366,0.864,-1.0386,-0.311,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+459,CAMPUS,Campus Activewear Limited,Consumer Durables,0.3741,0.3346,0.8381,-1.0398,-0.324,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+460,INDOMIM,INDO-MIM Limited,Unclassified,0.3837,0.3831,0.8403,-1.0409,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+461,SHAILY,Shaily Engineering Plastics Limited,Consumer Durables,0.3762,0.3443,0.8403,-1.0421,-0.33,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+462,SUMICHEM,Sumitomo Chemical India Limited,Chemicals,0.3703,0.3391,0.8381,-1.0436,-0.326,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+463,MPIMANIPAL,Manipal Payment and Identity Solutions Limited,Unclassified,0.3736,0.3462,0.8526,-1.0444,-0.312,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+464,BAJAJHLDNG,Bajaj Holdings & Investment Limited,Financial Services,0.3791,0.3765,0.8381,-1.0446,-0.355,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+465,VEDPOWER,Vedanta Power Limited,Power,0.3756,0.3874,0.8381,-1.0455,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+466,KFINTECH,Kfin Technologies Limited,Financial Services,0.3701,0.362,0.8043,-1.0464,-0.391,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+467,GHCL,GHCL Limited,Unclassified,0.3771,0.3623,0.8403,-1.048,-0.346,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+468,PANAMAPET,Panama Petrochem Limited,Unclassified,0.3609,0.3409,0.8043,-1.0483,-0.373,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+469,WESTLIFE,WESTLIFE FOODWORLD LIMITED,Consumer Services,0.3893,0.3333,0.8928,-1.0491,-0.266,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+470,BLUESTONE,BlueStone Jewellery and Lifestyle Limited,Consumer Durables,0.382,0.3512,0.864,-1.0492,-0.311,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+471,TIPSMUSIC,Tips Music Limited,Media Entertainment & Publication,0.3823,0.3703,0.8526,-1.0506,-0.339,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+472,SBFC,SBFC Finance Limited,Financial Services,0.3612,0.3384,0.8043,-1.0506,-0.375,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+473,CRYSTALCP,Crystal Crop Protection Limited,Unclassified,0.3544,0.3017,0.8403,-1.0524,-0.297,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+474,TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,Capital Goods,0.3609,0.3421,0.8043,-1.0538,-0.379,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+475,PICCADIL,Piccadily Agro Industries Limited,Fast Moving Consumer Goods,0.3747,0.3923,0.8631,-1.0557,-0.332,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+476,KPL,Kwality Pharmaceuticals Limited,Unclassified,0.3729,0.3595,0.8381,-1.0586,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+477,NEULANDLAB,Neuland Laboratories Limited,Healthcare,0.3726,0.3599,0.8239,-1.0607,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+478,ITI,ITI Limited,Telecommunication,0.3655,0.3751,0.8381,-1.0608,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+479,GSPLTRANS,GSPL Transmission Limited,Unclassified,0.3794,0.378,0.864,-1.0613,-0.334,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+480,INTELLECT,Intellect Design Arena Limited,Information Technology,0.3753,0.3651,0.8526,-1.0615,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+481,AIAENG,AIA Engineering Limited,Capital Goods,0.3538,0.4263,0.8239,-1.0626,-0.394,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+482,ONESOURCE,Onesource Specialty Pharma Limited,Healthcare,0.3723,0.3626,0.8403,-1.0631,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+483,360ONE,360 ONE WAM LIMITED,Financial Services,0.3565,0.4467,0.7985,-1.0637,-0.446,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+484,CEATLTD,CEAT Limited,Automobile and Auto Components,0.3663,0.3512,0.8255,-1.0641,-0.368,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+485,STAR,Strides Pharma Science Limited,Healthcare,0.3581,0.3578,0.8043,-1.0641,-0.395,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+486,ICICIBANK,ICICI Bank Limited,Financial Services,0.3244,0.6219,0.7985,-1.0653,-0.503,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+487,BSOFT,BIRLASOFT LIMITED,Information Technology,0.3713,0.3587,0.8403,-1.0663,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+488,STYLEBAAZA,Baazar Style Retail Limited,Unclassified,0.383,0.4274,0.8872,-1.0664,-0.332,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+489,ARVINDFASN,Arvind Fashions Limited,Consumer Services,0.3797,0.3677,0.8677,-1.0672,-0.329,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+490,AEQUS,Aequs Limited,Capital Goods,0.3758,0.3527,0.8526,-1.0672,-0.341,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+491,METROPOLIS,Metropolis Healthcare Limited,Healthcare,0.3707,0.3986,0.8403,-1.0675,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+492,TATATECH,Tata Technologies Limited,Information Technology,0.3684,0.377,0.8381,-1.0679,-0.368,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+493,JSWDULUX,JSW Dulux Limited,Unclassified,0.3689,0.3587,0.8381,-1.0686,-0.36,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+494,LLOYDSENT,Lloyds Enterprises Limited,Metals & Mining,0.368,0.303,0.8526,-1.0688,-0.309,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+495,GOLDIAM,Goldiam International Limited,Consumer Durables,0.3685,0.3528,0.8403,-1.0712,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+496,SYNGENE,Syngene International Limited,Healthcare,0.3696,0.3526,0.8403,-1.0715,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+497,GODREJIND,Godrej Industries Limited,Diversified,0.3598,0.3399,0.8239,-1.0716,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+498,RBA,Restaurant Brands Asia Limited,Consumer Services,0.3669,0.3685,0.8403,-1.0719,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+499,SUNDRMFAST,Sundram Fasteners Limited,Automobile and Auto Components,0.3691,0.3586,0.8403,-1.072,-0.36,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+500,RELIANCE,Reliance Industries Limited,Oil Gas & Consumable Fuels,0.3964,0.3833,0.58,-1.0722,-0.29,BLOCK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+501,FINCABLES,Finolex Cables Limited,Capital Goods,0.3692,0.3778,0.8403,-1.0741,-0.372,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+502,MOSCHIP,Moschip Technologies Limited,Unclassified,0.355,0.3591,0.8255,-1.0743,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+503,TARC,TARC Limited,Realty,0.3768,0.3779,0.864,-1.0744,-0.344,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+504,VIYASH,Viyash Scientific Limited,Healthcare,0.3725,0.3616,0.8403,-1.0745,-0.367,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+505,RATEGAIN,Rategain Travel Technologies Limited,Information Technology,0.3825,0.3694,0.8872,-1.0754,-0.312,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+506,MAHLIFE,Mahindra Lifespace Developers Limited,Unclassified,0.3643,0.38,0.8403,-1.0756,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+507,PTCIL,PTC Industries Limited,Capital Goods,0.376,0.3716,0.8381,-1.0769,-0.382,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+508,WELENT,Welspun Enterprises Limited,Construction,0.3569,0.3318,0.8043,-1.0776,-0.394,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+509,KRBL,KRBL Limited,Fast Moving Consumer Goods,0.3628,0.3599,0.8255,-1.0778,-0.382,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+510,KWIL,Kwality Wall's (India) Limited,Fast Moving Consumer Goods,0.3742,0.3684,0.8526,-1.0783,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+511,VRLLOG,VRL Logistics Limited,Unclassified,0.3766,0.3666,0.8631,-1.0793,-0.345,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+512,TVSSCS,TVS Supply Chain Solutions Limited,Services,0.3864,0.3803,0.8872,-1.0796,-0.325,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+513,KIRLPNU,Kirloskar Pneumatic Company Limited,Capital Goods,0.3745,0.3349,0.864,-1.0807,-0.327,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+514,SJS,S.J.S. Enterprises Limited,Automobile and Auto Components,0.3646,0.4195,0.8526,-1.081,-0.376,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+515,LTFOODS,LT Foods Limited,Fast Moving Consumer Goods,0.3622,0.3903,0.8381,-1.081,-0.381,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+516,SHRIRAMFIN,Shriram Finance Limited,Financial Services,0.3582,0.4595,0.8043,-1.0814,-0.463,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+517,DCXINDIA,DCX Systems Limited,Unclassified,0.3626,0.3281,0.8403,-1.0816,-0.348,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+518,APOLLOPIPE,Apollo Pipes Limited,Unclassified,0.3788,0.373,0.876,-1.0819,-0.333,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+519,TENNIND,Tenneco Clean Air India Limited,Automobile and Auto Components,0.3699,0.4427,0.8526,-1.0821,-0.394,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+520,BAJAJCON,Bajaj Consumer Care Limited,Fast Moving Consumer Goods,0.3697,0.3555,0.8526,-1.0825,-0.351,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+521,JTLIND,JTL INDUSTRIES LIMITED,Unclassified,0.3653,0.3505,0.8381,-1.0833,-0.367,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+522,PWL,Physicswallah Limited,Consumer Services,0.3755,0.364,0.8526,-1.0841,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+523,DHOOTTRANS,Dhoot Transmission Limited,Unclassified,0.3793,0.3654,0.864,-1.0846,-0.35,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+524,ESCORTS,Escorts Kubota Limited,Capital Goods,0.3621,0.3712,0.8381,-1.0863,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+525,DCW,DCW Limited,Unclassified,0.3633,0.3449,0.8403,-1.087,-0.362,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+526,VOGL,Vedanta Oil and Gas Limited,Oil Gas & Consumable Fuels,0.3718,0.3984,0.8677,-1.087,-0.356,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+527,TEJASNET,Tejas Networks Limited,Telecommunication,0.3628,0.352,0.8381,-1.0874,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+528,AXISCADES,AXISCADES Technologies Limited,Capital Goods,0.3683,0.3578,0.8403,-1.0879,-0.375,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+529,SURAKSHA,Suraksha Diagnostic Limited,Unclassified,0.3719,0.3591,0.8526,-1.0883,-0.361,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+530,HSCL,Himadri Speciality Chemical Limited,Chemicals,0.36,0.3581,0.8239,-1.0883,-0.392,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+531,CRISIL,Crisil Limited,Financial Services,0.3464,0.4657,0.8043,-1.0888,-0.462,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+532,GRAVITA,Gravita India Limited,Metals & Mining,0.3694,0.3446,0.8403,-1.0889,-0.37,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+533,JSLL,Jeena Sikho Lifecare Limited,Consumer Services,0.3752,0.3831,0.876,-1.089,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+534,STYLAMIND,Stylam Industries Limited,Consumer Durables,0.3597,0.3645,0.8403,-1.0898,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+535,TECHNOCRAF,Technocraft Ventures Limited,Unclassified,0.3691,0.368,0.8526,-1.091,-0.365,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+536,EIHOTEL,EIH Limited,Consumer Services,0.4416,0.3255,0.7364,-1.0917,-0.091,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+537,MRPL,Mangalore Refinery and Petrochemicals Limited,Oil Gas & Consumable Fuels,0.356,0.3792,0.8255,-1.092,-0.399,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+538,ADANIPORTS,Adani Ports and Special Economic Zone Limited,Services,0.3383,0.5409,0.8043,-1.092,-0.494,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+539,GENUSPOWER,Genus Power Infrastructures Limited,Capital Goods,0.3704,0.3665,0.8631,-1.0925,-0.352,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+540,SGFIN,SG Finserve Limited,Unclassified,0.3786,0.3662,0.876,-1.0929,-0.341,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+541,EMMVEE,Emmvee Photovoltaic Power Limited,Capital Goods,0.3723,0.3594,0.864,-1.0941,-0.35,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+542,WOCKPHARMA,Wockhardt Limited,Healthcare,0.3694,0.3573,0.8403,-1.0947,-0.382,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+543,IREDA,Indian Renewable Energy Development Agency Limited,Financial Services,0.3717,0.363,0.864,-1.0957,-0.353,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+544,VARROC,Varroc Engineering Limited,Unclassified,0.3693,0.3741,0.864,-1.0966,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+545,FAZE3Q,Faze Three Limited,Unclassified,0.3821,0.3827,0.8872,-1.0972,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+546,LUMAXTECH,Lumax Auto Technologies Limited,Automobile and Auto Components,0.3756,0.3659,0.8677,-1.0972,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+547,TDPOWERSYS,TD Power Systems Limited,Capital Goods,0.375,0.3757,0.8526,-1.0972,-0.381,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+548,BRIGADE,Brigade Enterprises Limited,Realty,0.3604,0.3845,0.8403,-1.098,-0.39,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+549,PNBHOUSING,PNB Housing Finance Limited,Financial Services,0.3537,0.3419,0.8042,-1.0982,-0.417,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+550,PARACABLES,Paramount Communications Limited,Unclassified,0.3732,0.3641,0.876,-1.0984,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+551,AARTIDRUGS,Aarti Drugs Limited,Unclassified,0.3678,0.3692,0.864,-1.1003,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+552,EMAMILTD,Emami Limited,Fast Moving Consumer Goods,0.3565,0.4788,0.8381,-1.1006,-0.439,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+553,MOIL,MOIL Limited,Metals & Mining,0.3495,0.3157,0.8043,-1.1033,-0.404,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+554,KPIGREEN,KPI Green Energy Limited,Power,0.3638,0.3482,0.8526,-1.1043,-0.363,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+555,ERIS,Eris Lifesciences Limited,Healthcare,0.358,0.368,0.8403,-1.1044,-0.386,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+556,SCHNEIDER,Schneider Electric Infrastructure Limited,Capital Goods,0.3702,0.3563,0.864,-1.1058,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+557,IPCALAB,IPCA Laboratories Limited,Healthcare,0.3597,0.3847,0.8403,-1.106,-0.398,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+558,ALKYLAMINE,Alkyl Amines Chemicals Limited,Chemicals,0.3606,0.3383,0.8403,-1.1063,-0.376,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+559,PARAGMILK,Parag Milk Foods Limited,Unclassified,0.3742,0.3509,0.876,-1.1065,-0.342,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+560,FSL,Firstsource Solutions Limited,Services,0.3643,0.3512,0.8403,-1.1073,-0.387,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+561,JAMNAAUTO,Jamna Auto Industries Limited,Automobile and Auto Components,0.3636,0.3527,0.8526,-1.1075,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+562,JUBLPHARMA,Jubilant Pharmova Limited,Healthcare,0.3634,0.3369,0.8403,-1.1083,-0.38,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+563,JAYNECOIND,Jayaswal Neco Industries Limited,Capital Goods,0.364,0.3363,0.8403,-1.1084,-0.38,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+564,TECHNOE,Techno Electric & Engineering Company Limited,Construction,0.3683,0.3529,0.8526,-1.1092,-0.375,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+565,SUNPHARMA,Sun Pharmaceutical Industries Limited,Healthcare,0.3324,0.5256,0.8042,-1.1093,-0.498,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+566,AGARWALEYE,Dr. Agarwal's Health Care Limited,Unclassified,0.3558,0.4084,0.8526,-1.1099,-0.391,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+567,KSB,Ksb Limited,Capital Goods,0.3483,0.3858,0.8381,-1.111,-0.395,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+568,KIRIINDUS,Kiri Industries Limited,Unclassified,0.3583,0.3367,0.8381,-1.111,-0.381,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+569,SENORES,Senores Pharmaceuticals Limited,Healthcare,0.3603,0.341,0.8403,-1.1125,-0.383,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+570,CPPLUS,Aditya Infotech Limited,Capital Goods,0.3676,0.35,0.8403,-1.1129,-0.395,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+571,THANGAMAYL,Thangamayil Jewellery Limited,Consumer Durables,0.3607,0.3515,0.8526,-1.113,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+572,STEAMHOUSE,Steamhouse India Limited,Unclassified,0.3908,0.3428,0.8526,-1.1132,-0.247,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+573,RAIN,Rain Industries Limited,Chemicals,0.3695,0.3426,0.8631,-1.1134,-0.36,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+574,RPEL,Raghav Productivity Enhancers Limited,Unclassified,0.3821,0.3665,0.8928,-1.1134,-0.34,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+575,EMIL,Electronics Mart India Limited,Consumer Services,0.3686,0.3535,0.864,-1.1146,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+576,APTUS,Aptus Value Housing Finance India Limited,Financial Services,0.3707,0.3742,0.876,-1.1147,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+577,INOXINDIA,INOX India Limited,Capital Goods,0.3739,0.3674,0.864,-1.1151,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+578,DYNAMATECH,Dynamatic Technologies Limited,Capital Goods,0.3621,0.3454,0.8381,-1.1153,-0.393,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+579,AARTIPHARM,Aarti Pharmalabs Limited,Healthcare,0.3726,0.3539,0.864,-1.1155,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+580,ABFRL,Aditya Birla Fashion and Retail Limited,Consumer Services,0.3502,0.4025,0.8526,-1.1156,-0.388,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+581,GRAPHITE,Graphite India Limited,Capital Goods,0.3625,0.3488,0.8381,-1.1166,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+582,SOLARA,Solara Active Pharma Sciences Limited,Unclassified,0.3709,0.3543,0.864,-1.1173,-0.369,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+583,URBANCO,Urban Company Limited,Consumer Services,0.3712,0.4045,0.8631,-1.1175,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+584,FUSION,Fusion Finance Limited,Unclassified,0.364,0.343,0.864,-1.1179,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+585,GKENERGY,GK Energy Limited,Unclassified,0.3601,0.342,0.864,-1.1188,-0.354,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+586,ASHOKA,Ashoka Buildcon Limited,Construction,0.356,0.3302,0.8403,-1.1194,-0.38,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+587,KRN,KRN Heat Exchanger and Refrigeration Limited,Capital Goods,0.3667,0.3504,0.864,-1.12,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+588,RISHABH,Rishabh Instruments Limited,Unclassified,0.3628,0.3442,0.864,-1.12,-0.359,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+589,SHARDAMOTR,Sharda Motor Industries Limited,Unclassified,0.3654,0.4015,0.876,-1.121,-0.373,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+590,PGIL,Pearl Global Industries Limited,Textiles,0.3622,0.4251,0.876,-1.1221,-0.383,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+591,INDIAGLYCO,India Glycols Limited,Fast Moving Consumer Goods,0.3632,0.3459,0.864,-1.1224,-0.362,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+592,NIACL,The New India Assurance Company Limited,Financial Services,0.3481,0.3304,0.8255,-1.1239,-0.399,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+593,LINDEINDIA,Linde India Limited,Chemicals,0.3431,0.4056,0.8403,-1.1253,-0.411,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+594,CMLL,Caliber Mining and Logistics Limited,Unclassified,0.3682,0.3539,0.876,-1.1266,-0.358,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+595,MMFL,MM Forgings Limited,Unclassified,0.3774,0.3699,0.8928,-1.1271,-0.35,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+596,SANDUMA,Sandur Manganese & Iron Ores Limited,Metals & Mining,0.3549,0.3273,0.8403,-1.1272,-0.385,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+597,PARAS,Paras Defence and Space Technologies Limited,Capital Goods,0.3723,0.3896,0.864,-1.1272,-0.398,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+598,KRISHNADEF,Krishna Defence And Allied Industries Limited,Unclassified,0.377,0.379,0.8872,-1.1286,-0.364,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+599,TARIL,Transformers And Rectifiers (India) Limited,Capital Goods,0.3514,0.3882,0.8403,-1.1299,-0.415,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+600,SRF,SRF Limited,Chemicals,0.3801,0.3601,0.7364,-1.1301,-0.316,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+601,KDDL,KDDL Limited,Unclassified,0.3631,0.3724,0.864,-1.1308,-0.384,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+602,RCF,Rashtriya Chemicals and Fertilizers Limited,Chemicals,0.3504,0.327,0.8239,-1.1309,-0.409,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+603,SUPRIYA,Supriya Lifescience Limited,Healthcare,0.3508,0.351,0.8381,-1.132,-0.401,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+604,TEXRAIL,Texmaco Rail & Engineering Limited,Capital Goods,0.3587,0.3256,0.8631,-1.1322,-0.359,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+605,VADILALIND,Vadilal Industries Limited,Unclassified,0.3661,0.348,0.864,-1.1339,-0.378,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+606,FIVESTAR,Five-Star Business Finance Limited,Financial Services,0.3639,0.3477,0.8631,-1.1353,-0.378,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+607,ELECON,Elecon Engineering Company Limited,Capital Goods,0.3499,0.4039,0.8526,-1.1354,-0.408,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+608,BALAMINES,Balaji Amines Limited,Chemicals,0.366,0.3588,0.876,-1.137,-0.368,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+609,FIRSTCRY,Brainbees Solutions Limited,Consumer Services,0.368,0.3517,0.876,-1.1371,-0.367,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+610,AYE,Aye Finance Limited,Unclassified,0.3737,0.3555,0.8928,-1.1372,-0.349,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+611,AVANTEL,Avantel Limited,Unclassified,0.3631,0.3467,0.8631,-1.1373,-0.379,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+612,GANDHAR,Gandhar Oil Refinery (India) Limited,Unclassified,0.3546,0.3334,0.8403,-1.138,-0.399,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+613,ZAGGLE,Zaggle Prepaid Ocean Services Limited,Information Technology,0.3449,0.3348,0.8928,-1.1389,-0.412,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+614,EDELALTS,EAAA India Alternatives Limited,Unclassified,0.359,0.326,0.864,-1.1402,-0.366,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+615,KOPRAN,Kopran Limited,Unclassified,0.3705,0.3528,0.876,-1.1403,-0.373,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+616,CAPACITE,Capacit'e Infraprojects Limited,Unclassified,0.362,0.3615,0.876,-1.1412,-0.37,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+617,RAYMONDREL,Raymond Realty Limited,Unclassified,0.3633,0.3616,0.864,-1.1417,-0.39,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+618,SANGHVIMOV,Sanghvi Movers Limited,Unclassified,0.3615,0.3427,0.8677,-1.1431,-0.374,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+619,SSRETAIL,SS Retail Limited,Unclassified,0.3502,0.3256,0.8403,-1.1434,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+620,DECNGOLD,Deccan Gold Mines Limited,Unclassified,0.361,0.3831,0.8928,-1.144,-0.357,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+621,HONASA,Honasa Consumer Limited,Fast Moving Consumer Goods,0.3647,0.4394,0.8631,-1.145,-0.435,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+622,AVL,Aditya Vision Limited,Consumer Services,0.3755,0.3407,0.8381,-1.1452,-0.284,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+623,CHENNPETRO,Chennai Petroleum Corporation Limited,Oil Gas & Consumable Fuels,0.3614,0.346,0.8526,-1.1463,-0.402,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+624,MONEYVIEW,Moneyview Limited,Unclassified,0.3623,0.3511,0.864,-1.1469,-0.389,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+625,WABAG,VA Tech Wabag Limited,Utilities,0.3593,0.3201,0.8381,-1.1474,-0.41,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+626,VIJAYA,Vijaya Diagnostic Centre Limited,Healthcare,0.3561,0.3514,0.8631,-1.1475,-0.385,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+627,SYMBIOTEC,Symbiotec Pharmalab Limited,Unclassified,0.3736,0.3561,0.8928,-1.1494,-0.362,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+628,APLLTD,Alembic Pharmaceuticals Limited,Unclassified,0.3587,0.4905,0.876,-1.1504,-0.44,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+629,TRIVENI,Triveni Engineering & Industries Limited,Unclassified,0.3593,0.3906,0.876,-1.1512,-0.392,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+630,HGINFRA,H.G. Infra Engineering Limited,Construction,0.3504,0.3082,0.864,-1.1521,-0.361,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+631,GHCLTEXTIL,GHCL Textiles Limited,Unclassified,0.3605,0.343,0.8677,-1.1534,-0.384,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+632,INOXGREEN,Inox Green Energy Services Limited,Unclassified,0.3714,0.3464,0.8928,-1.1538,-0.359,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+633,YATHARTH,Yatharth Hospital & Trauma Care Services Limited,Healthcare,0.3541,0.3519,0.8526,-1.1541,-0.405,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+634,PIRAMALFIN,Piramal Finance Limited,Financial Services,0.3606,0.4454,0.864,-1.1548,-0.442,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+635,HIKAL,Hikal Limited,Unclassified,0.3642,0.3439,0.876,-1.1549,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+636,MEDANTA,Global Health Limited,Healthcare,0.3528,0.3999,0.864,-1.1553,-0.412,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+637,ZEEL,Zee Entertainment Enterprises Limited,Media Entertainment & Publication,0.3576,0.438,0.864,-1.1558,-0.436,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+638,TALBROAUTO,Talbros Automotive Components Limited,Unclassified,0.3674,0.3488,0.8872,-1.1559,-0.367,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+639,CENTRALBK,Central Bank of India,Financial Services,0.3509,0.3803,0.8526,-1.1563,-0.419,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+640,SPAL,S. P. Apparels Limited,Unclassified,0.3638,0.3311,0.8928,-1.1568,-0.347,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+641,JYOTICNC,Jyoti CNC Automation Limited,Capital Goods,0.3644,0.438,0.876,-1.1584,-0.428,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+642,ANTELOPUS,Antelopus Selan Energy Limited,Unclassified,0.3661,0.3493,0.8872,-1.1605,-0.371,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+643,EXICOM,Exicom Tele-Systems Limited,Unclassified,0.3551,0.3351,0.864,-1.1605,-0.387,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+644,AEGISLOG,Aegis Logistics Limited,Oil Gas & Consumable Fuels,0.3703,0.3945,0.8872,-1.1607,-0.397,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+645,CREDITACC,CREDITACCESS GRAMEEN LIMITED,Financial Services,0.3587,0.4357,0.864,-1.1607,-0.441,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+646,JAYBARMARU,Jay Bharat Maruti Limited,Unclassified,0.3571,0.3556,0.876,-1.1611,-0.382,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+647,IIFLCAPS,IIFL Capital Services Limited,Financial Services,0.3637,0.4018,0.8872,-1.1612,-0.395,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+648,DSSL,Dynacons Systems & Solutions Limited,Unclassified,0.3501,0.3823,0.876,-1.1641,-0.391,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+649,MOBIKWIK,One Mobikwik Systems Limited,Unclassified,0.3527,0.3976,0.8677,-1.1673,-0.417,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+650,TEMBO,Tembo Global Industries Limited,Unclassified,0.3568,0.3677,0.8872,-1.1674,-0.377,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+651,SUNTECK,Sunteck Realty Limited,Realty,0.3787,0.4181,0.8403,-1.1675,-0.345,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+652,PRUDENT,Prudent Corporate Advisory Services Limited,Unclassified,0.34,0.4035,0.864,-1.1697,-0.415,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+653,SATIN,Satin Creditcare Network Limited,Unclassified,0.3566,0.3607,0.876,-1.1713,-0.394,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+654,SAMBHV,Sambhv Steel Tubes Limited,Unclassified,0.3418,0.4424,0.8928,-1.1715,-0.495,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+655,AURIONPRO,Aurionpro Solutions Limited,Information Technology,0.3544,0.3615,0.8928,-1.1718,-0.368,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+656,EPL,EPL Limited,Capital Goods,0.3483,0.4008,0.876,-1.1724,-0.407,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+657,HDFIRE,HD Fire Protect Limited,Unclassified,0.3692,0.3492,0.8928,-1.1737,-0.378,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+658,IDEAFORGE,Ideaforge Technology Limited,Unclassified,0.3653,0.3728,0.8872,-1.1758,-0.397,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+659,ATUL,Atul Limited,Chemicals,0.337,0.4587,0.8403,-1.1765,-0.482,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+660,PRECWIRE,Precision Wires India Limited,Capital Goods,0.3531,0.3156,0.8677,-1.1775,-0.387,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+661,VIDYAWIRES,Vidya Wires Limited,Unclassified,0.355,0.3316,0.876,-1.1777,-0.384,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+662,KUSUMGAR,Kusumgar Limited,Unclassified,0.3655,0.3441,0.7985,-1.1778,-0.368,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+663,ACI,Archean Chemical Industries Limited,Chemicals,0.3613,0.3912,0.8928,-1.1779,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+664,LLOYDSENGG,LLOYDS ENGINEERING WORKS LIMITED,Capital Goods,0.3517,0.3725,0.8677,-1.1781,-0.414,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+665,ARIS,Arisinfra Solutions Limited,Unclassified,0.366,0.3482,0.8872,-1.1793,-0.389,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+666,AUGMONT,Augmont Enterprises Limited,Unclassified,0.3623,0.3469,0.8872,-1.181,-0.386,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+667,WALCHANNAG,Walchandnagar Industries Limited,Unclassified,0.3543,0.2858,0.8928,-1.1822,-0.34,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+668,SAREGAMA,Saregama India Limited,Media Entertainment & Publication,0.3568,0.4451,0.876,-1.1825,-0.448,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+669,KEC,KEC International Limited,Construction,0.344,0.3815,0.864,-1.1836,-0.422,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+670,CARRARO,Carraro India Limited,Unclassified,0.3539,0.3895,0.8928,-1.1868,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+671,EPACKPEB,EPack Prefab Technologies Limited,Unclassified,0.3485,0.3227,0.864,-1.1887,-0.402,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+672,LALITHAA,Lalithaa Jewellery Mart Limited,Unclassified,0.3671,0.4425,0.8928,-1.1902,-0.439,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+673,NRBBEARING,NRB Bearing Limited,Unclassified,0.3559,0.3687,0.8872,-1.1914,-0.401,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+674,PCBL,PCBL Chemical Limited,Chemicals,0.3511,0.3392,0.876,-1.1932,-0.4,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+675,SHANKESH,Shankesh Jewellers Limited,Unclassified,0.3548,0.327,0.8872,-1.1934,-0.381,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+676,KSHINTL,KSH International Limited,Unclassified,0.3614,0.338,0.8928,-1.1939,-0.385,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+677,STALLION,Stallion India Fluorochemicals Limited,Unclassified,0.3513,0.325,0.876,-1.1956,-0.395,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+678,KISSHT,OnEMI Technology Solutions Limited,Financial Services,0.3526,0.3821,0.876,-1.1967,-0.426,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+679,PROTEAN,Protean eGov Technologies Limited,Unclassified,0.3616,0.3369,0.8872,-1.1985,-0.398,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+680,UCOBANK,UCO Bank,Financial Services,0.3334,0.4236,0.8403,-1.1987,-0.484,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+681,BLEL,Behari Lal Engineering Limited,Unclassified,0.3503,0.3207,0.876,-1.1994,-0.396,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+682,RRKABEL,R R Kabel Limited,Capital Goods,0.3454,0.4003,0.8526,-1.2012,-0.468,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+683,TIMEX,Timex Group India Limited,Consumer Durables,0.3621,0.4128,0.8928,-1.2035,-0.433,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+684,DEEPINDS,Deep Industries Limited,Unclassified,0.3557,0.3362,0.8872,-1.2044,-0.397,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+685,LTF,L&T Finance Limited,Financial Services,0.3376,0.4887,0.864,-1.2051,-0.491,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+686,SHADOWFAX,Shadowfax Technologies Limited,Services,0.3565,0.433,0.8677,-1.2056,-0.477,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+687,SAMHI,Samhi Hotels Limited,Consumer Services,0.3339,0.5119,0.876,-1.2066,-0.482,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+688,QUADFUTURE,Quadrant Future Tek Limited,Unclassified,0.3497,0.3428,0.876,-1.2066,-0.414,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+689,BELRISE,Belrise Industries Limited,Automobile and Auto Components,0.3649,0.3436,0.8928,-1.2083,-0.406,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+690,DIVISLAB,Divi's Laboratories Limited,Healthcare,0.3944,0.3936,0.6592,-1.2088,-0.311,BLOCK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+691,HDBFS,HDB Financial Services Limited,Financial Services,0.3282,0.5227,0.864,-1.2088,-0.502,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+692,KIRLOSENG,Kirloskar Oil Engines Limited,Capital Goods,0.3545,0.3398,0.876,-1.2088,-0.419,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+693,SUNTV,Sun TV Network Limited,Media Entertainment & Publication,0.3424,0.389,0.876,-1.2119,-0.435,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+694,HEGAM,HEG Advanced Materials Limited,Capital Goods,0.3641,0.4129,0.8928,-1.2126,-0.444,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+695,GMMPFAUDLR,GMM Pfaudler Limited,Unclassified,0.3519,0.3982,0.8928,-1.214,-0.426,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+696,EDELWEISS,Edelweiss Financial Services Limited,Financial Services,0.3498,0.41,0.876,-1.2144,-0.455,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+697,JWL,Jupiter Wagons Limited,Capital Goods,0.3369,0.3584,0.8677,-1.2164,-0.431,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+698,LEAPIND,LEAP India Limited,Unclassified,0.3497,0.39,0.8928,-1.2176,-0.423,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+699,CANFINHOME,Can Fin Homes Limited,Financial Services,0.3374,0.4367,0.864,-1.2189,-0.479,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+700,NIITMTS,NIIT Learning Systems Limited,Unclassified,0.3476,0.3279,0.8928,-1.2193,-0.392,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+701,BLS,BLS International Services Limited,Consumer Services,0.3859,0.3805,0.8872,-1.2194,-0.345,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+702,PERNIASPOP,Purple Style Labs Limited,Unclassified,0.3637,0.4213,0.9,-1.221,-0.445,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+703,RAILTEL,Railtel Corporation Of India Limited,Telecommunication,0.3403,0.4029,0.864,-1.2211,-0.467,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+704,GRMOVER,GRM Overseas Limited,Unclassified,0.3473,0.338,0.8872,-1.2239,-0.409,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+705,SANSERA,Sansera Engineering Limited,Automobile and Auto Components,0.352,0.4373,0.876,-1.2239,-0.48,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+706,MINDACORP,Minda Corporation Limited,Automobile and Auto Components,0.3449,0.4174,0.876,-1.2243,-0.464,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+707,ELLEN,Ellenbarrie Industrial Gases Limited,Chemicals,0.3492,0.4183,0.8872,-1.2245,-0.452,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+708,LLOYDSME,Lloyds Metals And Energy Limited,Metals & Mining,0.342,0.4721,0.876,-1.2249,-0.489,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+709,SUVEN,Suven Life Sciences Limited,Healthcare,0.3519,0.3372,0.8928,-1.2274,-0.409,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+710,SAMMAANCAP,Sammaan Capital Limited,Financial Services,0.3436,0.4464,0.876,-1.2288,-0.482,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+711,MVELECTRO,MV Electrosystems Limited,Unclassified,0.3522,0.3298,0.8928,-1.2327,-0.411,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+712,TONBO,Tonbo Imaging India Limited,Unclassified,0.3527,0.3237,0.8928,-1.2342,-0.41,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+713,NLCINDIA,NLC India Limited,Power,0.3341,0.4327,0.864,-1.2349,-0.489,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+714,PTC,PTC India Limited,Power,0.3016,0.5427,0.8403,-1.2351,-0.548,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+715,CHOLAFIN,Cholamandalam Investment and Finance Company Limited,Financial Services,0.3876,0.4215,0.7364,-1.2367,-0.34,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+716,NUVAMA,Nuvama Wealth Management Limited,Financial Services,0.34,0.4504,0.876,-1.2376,-0.489,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+717,MARINE,Marine Electricals (India) Limited,Unclassified,0.3537,0.3471,0.8928,-1.238,-0.426,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+718,ENTERO,Entero Healthcare Solutions Limited,Consumer Services,0.3494,0.4549,0.9,-1.239,-0.466,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+719,LASERPOWER,Laser Power & Infra Limited,Unclassified,0.3491,0.3999,0.8928,-1.2391,-0.449,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+720,DWARKESH,Dwarikesh Sugar Industries Limited,Unclassified,0.3404,0.3123,0.876,-1.2414,-0.424,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+721,RVNL,Rail Vikas Nigam Limited,Construction,0.327,0.3865,0.8381,-1.2439,-0.507,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+722,WEWORK,WeWork India Management Limited,Services,0.3005,0.5838,0.9,-1.2446,-0.587,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+723,AETHER,Aether Industries Limited,Chemicals,0.3511,0.407,0.8928,-1.2488,-0.464,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+724,ALGOQUANT,Algoquant Fintech Limited,Unclassified,0.3378,0.3588,0.876,-1.2488,-0.452,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+725,BEML,BEML Limited,Capital Goods,0.344,0.4378,0.876,-1.2489,-0.498,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+726,HIMATSEIDE,Himatsingka Seide Limited,Unclassified,0.3551,0.3893,0.9,-1.2514,-0.451,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+727,DHAMPURSUG,Dhampur Sugar Mills Limited,Unclassified,0.3408,0.3156,0.876,-1.252,-0.437,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+728,JAYKAY,Jaykay Enterprises Limited,Unclassified,0.3475,0.3218,0.8928,-1.2525,-0.422,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+729,GPPL,Gujarat Pipavav Port Limited,Services,0.3319,0.4243,0.864,-1.2526,-0.501,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+730,SOLARWORLD,Solarworld Energy Solutions Limited,Unclassified,0.3389,0.3045,0.8928,-1.253,-0.405,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+731,CRAFTSMAN,Craftsman Automation Limited,Automobile and Auto Components,0.3371,0.4865,0.8928,-1.2551,-0.496,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+732,UGROCAP,Ugro Capital Limited,Unclassified,0.3396,0.3889,0.876,-1.2559,-0.476,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+733,ALEMBICLTD,Alembic Limited,Unclassified,0.3466,0.4003,0.8872,-1.2568,-0.473,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+734,ALKEM,Alkem Laboratories Limited,Healthcare,0.3039,0.5186,0.8403,-1.2576,-0.56,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+735,SHAKTIPUMP,Shakti Pumps (India) Limited,Capital Goods,0.3613,0.3452,0.8526,-1.2578,-0.363,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+736,SWSOLAR,Sterling and Wilson Renewable Energy Limited,Construction,0.3396,0.3272,0.8872,-1.2599,-0.432,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+737,KERNEX,Kernex Microsystems (India) Limited,Unclassified,0.3445,0.4019,0.8928,-1.2602,-0.466,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+738,DMART,Avenue Supermarts Limited,Consumer Services,0.3804,0.3777,0.6605,-1.2602,-0.339,BLOCK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+739,CMPDI,Central Mine Planning & Design Institute Limited,Services,0.3464,0.342,0.8928,-1.261,-0.439,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+740,BBL,Bharat Bijlee Limited,Unclassified,0.3501,0.3137,0.9,-1.2611,-0.418,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+741,POLYMED,Poly Medicure Limited,Healthcare,0.3445,0.3714,0.8928,-1.2633,-0.454,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+742,DBREALTY,Valor Estate Limited,Realty,0.3437,0.4178,0.8928,-1.2648,-0.478,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+743,AEROENTER,Aeroflex Enterprises Limited,Unclassified,0.3386,0.3597,0.8928,-1.266,-0.445,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+744,MOLBIO,Molbio Diagnostics Limited,Unclassified,0.3408,0.3602,0.8928,-1.2675,-0.449,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+745,TIMETECHNO,Time Technoplast Limited,Capital Goods,0.3368,0.3729,0.8872,-1.2682,-0.461,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+746,BRITANNIA,Britannia Industries Limited,Fast Moving Consumer Goods,0.3885,0.3978,0.682,-1.2682,-0.333,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+747,MANINFRA,Man Infraconstruction Limited,Unclassified,0.3426,0.3972,0.8928,-1.2694,-0.471,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+748,KARAMTARA,Karamtara Engineering Limited,Unclassified,0.3391,0.4364,0.8928,-1.2737,-0.492,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+749,KNACK,Knack Packaging Limited,Unclassified,0.3339,0.4366,0.8872,-1.2764,-0.498,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+750,IFCI,IFCI Limited,Financial Services,0.3331,0.4037,0.876,-1.2788,-0.5,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+751,ENGINERSIN,Engineers India Limited,Construction,0.3404,0.3813,0.8928,-1.2792,-0.471,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+752,ASTRAMICRO,Astra Microwave Products Limited,Capital Goods,0.3477,0.4095,0.8928,-1.2809,-0.494,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+753,RICOAUTO,Rico Auto Industries Limited,Unclassified,0.3383,0.3983,0.8928,-1.2811,-0.479,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+754,ZETWERK,Zetwerk Manufacturing Businesses Limited,Unclassified,0.3423,0.3396,0.8928,-1.2834,-0.456,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+755,SPARC,Sun Pharma Advanced Research Company Limited,Healthcare,0.3301,0.384,0.876,-1.2864,-0.494,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+756,THYROCARE,Thyrocare Technologies Limited,Healthcare,0.3303,0.4587,0.8928,-1.2865,-0.507,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+757,PACEDIGITK,Pace Digitek Limited,Unclassified,0.3111,0.4244,0.9,-1.287,-0.56,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+758,AMBUJACEM,Ambuja Cements Limited,Construction Materials,0.3745,0.4302,0.8043,-1.287,-0.17,F&O_BAN,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+759,RAYMONDLSL,Raymond Lifestyle Limited,Textiles,0.3268,0.4974,0.9,-1.2875,-0.513,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+760,SASKEN,Sasken Technologies Limited,Unclassified,0.3331,0.4463,0.9,-1.289,-0.495,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+761,ATGL,Adani Total Gas Limited,Oil Gas & Consumable Fuels,0.3322,0.4058,0.876,-1.2896,-0.511,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+762,ACE,Action Construction Equipment Limited,Capital Goods,0.3395,0.4166,0.8928,-1.2896,-0.498,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+763,MUFIN,Mufin Green Finance Limited,Unclassified,0.3349,0.431,0.8928,-1.2904,-0.502,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+764,INDIGO,InterGlobe Aviation Limited,Services,0.4045,0.4232,0.7364,-1.2917,-0.303,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+765,JKPAPER,JK Paper Limited,Forest Materials,0.2914,0.7063,0.9,-1.2945,-0.589,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+766,ORCHPHARMA,Orchid Pharma Limited,Unclassified,0.3387,0.4432,0.9,-1.2972,-0.507,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+767,IOLCP,IOL Chemicals and Pharmaceuticals Limited,Unclassified,0.3394,0.3925,0.8928,-1.2979,-0.494,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+768,SKYWAYS,Skyways Air Services Limited,Unclassified,0.3372,0.4019,0.8928,-1.3025,-0.501,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+769,EXIDEIND,Exide Industries Limited,Automobile and Auto Components,0.3229,0.4716,0.8928,-1.3036,-0.523,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+770,CHEMPLASTS,Chemplast Sanmar Limited,Unclassified,0.3401,0.4928,0.9172,-1.3039,-0.515,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+771,RESPONIND,Responsive Industries Limited,Consumer Durables,0.3333,0.3666,0.8928,-1.3043,-0.482,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+772,IRCON,Ircon International Limited,Construction,0.3275,0.3829,0.876,-1.3097,-0.515,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+773,SHALPAINTS,Shalimar Paints Limited,Unclassified,0.3214,0.6625,0.9,-1.3103,-0.613,BULK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+774,COHANCE,Cohance Lifesciences Limited,Healthcare,0.3431,0.3931,0.8928,-1.3139,-0.514,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+775,GOODLUCK,Goodluck India Limited,Unclassified,0.3259,0.4463,0.8928,-1.3164,-0.526,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+776,DIVGIITTS,Divgi Torqtransfer Systems Limited,Unclassified,0.3242,0.4808,0.9,-1.3183,-0.533,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+777,DREDGECORP,Dredging Corporation of India Limited,Unclassified,0.3225,0.4706,0.9,-1.3215,-0.529,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+778,ARFIN,Arfin India Limited,Unclassified,0.3351,0.4177,0.9,-1.3233,-0.517,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+779,SHREEJISPG,Shreeji Shipping Global Limited,Services,0.326,0.4081,0.876,-1.3244,-0.54,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+780,MCLOUD,Magellanic Cloud Limited,Unclassified,0.3208,0.4375,0.8872,-1.3275,-0.536,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+781,ABLBL,Aditya Birla Lifestyle Brands Limited,Consumer Services,0.4033,0.3221,0.7905,-1.3278,-0.207,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+782,UNIMECH,Unimech Aerospace and Manufacturing Limited,Capital Goods,0.3273,0.4487,0.9,-1.3308,-0.532,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+783,GALLANTT,Gallantt Ispat Limited,Capital Goods,0.3183,0.416,0.8928,-1.3343,-0.521,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+784,SFCTECH,SFC Environmental Technologies Limited,Unclassified,0.339,0.4243,0.9085,-1.3346,-0.523,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+785,GUJENERGY,GUJARAT ENERGY LIMITED,Unclassified,0.2881,0.6559,0.9,-1.3363,-0.602,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+786,CONCORDBIO,Concord Biotech Limited,Healthcare,0.3208,0.4582,0.9,-1.3372,-0.537,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+787,KMEW,Knowledge Marine & Engineering Works Limited,Services,0.3307,0.4121,0.9,-1.3391,-0.526,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+788,THOMASCOOK,Thomas Cook  (India)  Limited,Consumer Services,0.3567,0.4305,0.8928,-1.3439,-0.457,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+789,OLAELEC,Ola Electric Mobility Limited,Automobile and Auto Components,0.3252,0.4571,0.8928,-1.3475,-0.562,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+790,WHIRLPOOL,Whirlpool of India Limited,Consumer Durables,0.3828,0.3569,0.7364,-1.3476,-0.304,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+791,YATRA,Yatra Online Limited,Unclassified,0.3065,0.4927,0.9,-1.348,-0.551,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+792,TATVA,Tatva Chintan Pharma Chem Limited,Unclassified,0.3242,0.4117,0.9,-1.3569,-0.537,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+793,WAAREERTL,Waaree Renewable Technologies Limited,Capital Goods,0.283,0.5274,0.9085,-1.3595,-0.643,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+794,BLACKBUCK,BLACKBUCK LIMITED,Services,0.3593,0.3583,0.8403,-1.3595,-0.398,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+795,TEMPSENS,Tempsens Instruments (India) Limited,Unclassified,0.3252,0.4151,0.9,-1.3614,-0.544,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+796,ABDL,Allied Blenders and Distillers Limited,Fast Moving Consumer Goods,0.3792,0.3713,0.876,-1.3689,-0.35,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+797,OLECTRA,Olectra Greentech Limited,Automobile and Auto Components,0.266,0.7504,0.9172,-1.3694,-0.735,NEWS_POS,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+798,MIDHANI,Mishra Dhatu Nigam Limited,Capital Goods,0.3105,0.4572,0.8928,-1.3705,-0.57,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+799,PARASHLTH,Paras Healthcare Limited,Unclassified,0.3197,0.3731,0.8928,-1.3755,-0.543,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+800,RENTOMOJO,Rentomojo Limited,Unclassified,0.3127,0.5129,0.9085,-1.3792,-0.586,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+801,ROSSTECH,Rossell Techsys Limited,Unclassified,0.3233,0.4215,0.9,-1.3794,-0.563,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+802,CMSINFO,CMS Info Systems Limited,Services,0.2942,0.5765,0.9085,-1.3821,-0.602,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+803,AARTIIND,Aarti Industries Limited,Chemicals,0.3932,0.3196,0.7905,-1.3945,-0.262,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+804,AEGISVOPAK,Aegis Vopak Terminals Limited,Oil Gas & Consumable Fuels,0.3009,0.5474,0.9085,-1.3977,-0.61,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+805,GALAPREC,Gala Precision Engineering Limited,Unclassified,0.3234,0.3651,0.9172,-1.4134,-0.544,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+806,MANOMAY,Manomay Tex India Limited,Unclassified,0.2992,0.4517,0.9,-1.4229,-0.598,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+807,HORIZONIND,Horizon Industrial Parks Limited,Unclassified,0.2763,0.6812,0.9172,-1.4329,-0.674,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+808,IVALUE,Ivalue Infosolutions Limited,Unclassified,0.3041,0.625,0.9172,-1.436,-0.677,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+809,KAYNES,Kaynes Technology India Limited,Capital Goods,0.3684,0.3346,0.7985,-1.4953,-0.333,F&O_BAN,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+810,JKTYRE,JK Tyre & Industries Limited,Automobile and Auto Components,0.3714,0.3637,0.8043,-1.501,-0.348,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+811,HEROMOTORS,Hero Motors Limited,Unclassified,0.3382,0.3498,0.8928,-1.5067,-0.411,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+812,GLAXO,GlaxoSmithKline Pharmaceuticals Limited,Healthcare,0.3639,0.3891,0.8043,-1.5112,-0.363,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+813,M&MFIN,Mahindra & Mahindra Financial Services Limited,Financial Services,0.3809,0.3866,0.8403,-1.5221,-0.336,BLOCK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+814,TITAN,Titan Company Limited,Consumer Durables,0.3488,0.52,0.7729,-1.5323,-0.482,BLOCK_DEAL,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+815,ZFCVINDIA,ZF Commercial Vehicle Control Systems India Limited,Automobile and Auto Components,0.3768,0.3601,0.8403,-1.5333,-0.33,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+816,MANGLMCEM,Mangalam Cement Limited,Unclassified,0.2561,0.7126,0.9172,-1.5337,-0.77,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+817,JUSTDIAL,Just Dial Limited,Consumer Services,0.3549,0.315,0.7985,-1.553,-0.368,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+818,PATELENG,Patel Engineering Limited,Unclassified,0.2564,0.7184,0.9375,-1.5549,-0.764,,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+819,WSTCSTPAPR,West Coast Paper Mills Limited,Unclassified,0.3235,0.3479,0.9085,-1.5665,-0.551,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+820,VIPIND,VIP Industries Limited,Consumer Durables,0.3754,0.3742,0.864,-1.5784,-0.345,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+821,RPTECH,Rashi Peripherals Limited,Unclassified,0.3667,0.3485,0.8928,-1.6534,-0.355,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+822,ACUTAAS,Acutaas Chemicals Limited,Healthcare,0.3521,0.4213,0.864,-1.6787,-0.445,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+823,SKIPPER,Skipper Limited,Capital Goods,0.3374,0.39,0.8526,-1.6815,-0.435,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+824,SMCGLOBAL,SMC Global Securities Limited,Unclassified,0.4034,0.2957,0.8381,-1.7666,-0.161,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+825,SMT,Sahajanand Medical Technologies Limited,Unclassified,0.3339,0.3063,0.9,-1.8372,-0.474,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+826,IIFL,IIFL Finance Limited,Financial Services,0.3817,0.3777,0.8872,-1.8983,-0.338,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+827,NETWORK18,Network18 Media & Investments Limited,Media Entertainment & Publication,0.2752,0.5512,0.9424,-2.0403,-0.677,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
+828,DEEPAKFERT,Deepak Fertilizers and Petrochemicals Corporation Limited,Chemicals,0.3635,0.3521,0.8255,-2.0799,-0.381,NEWS_NEG,Analytical/educational tool; not investment advice; probabilities are not guarantees.
