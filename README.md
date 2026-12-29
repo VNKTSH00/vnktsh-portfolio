@@ -339,7 +339,7 @@ Search each file for `EDIT:` comments — every placeholder is flagged. In short
 2. **`about.html`** — bio, the "why I give it all away" cards, the sous-chef
    section, and skills.
 3. **`contact.html`** — LinkedIn is the only social link here (Instagram and YouTube
-   are linked from `visuals/` and the Ask guide only); the
+   are linked from `about.html`, `visuals/` and the Ask guide); the
    GitHub link was deliberately removed so the code repos aren't discoverable
    from the public site. Don't re-add it. The support email is also kept off
    the page (out of reach of scrapers/spam) — the contact form is the intended

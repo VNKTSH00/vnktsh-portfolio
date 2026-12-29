@@ -26,6 +26,11 @@
 
   <script src="js/theme.js?v=1"></script>
   <link rel="stylesheet" href="css/style.css?v=33" />
+  <style>
+    /* Page-scoped: the channel links, two to a row. */
+    .channel-list { display: grid; grid-template-columns: 1fr 1fr; max-width: 720px; margin: 0 auto; }
+    @media (max-width: 600px) { .channel-list { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
 
@@ -293,7 +298,58 @@
       </div>
     </section>
 
-    <section class="section section-alt reveal">
+    <!-- ================= CHANNELS ================= -->
+    <section class="section section-alt reveal" id="channels">
+      <div class="container">
+        <div class="section-head">
+          <h2>Follow what I film</h2>
+          <p>Short films on vnktsh_visuals, and Tamil stories on vnktsh_tamil.</p>
+        </div>
+        <div class="social-list channel-list">
+          <a class="social-item" href="https://www.instagram.com/vnktsh_visuals/" target="_blank" rel="noopener">
+            <span class="icon-tile tile-terracotta">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.2 6.8h.01" /></svg>
+            </span>
+            <div>
+              <strong>Instagram</strong>
+              <div class="footer-note">@vnktsh_visuals</div>
+            </div>
+          </a>
+          <a class="social-item" href="https://www.youtube.com/@vnktsh_visuals" target="_blank" rel="noopener">
+            <span class="icon-tile tile-amber">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" /><path d="m10 9 5 3-5 3Z" fill="currentColor" /></svg>
+            </span>
+            <div>
+              <strong>YouTube</strong>
+              <div class="footer-note">@vnktsh_visuals</div>
+            </div>
+          </a>
+          <a class="social-item" href="https://www.instagram.com/vnktsh_tamil/" target="_blank" rel="noopener">
+            <span class="icon-tile tile-terracotta">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.2 6.8h.01" /></svg>
+            </span>
+            <div>
+              <strong>Instagram</strong>
+              <div class="footer-note">@vnktsh_tamil</div>
+            </div>
+          </a>
+          <a class="social-item" href="https://www.youtube.com/@vnktsh_tamil" target="_blank" rel="noopener">
+            <span class="icon-tile tile-amber">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" /><path d="m10 9 5 3-5 3Z" fill="currentColor" /></svg>
+            </span>
+            <div>
+              <strong>YouTube</strong>
+              <div class="footer-note">@vnktsh_tamil</div>
+            </div>
+          </a>
+        </div>
+        <div class="quiet-band" style="margin-top:28px;">
+          <a href="visuals/">See the films and how they're made →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
       <div class="container">
         <div class="cta-band">
           <h2>Come and try something</h2>

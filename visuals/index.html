@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://vnktsh.com/assets/images/og/og-visuals.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="vnktsh_visuals, with stills from three animated reels: Sisyphus, a farmer waiting for rain, and a hunter facing an elephant" />
+  <meta property="og:image:alt" content="vnktsh_visuals, with stills from three animated reels: a king bowing with an empty plate, a bird drawn on a rock, and a hunter facing an elephant" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
 
@@ -41,6 +41,8 @@
     .reel figcaption { padding: 16px 4px 0; }
     .reel h3 { font-size: 1.12rem; line-height: 1.3; margin: 0 0 6px; }
     .reel p { font-size: 0.92rem; margin: 0; color: var(--ink-soft); }
+    .reel-link { display: inline-flex; align-items: center; min-height: 40px; color: var(--link); font-size: 0.92rem; font-weight: 600; }
+    .reel-link:hover { text-decoration: underline; }
     .film { display: grid; grid-template-columns: 1.7fr 1fr; gap: 40px; align-items: center; margin-top: 72px; }
     .film video { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 18px; display: block; background: #05070f; box-shadow: var(--shadow); }
     .film p:last-child { margin-bottom: 0; }
@@ -147,29 +149,31 @@
         <div class="section-head">
           <h2>What I've made so far</h2>
           <p>
-            I started making these in December 2026. The three animated reels are drawn entirely in code,
-            with original music. Their previews here are silent.
+            I started making these in December 2026. The latest four each tell one Tirukkural verse
+            in 36 seconds. The previews here are silent; the full versions, with sound, are on YouTube.
           </p>
         </div>
         <div class="reels">
           <figure class="reel">
             <div class="reel-frame">
-              <img src="../assets/visuals/sisyphus.webp" width="540" height="960" loading="lazy" decoding="async" alt="A silhouetted man pushes a boulder uphill in front of a low sun, under the words: What if the point was never the top?" />
-              <button type="button" class="reel-btn" data-preview="../assets/visuals/sisyphus-preview.mp4" aria-label="Play silent preview: One must imagine Sisyphus happy">Play</button>
+              <img src="../assets/visuals/kural-1033.webp" width="540" height="960" loading="lazy" decoding="async" alt="A king in a gold crown bows, holding out an empty plate over cracked earth, under Tamil words that ask who he is bowing to" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-1033-preview.mp4" aria-label="Play silent preview: Who does a king bow to?">Play</button>
             </div>
             <figcaption>
-              <h3>One must imagine Sisyphus happy</h3>
-              <p>Camus on the walk back down the hill, in 27 seconds.</p>
+              <h3>Who does a king bow to?</h3>
+              <p>Tirukkural 1033, in Tamil. A long line of empty plates, and a farmer at the front.</p>
+              <a class="reel-link" href="https://www.youtube.com/shorts/NArweWr7IVo" target="_blank" rel="noopener" aria-label="Watch on YouTube: Who does a king bow to?">Watch on YouTube</a>
             </figcaption>
           </figure>
           <figure class="reel">
             <div class="reel-frame">
-              <img src="../assets/visuals/kural-619.webp" width="540" height="960" loading="lazy" decoding="async" alt="A farmer in a red turban looks up at dark clouds over cracked earth, under the words: What if even God says no?" />
-              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-619-preview.mp4" aria-label="Play silent preview: What if even God says no?">Play</button>
+              <img src="../assets/visuals/kural-666.webp" width="540" height="960" loading="lazy" decoding="async" alt="A hand draws a bird in charcoal on a rock, under Tamil words that ask whether a wish is enough" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-666-preview.mp4" aria-label="Play silent preview: Is wishing for it enough?">Play</button>
             </div>
             <figcaption>
-              <h3>What if even God says no?</h3>
-              <p>Tirukkural 619. The rain never comes, so a farmer digs.</p>
+              <h3>Is wishing for it enough?</h3>
+              <p>Tirukkural 666, in Tamil. Rain takes the bird she drew, so she carves it.</p>
+              <a class="reel-link" href="https://www.youtube.com/shorts/ZM1kp79zUU8" target="_blank" rel="noopener" aria-label="Watch on YouTube: Is wishing for it enough?">Watch on YouTube</a>
             </figcaption>
           </figure>
           <figure class="reel">
@@ -180,16 +184,18 @@
             <figcaption>
               <h3>Would you rather miss an elephant?</h3>
               <p>Tirukkural 772, on easy wins and goals worth failing at.</p>
+              <a class="reel-link" href="https://www.youtube.com/shorts/Uis3uYbeuA8" target="_blank" rel="noopener" aria-label="Watch on YouTube: Would you rather miss an elephant?">Watch on YouTube</a>
             </figcaption>
           </figure>
           <figure class="reel">
             <div class="reel-frame">
-              <img src="../assets/visuals/start-before-ready.webp" width="540" height="960" loading="lazy" decoding="async" alt="Sunrise over misty hills, under the words: Start before you feel ready." />
-              <a class="reel-btn" href="https://www.youtube.com/shorts/PsY2gpleMdI" target="_blank" rel="noopener">Watch on YouTube</a>
+              <img src="../assets/visuals/kural-619.webp" width="540" height="960" loading="lazy" decoding="async" alt="A farmer in a red turban looks up at dark clouds over cracked earth, under the words: What if even God says no?" />
+              <button type="button" class="reel-btn" data-preview="../assets/visuals/kural-619-preview.mp4" aria-label="Play silent preview: What if even God says no?">Play</button>
             </div>
             <figcaption>
-              <h3>Start before you feel ready</h3>
-              <p>My first Short: a few lines for a slow morning, over landscapes.</p>
+              <h3>What if even God says no?</h3>
+              <p>Tirukkural 619. The rain never comes, so a farmer digs.</p>
+              <a class="reel-link" href="https://www.youtube.com/shorts/AiNpLDozA-s" target="_blank" rel="noopener" aria-label="Watch on YouTube: What if even God says no?">Watch on YouTube</a>
             </figcaption>
           </figure>
         </div>
@@ -225,8 +231,9 @@
 
         <p class="channel-note">
           Tamil stories now have a channel of their own,
-          <a href="https://www.instagram.com/vnktsh_tamil/" target="_blank" rel="noopener">vnktsh_tamil</a>,
-          told fully in Tamil.
+          vnktsh_tamil, told fully in Tamil:
+          <a href="https://www.instagram.com/vnktsh_tamil/" target="_blank" rel="noopener">Instagram</a> and
+          <a href="https://www.youtube.com/@vnktsh_tamil" target="_blank" rel="noopener">YouTube</a>.
         </p>
       </div>
     </section>
@@ -265,7 +272,7 @@
             <div class="step-body">
               <span class="lane-tag">The agents</span>
               <h3>The writer drafts the script</h3>
-              <p>It checks the verse or quote against two sources, finds one image to carry the story, then writes the lines, the timing and the post text.</p>
+              <p>It checks the verse or quote against two sources, finds one image to carry the story, then writes the lines, the timing, the picture and voice prompts, and the post text.</p>
             </div>
           </li>
           <li class="step me">
@@ -276,17 +283,31 @@
             </div>
           </li>
           <li class="step">
+            <div class="step-body">
+              <span class="lane-tag">The agents</span>
+              <h3>The orchestrator gets the pictures made</h3>
+              <p>Antigravity generates the characters, places and objects from our own prompts. The orchestrator looks at each one, has the bad ones made again and shows me the full set.</p>
+            </div>
+          </li>
+          <li class="step me">
+            <div class="step-body">
+              <span class="lane-tag">Me</span>
+              <h3>Make the voice</h3>
+              <p>I generate the narration in Google AI Studio from the writer's prompt, and say which pictures to change.</p>
+            </div>
+          </li>
+          <li class="step">
             <div class="step-pair">
               <p class="pair-note">Two agents, at the same time</p>
             <div class="step-body">
               <span class="lane-tag">The agents</span>
               <h3>The sound agent</h3>
-              <p>Composes a new score, voices the lines with an AI voice and mixes in the effects.</p>
+              <p>Composes a new score, adds the effects and mixes both around the voice.</p>
             </div>
             <div class="step-body">
               <span class="lane-tag">The agents</span>
               <h3>The animator</h3>
-              <p>Draws and moves every scene in code, then looks at its own stills and fixes what looks wrong.</p>
+              <p>Brings the pictures to life in code, layer by layer, then looks at its own stills and fixes what looks wrong.</p>
             </div>
             </div>
           </li>
@@ -307,8 +328,8 @@
           <li class="step me">
             <div class="step-body">
               <span class="lane-tag">Me</span>
-              <h3>Listen, then press Share</h3>
-              <p>I play it through on headphones. The agents fill in the caption, but they never publish.</p>
+              <h3>Listen, then decide</h3>
+              <p>I play it through on headphones. The agents prepare the posts, but nothing goes out until I say so, and on Instagram I press Share myself.</p>
             </div>
           </li>
         </ol>
@@ -325,7 +346,8 @@
           <div class="card">
             <h3>Picture</h3>
             <ul class="ingredient-list">
-              <li><div><strong>Python and Skia</strong> <span>draw the animated reels, frame by frame</span></div></li>
+              <li><div><strong>Python and Skia</strong> <span>animate the reels, frame by frame</span></div></li>
+              <li><div><strong>Antigravity</strong> <span>generates the pictures for new reels</span></div></li>
               <li><div><strong>Blender</strong> <span>for 3D films</span></div></li>
               <li><div><strong>Unreal Engine</strong> <span>for real-time 3D scenes and cinematics</span></div></li>
             </ul>
@@ -334,7 +356,8 @@
             <h3>Sound</h3>
             <ul class="ingredient-list">
               <li><div><strong>A small MIDI tool</strong> <span>turns each written score into music</span></div></li>
-              <li><div><strong>Kokoro and Piper</strong> <span>speak the English and Tamil lines. The Tamil voice was trained on OpenSLR 65 (CC BY-SA 4.0)</span></div></li>
+              <li><div><strong>Google AI Studio</strong> <span>speaks the lines in new reels</span></div></li>
+              <li><div><strong>Kokoro and Piper</strong> <span>spoke the English and Tamil lines in earlier ones. That Tamil voice was trained on OpenSLR 65 (CC BY-SA 4.0)</span></div></li>
             </ul>
           </div>
           <div class="card">
