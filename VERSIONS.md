@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.30.0 — 29 December 2026
+
+Visuals shows the latest four YouTube Shorts and the current way a reel gets made; About links to the Instagram and YouTube channels.
+
 ## v1.29.0 — 28 December 2026
 
 Visuals: add Ring Gate, a 10-second Unreal Engine film
