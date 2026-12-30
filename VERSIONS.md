@@ -3,6 +3,10 @@
 Every entry here is a git tag. `./version.sh restore <version>` puts
 that exact state of the site back. Newest first.
 
+## v1.31.0 — 30 December 2026
+
+Visuals features two Instagram reels alongside YouTube ones; Contact links to the Instagram and YouTube channels.
+
 ## v1.30.0 — 29 December 2026
 
 Visuals shows the latest four YouTube Shorts and the current way a reel gets made; About links to the Instagram and YouTube channels.

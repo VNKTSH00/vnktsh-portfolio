@@ -244,6 +244,7 @@ and four agents), not in this repository.
 
 - **Keep it true.** The "How a reel gets made" steps describe that skill and its `house-rules.md`. If the agents, the
   approval step or the checks change, change the page and the `visuals` entry in `js/chat.js`.
+- **Keep both platforms.** The reel grid carries Instagram and YouTube content; link each reel where it is public.
 - **To add a reel**, copy a `.reel` figure. Posters are 540 x 960 WebP and previews are 480 px wide MP4s without sound,
   both in `assets/visuals/`. Link a reel to its post only once it is public.
 - **No embeds.** YouTube and Instagram players would load from other companies, which the privacy policy (section 08)
@@ -338,8 +339,7 @@ Search each file for `EDIT:` comments — every placeholder is flagged. In short
    `.price-line` on each one.
 2. **`about.html`** — bio, the "why I give it all away" cards, the sous-chef
    section, and skills.
-3. **`contact.html`** — LinkedIn is the only social link here (Instagram and YouTube
-   are linked from `about.html`, `visuals/` and the Ask guide); the
+3. **`contact.html`** — email, LinkedIn, and Instagram and YouTube for vnktsh_visuals and vnktsh_tamil. The
    GitHub link was deliberately removed so the code repos aren't discoverable
    from the public site. Don't re-add it. The support email is also kept off
    the page (out of reach of scrapers/spam) — the contact form is the intended
